@@ -228,7 +228,11 @@ if(BUILD_TESTING)
 endif()
 
 ecm_qt_install_logging_categories(EXPORT INCIDENCEEDITOR FILE incidenceeditor.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
-ecm_generate_qdoc(KPim6IncidenceEditor incidenceeditor.qdocconf)
+ecm_generate_qdoc(KPim6IncidenceEditor incidenceeditor.qdocconf
+    HEADERS
+        ${IncidenceEditor_HEADERS}
+        incidenceeditor_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6IncidenceEditor
     PACKAGE_NAME "KPim6IncidenceEditor"
