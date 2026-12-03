@@ -19,6 +19,7 @@
 #include <KUrlMimeData>
 #include <QDir>
 #include <QTemporaryFile>
+#include <kguiaddons_version.h>
 
 #include <QDrag>
 #include <QKeyEvent>
@@ -114,7 +115,11 @@ QIcon AttachmentIconItem::itemIcon(const QMimeType &mimeType, const QString &uri
         overlays << u"emblem-link"_s;
     }
 
+#if KGUIADDONS_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    return KIconUtils::addOverlays(QIcon::fromTheme(iconStr), overlays, Qt::BottomLeftCorner);
+#else
     return KIconUtils::addOverlays(QIcon::fromTheme(iconStr), overlays);
+#endif
 }
 
 void AttachmentIconItem::readAttachment()
