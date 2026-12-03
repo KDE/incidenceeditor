@@ -112,7 +112,7 @@ QIcon AttachmentIconItem::itemIcon(const QMimeType &mimeType, const QString &uri
     const QString iconStr = mimeType.iconName();
     QStringList overlays;
     if (!uri.isEmpty() && !binary) {
-        overlays << u"emblem-link"_s;
+        overlays << u"emblem-symbolic-link"_s;
     }
 
 #if KGUIADDONS_VERSION >= QT_VERSION_CHECK(6, 33, 0)
