@@ -14,6 +14,7 @@
 
 #include <KCalendarCore/Attendee>
 #include <KCalendarCore/FreeBusyPeriod>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <KLocalizedString>
@@ -162,7 +163,11 @@ void ResourceManagement::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myResourceManagementConfigGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 ResourceItem::Ptr ResourceManagement::selectedItem() const

@@ -12,6 +12,7 @@
 #include <KMessageBox>
 #include <KSharedConfig>
 #include <KStandardGuiItem>
+#include <kconfig_version.h>
 
 #include <QDesktopServices>
 #include <QDialogButtonBox>
@@ -239,7 +240,11 @@ void TemplateManagementDialog::slotSaveSize()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView("IncidenceDialog"));
     group.writeEntry("TemplateDialogSize", size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_templatemanagementdialog.cpp"
