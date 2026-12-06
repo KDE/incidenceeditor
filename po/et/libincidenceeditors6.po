@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:05+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2020-05-14 12:39+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -1432,13 +1432,13 @@ msgctxt "errormessage: dbus is running but still no connection kmail"
 msgid "Cannot connect to email service"
 msgstr "Ühendumine e-posti teenusega nurjus"
 
-#: resourcemanagement.cpp:96
+#: resourcemanagement.cpp:97
 #, kde-format
 msgctxt "@title:window"
 msgid "Resource Management"
 msgstr "Ressursihaldus"
 
-#: resourcemanagement.cpp:101
+#: resourcemanagement.cpp:102
 #, kde-format
 msgctxt "@action:button add resource to attendeelist"
 msgid "Book resource"
@@ -1466,7 +1466,7 @@ msgctxt ""
 msgid "to %1"
 msgstr "kuni %1"
 
-#: templatemanagementdialog.cpp:38
+#: templatemanagementdialog.cpp:39
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Manage %1 Templates"
@@ -1474,7 +1474,7 @@ msgctxt "@title:window"
 msgid "Manage Event Templates"
 msgstr "%1 mallide haldamine"
 
-#: templatemanagementdialog.cpp:41
+#: templatemanagementdialog.cpp:42
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Manage %1 Templates"
@@ -1482,7 +1482,7 @@ msgctxt "@title:window"
 msgid "Manage To-do Templates"
 msgstr "%1 mallide haldamine"
 
-#: templatemanagementdialog.cpp:44
+#: templatemanagementdialog.cpp:45
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Manage %1 Templates"
@@ -1490,59 +1490,59 @@ msgctxt "@title:window"
 msgid "Manage Journal Templates"
 msgstr "%1 mallide haldamine"
 
-#: templatemanagementdialog.cpp:115
+#: templatemanagementdialog.cpp:116
 #, fuzzy, kde-format
 #| msgid "New %1 Template"
 msgid "New Event Template"
 msgstr "Uus %1 mall"
 
-#: templatemanagementdialog.cpp:118
+#: templatemanagementdialog.cpp:119
 #, fuzzy, kde-format
 #| msgid "New %1 Template"
 msgid "New To-do Template"
 msgstr "Uus %1 mall"
 
-#: templatemanagementdialog.cpp:121
+#: templatemanagementdialog.cpp:122
 #, fuzzy, kde-format
 #| msgid "New %1 Template"
 msgid "New Journal Template"
 msgstr "Uus %1 mall"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Template Name"
 msgstr "Malli nimi"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Please enter a name for the new template:"
 msgstr "Uue malli nimi:"
 
-#: templatemanagementdialog.cpp:136
+#: templatemanagementdialog.cpp:137
 #, kde-format
 msgid "A template with that name already exists, do you want to overwrite it?"
 msgstr "Sellise nimega mall on juba olemas. Kas kirjutada see üle?"
 
-#: templatemanagementdialog.cpp:137
+#: templatemanagementdialog.cpp:138
 #, fuzzy, kde-format
 #| msgid "Duplicate Template Name"
 msgctxt "@title:window"
 msgid "Duplicate Template Name"
 msgstr "Korduv mallinimi"
 
-#: templatemanagementdialog.cpp:172
+#: templatemanagementdialog.cpp:173
 #, kde-format
 msgid "Are you sure that you want to remove the template <b>%1</b>?"
 msgstr "Kas tõesti eemaldada mall <b>%1</b>?"
 
-#: templatemanagementdialog.cpp:173
+#: templatemanagementdialog.cpp:174
 #, fuzzy, kde-format
 #| msgid "Remove Template"
 msgctxt "@title:window"
 msgid "Remove Template"
 msgstr "Malli kustutamine"
 
-#: templatemanagementdialog.cpp:206
+#: templatemanagementdialog.cpp:207
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1550,7 +1550,7 @@ msgid ""
 "you sure that you want to apply the template?"
 msgstr ""
 
-#: templatemanagementdialog.cpp:207
+#: templatemanagementdialog.cpp:208
 #, fuzzy, kde-format
 #| msgid "New %1 Template"
 msgctxt "@title:window"

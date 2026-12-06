@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:05+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-08-06 12:04+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -1385,13 +1385,13 @@ msgctxt "errormessage: dbus is running but still no connection kmail"
 msgid "Cannot connect to email service"
 msgstr "Kan niet met de e-mailservice verbinden."
 
-#: resourcemanagement.cpp:96
+#: resourcemanagement.cpp:97
 #, kde-format
 msgctxt "@title:window"
 msgid "Resource Management"
 msgstr "Hulpbronbeheer"
 
-#: resourcemanagement.cpp:101
+#: resourcemanagement.cpp:102
 #, kde-format
 msgctxt "@action:button add resource to attendeelist"
 msgid "Book resource"
@@ -1419,72 +1419,72 @@ msgctxt ""
 msgid "to %1"
 msgstr "tot %1"
 
-#: templatemanagementdialog.cpp:38
+#: templatemanagementdialog.cpp:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Manage Event Templates"
 msgstr "Afspraaksjablonen beheren"
 
-#: templatemanagementdialog.cpp:41
+#: templatemanagementdialog.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Manage To-do Templates"
 msgstr "Taaksjablonen beheren"
 
-#: templatemanagementdialog.cpp:44
+#: templatemanagementdialog.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "Manage Journal Templates"
 msgstr "Journaalsjablonen beheren"
 
-#: templatemanagementdialog.cpp:115
+#: templatemanagementdialog.cpp:116
 #, kde-format
 msgid "New Event Template"
 msgstr "Nieuw gebeurtenissjabloon"
 
-#: templatemanagementdialog.cpp:118
+#: templatemanagementdialog.cpp:119
 #, kde-format
 msgid "New To-do Template"
 msgstr "Nieuw taaksjabloon"
 
-#: templatemanagementdialog.cpp:121
+#: templatemanagementdialog.cpp:122
 #, kde-format
 msgid "New Journal Template"
 msgstr "Nieuw journaalsjabloon"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Template Name"
 msgstr "Sjabloonnaam"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Please enter a name for the new template:"
 msgstr "Voer een naam in voor de nieuwe sjabloon:"
 
-#: templatemanagementdialog.cpp:136
+#: templatemanagementdialog.cpp:137
 #, kde-format
 msgid "A template with that name already exists, do you want to overwrite it?"
 msgstr "Er bestaat al een sjabloon met die naam. Wilt u deze overschrijven?"
 
-#: templatemanagementdialog.cpp:137
+#: templatemanagementdialog.cpp:138
 #, kde-format
 msgctxt "@title:window"
 msgid "Duplicate Template Name"
 msgstr "Dubbele sjabloonnaam"
 
-#: templatemanagementdialog.cpp:172
+#: templatemanagementdialog.cpp:173
 #, kde-format
 msgid "Are you sure that you want to remove the template <b>%1</b>?"
 msgstr "Wilt u de sjabloon <b>%1</b> werkelijk verwijderen?"
 
-#: templatemanagementdialog.cpp:173
+#: templatemanagementdialog.cpp:174
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Template"
 msgstr "Sjabloon verwijderen"
 
-#: templatemanagementdialog.cpp:206
+#: templatemanagementdialog.cpp:207
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1495,7 +1495,7 @@ msgstr ""
 "hebt aangebracht, overschreven. Weet u zeker dat u het sjabloon wilt "
 "toepassen?"
 
-#: templatemanagementdialog.cpp:207
+#: templatemanagementdialog.cpp:208
 #, kde-format
 msgctxt "@title:window"
 msgid "Apply Template"

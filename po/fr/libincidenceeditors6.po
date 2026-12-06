@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:05+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-08-07 11:21+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -1397,13 +1397,13 @@ msgctxt "errormessage: dbus is running but still no connection kmail"
 msgid "Cannot connect to email service"
 msgstr "Impossible de se connecter au service de courriel"
 
-#: resourcemanagement.cpp:96
+#: resourcemanagement.cpp:97
 #, kde-format
 msgctxt "@title:window"
 msgid "Resource Management"
 msgstr "Gestion des ressources"
 
-#: resourcemanagement.cpp:101
+#: resourcemanagement.cpp:102
 #, kde-format
 msgctxt "@action:button add resource to attendeelist"
 msgid "Book resource"
@@ -1431,72 +1431,72 @@ msgctxt ""
 msgid "to %1"
 msgstr "à %1"
 
-#: templatemanagementdialog.cpp:38
+#: templatemanagementdialog.cpp:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Manage Event Templates"
 msgstr "Gérer les modèles d'évènements"
 
-#: templatemanagementdialog.cpp:41
+#: templatemanagementdialog.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Manage To-do Templates"
 msgstr "Gérer les modèles de tâches à faire"
 
-#: templatemanagementdialog.cpp:44
+#: templatemanagementdialog.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "Manage Journal Templates"
 msgstr "Gérer les modèles de journaux"
 
-#: templatemanagementdialog.cpp:115
+#: templatemanagementdialog.cpp:116
 #, kde-format
 msgid "New Event Template"
 msgstr "Nouveau modèle d'évènements"
 
-#: templatemanagementdialog.cpp:118
+#: templatemanagementdialog.cpp:119
 #, kde-format
 msgid "New To-do Template"
 msgstr "Nouveau modèle de tâches à faire"
 
-#: templatemanagementdialog.cpp:121
+#: templatemanagementdialog.cpp:122
 #, kde-format
 msgid "New Journal Template"
 msgstr "Nouveau modèle de journaux"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Template Name"
 msgstr "Nom du modèle"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Please enter a name for the new template:"
 msgstr "Veuillez saisir un nom pour ce nouveau modèle :"
 
-#: templatemanagementdialog.cpp:136
+#: templatemanagementdialog.cpp:137
 #, kde-format
 msgid "A template with that name already exists, do you want to overwrite it?"
 msgstr "Un modèle portant ce nom existe déjà. Voulez-vous le remplacer ?"
 
-#: templatemanagementdialog.cpp:137
+#: templatemanagementdialog.cpp:138
 #, kde-format
 msgctxt "@title:window"
 msgid "Duplicate Template Name"
 msgstr "Nom de modèle dupliqué"
 
-#: templatemanagementdialog.cpp:172
+#: templatemanagementdialog.cpp:173
 #, kde-format
 msgid "Are you sure that you want to remove the template <b>%1</b>?"
 msgstr "Voulez-vous vraiment effacer le modèle <b>%1</b> ?"
 
-#: templatemanagementdialog.cpp:173
+#: templatemanagementdialog.cpp:174
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Template"
 msgstr "Supprimer le modèle"
 
-#: templatemanagementdialog.cpp:206
+#: templatemanagementdialog.cpp:207
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1506,7 +1506,7 @@ msgstr ""
 "L'application du modèle écrasera les modifications que vous avez apportées à "
 "cette récurrence. Voulez-vous vraiment appliquer le modèle ?"
 
-#: templatemanagementdialog.cpp:207
+#: templatemanagementdialog.cpp:208
 #, kde-format
 msgctxt "@title:window"
 msgid "Apply Template"

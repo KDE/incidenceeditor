@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libincidenceeditors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:05+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2013-08-11 10:17+0300\n"
 "Last-Translator: Liudas <liudas.alisauskas@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -1487,14 +1487,14 @@ msgctxt "errormessage: dbus is running but still no connection kmail"
 msgid "Cannot connect to email service"
 msgstr ""
 
-#: resourcemanagement.cpp:96
+#: resourcemanagement.cpp:97
 #, fuzzy, kde-format
 #| msgid "Template Management"
 msgctxt "@title:window"
 msgid "Resource Management"
 msgstr "Šablonų tvarkymas"
 
-#: resourcemanagement.cpp:101
+#: resourcemanagement.cpp:102
 #, kde-format
 msgctxt "@action:button add resource to attendeelist"
 msgid "Book resource"
@@ -1524,7 +1524,7 @@ msgctxt ""
 msgid "to %1"
 msgstr "į %1"
 
-#: templatemanagementdialog.cpp:38
+#: templatemanagementdialog.cpp:39
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Apply or create templates for this item"
@@ -1532,7 +1532,7 @@ msgctxt "@title:window"
 msgid "Manage Event Templates"
 msgstr "Pritaikyti arba sukurti šablonus šiam įrašui"
 
-#: templatemanagementdialog.cpp:41
+#: templatemanagementdialog.cpp:42
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Apply or create templates for this item"
@@ -1540,7 +1540,7 @@ msgctxt "@title:window"
 msgid "Manage To-do Templates"
 msgstr "Pritaikyti arba sukurti šablonus šiam įrašui"
 
-#: templatemanagementdialog.cpp:44
+#: templatemanagementdialog.cpp:45
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Apply or create templates for this item"
@@ -1548,59 +1548,59 @@ msgctxt "@title:window"
 msgid "Manage Journal Templates"
 msgstr "Pritaikyti arba sukurti šablonus šiam įrašui"
 
-#: templatemanagementdialog.cpp:115
+#: templatemanagementdialog.cpp:116
 #, fuzzy, kde-format
 #| msgid "Remove Template"
 msgid "New Event Template"
 msgstr "Pašalinti šabloną"
 
-#: templatemanagementdialog.cpp:118
+#: templatemanagementdialog.cpp:119
 #, fuzzy, kde-format
 #| msgid "Remove Template"
 msgid "New To-do Template"
 msgstr "Pašalinti šabloną"
 
-#: templatemanagementdialog.cpp:121
+#: templatemanagementdialog.cpp:122
 #, fuzzy, kde-format
 #| msgid "Remove Template"
 msgid "New Journal Template"
 msgstr "Pašalinti šabloną"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Template Name"
 msgstr "Šablono pavadinimas"
 
-#: templatemanagementdialog.cpp:129
+#: templatemanagementdialog.cpp:130
 #, kde-format
 msgid "Please enter a name for the new template:"
 msgstr ""
 
-#: templatemanagementdialog.cpp:136
+#: templatemanagementdialog.cpp:137
 #, kde-format
 msgid "A template with that name already exists, do you want to overwrite it?"
 msgstr "Šablonas tokiu pavadinimu jau egzistuoja. Ar norite jį perrašyti?"
 
-#: templatemanagementdialog.cpp:137
+#: templatemanagementdialog.cpp:138
 #, fuzzy, kde-format
 #| msgid "Template Name"
 msgctxt "@title:window"
 msgid "Duplicate Template Name"
 msgstr "Šablono pavadinimas"
 
-#: templatemanagementdialog.cpp:172
+#: templatemanagementdialog.cpp:173
 #, kde-format
 msgid "Are you sure that you want to remove the template <b>%1</b>?"
 msgstr ""
 
-#: templatemanagementdialog.cpp:173
+#: templatemanagementdialog.cpp:174
 #, fuzzy, kde-format
 #| msgid "Remove Template"
 msgctxt "@title:window"
 msgid "Remove Template"
 msgstr "Pašalinti šabloną"
 
-#: templatemanagementdialog.cpp:206
+#: templatemanagementdialog.cpp:207
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1608,7 +1608,7 @@ msgid ""
 "you sure that you want to apply the template?"
 msgstr ""
 
-#: templatemanagementdialog.cpp:207
+#: templatemanagementdialog.cpp:208
 #, fuzzy, kde-format
 #| msgid "Remove Template"
 msgctxt "@title:window"
