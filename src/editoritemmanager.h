@@ -24,17 +24,16 @@ namespace IncidenceEditorNG
 class ItemEditorUi;
 class ItemEditorPrivate;
 
-/*!
- * Helper class for creating dialogs that let the user create and edit the payload
- * of Akonadi items (e.g. events, contacts, etc). This class supports editing of
- * one item at a time and handles all Akonadi specific logic like Item creation,
- * Item modifying and monitoring of changes to the item during editing.
- */
 // template <typename PayloadT>
 /*!
  * \class IncidenceEditorNG::EditorItemManager
  * \inmodule IncidenceEditor
  * \inheaderfile IncidenceEditor/EditorItemManager
+ *
+ * Helper class for creating dialogs that let the user create and edit the payload
+ * of Akonadi items (e.g. events, contacts, etc). This class supports editing of
+ * one item at a time and handles all Akonadi specific logic like Item creation,
+ * Item modifying and monitoring of changes to the item during editing.
  */
 class EditorItemManager : public QObject
 {
