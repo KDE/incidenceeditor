@@ -134,7 +134,7 @@ void IncidenceAttachment::addAttachment()
 
     QPointer<AttachmentEditDialog> const dialog(new AttachmentEditDialog(item, mAttachmentView));
     dialog->setWindowTitle(i18nc("@title", "Add Attachment"));
-    auto dialogResult = dialog->exec();
+    auto const dialogResult = dialog->exec();
     /* cppcheck-suppress knownConditionTrueFalse */
     if (!that) {
         return;

@@ -182,7 +182,7 @@ void ResourceManagement::slotStartSearch(const QString &text)
 
 void ResourceManagement::slotShowDetails(const QModelIndex &current)
 {
-    auto item = current.model()->data(current, ResourceModel::Resource).value<ResourceItem::Ptr>();
+    const auto item = current.model()->data(current, ResourceModel::Resource).value<ResourceItem::Ptr>();
     mSelectedItem = item;
     showDetails(item->ldapObject(), item->ldapClient());
 }

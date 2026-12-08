@@ -113,7 +113,7 @@ public Q_SLOTS:
 
 protected:
     /*! Only subclasses can instantiate IncidenceEditors */
-    IncidenceEditor(QObject *parent = nullptr);
+    explicit IncidenceEditor(QObject *parent = nullptr);
 
     template<typename IncidenceT>
     QSharedPointer<IncidenceT> incidence(const KCalendarCore::Incidence::Ptr &inc)

@@ -35,7 +35,7 @@ void FreeBusyGanttProxyModelTest::testModelValidity()
     CalendarSupport::FreeBusyItemModel fbModel;
     FreeBusyGanttProxyModel ganttModel;
     ganttModel.setSourceModel(&fbModel);
-    QAbstractItemModelTester modelTest(&ganttModel);
+    const QAbstractItemModelTester modelTest(&ganttModel);
 
     Q_UNUSED(modelTest)
 

@@ -128,7 +128,7 @@ void AttachmentIconItem::readAttachment()
     setFlags(flags() | Qt::ItemIsEditable);
 
     QMimeDatabase const db;
-    if (mAttachment.mimeType().isEmpty() || !(db.mimeTypeForName(mAttachment.mimeType()).isValid())) {
+    if (mAttachment.mimeType().isEmpty() || !db.mimeTypeForName(mAttachment.mimeType()).isValid()) {
         QMimeType attachmentMimeType;
         if (mAttachment.isUri()) {
             attachmentMimeType = db.mimeTypeForUrl(QUrl(mAttachment.uri()));

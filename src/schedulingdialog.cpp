@@ -159,7 +159,7 @@ void SchedulingDialog::slotRowSelectionChanged(const QModelIndex &current, [[may
         mMoveApptGroupBox->hide();
         return;
     }
-    auto period = current.data(CalendarSupport::FreePeriodModel::PeriodRole).value<KCalendarCore::Period>();
+    const auto period = current.data(CalendarSupport::FreePeriodModel::PeriodRole).value<KCalendarCore::Period>();
     const QDate startDate = period.start().date();
 
     const int dayOfWeek = startDate.dayOfWeek();
