@@ -56,10 +56,7 @@ AlarmDialog::AlarmDialog(KCalendarCore::Incidence::IncidenceType incidenceType, 
     fillCombo();
 }
 
-AlarmDialog::~AlarmDialog()
-{
-    delete mUi;
-}
+AlarmDialog::~AlarmDialog() = default;
 
 void AlarmDialog::load(const KCalendarCore::Alarm::Ptr &alarm)
 {

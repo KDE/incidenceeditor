@@ -441,6 +441,9 @@ void IncidenceAttachment::handlePasteOrDrop(const QMimeData *mimeData)
     }
 
     const QAction *ret = menu.exec(QCursor::pos());
+    if (!ret) {
+        return;
+    }
     if (linkAction == ret) {
         const QList<QUrl>::ConstIterator end = urls.constEnd();
         for (QList<QUrl>::ConstIterator it = urls.constBegin(); it != end; ++it) {

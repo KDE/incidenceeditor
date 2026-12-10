@@ -51,7 +51,6 @@ SchedulingDialog::SchedulingDialog(QDate startDate, QTime startTime, int duratio
     mVisualWidget = new VisualFreeBusyWidget(resolver->model(), 8);
     auto ganttlayout = new QVBoxLayout(mGanttTab);
 
-    mGanttTab->setLayout(ganttlayout);
     ganttlayout->addWidget(mVisualWidget);
 
     connect(mStartDate, &KDateComboBox::dateEdited, mResolver, &ConflictResolver::setEarliestDate);

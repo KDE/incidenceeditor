@@ -57,6 +57,6 @@ private:
     KCalendarCore::Incidence::IncidenceType m_type;
     QString m_newTemplate;
     bool m_isdirty = false;
-    QPushButton *m_okButton;
+    QPushButton *m_okButton = nullptr;
 };
 }

@@ -11,7 +11,7 @@
 #include <KCalendarCore/Incidence>
 
 #include <QDialog>
-
+#include <memory>
 namespace Ui
 {
 class AlarmDialog;
@@ -53,7 +53,7 @@ public:
 
 private:
     void fillCombo();
-    Ui::AlarmDialog *const mUi;
+    const std::unique_ptr<Ui::AlarmDialog> mUi;
     const KCalendarCore::Incidence::IncidenceType mIncidenceType;
     bool mAllowBeginReminders = true;
     bool mAllowEndReminders = true;
