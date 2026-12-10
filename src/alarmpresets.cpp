@@ -32,8 +32,7 @@ static int sDefaultAlarmOffset = 0; // We must save it, so we can detect that co
 
 static int configuredReminderTimeInMinutes()
 {
-    QList<int> units;
-    units << 1 << 60 << (24 * 60);
+    static constexpr int units[] = {1, 60, 24 * 60};
 
     const int configuredUnits = KCalPrefs::instance()->reminderTimeUnits();
     const int unitsToUse = configuredUnits >= 0 && configuredUnits <= 2 ? configuredUnits : 0;
