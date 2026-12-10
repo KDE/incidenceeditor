@@ -46,6 +46,9 @@ EditorConfig *EditorConfig::instance()
 
 void EditorConfig::setEditorConfig(EditorConfig *config)
 {
+    if (config == EditorConfigPrivate::config) {
+        return;
+    }
     delete EditorConfigPrivate::config;
     EditorConfigPrivate::config = config;
     qAddPostRoutine(EditorConfigPrivate::cleanup_config);
