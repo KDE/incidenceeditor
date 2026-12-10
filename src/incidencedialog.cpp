@@ -608,8 +608,8 @@ void IncidenceDialogPrivate::load(const Akonadi::Item &item)
         mUi->mTabWidget->removeTab(AttachmentsTab);
         mUi->mTabWidget->removeTab(RecurrenceTab);
         mUi->mTabWidget->removeTab(AlarmsTab);
-        mUi->mTabWidget->removeTab(AttendeesTab);
         mUi->mTabWidget->removeTab(ResourcesTab);
+        mUi->mTabWidget->removeTab(AttendeesTab);
     }
 
     mEditor->load(Akonadi::CalendarUtils::incidence(item));
