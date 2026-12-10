@@ -9,7 +9,6 @@ target_link_libraries(
     Qt::Gui
     Qt::Widgets
     KPim6::IncidenceEditor
-    KPim6::Libkdepim
     KPim6::LdapCore
 )
 

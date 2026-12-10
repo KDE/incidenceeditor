@@ -22,7 +22,6 @@ macro(IE_UNIT_TESTS)
             ${grant_lib}
             KF6::CalendarCore
             KPim6::IncidenceEditor
-            KPim6::Libkdepim
         )
     endforeach()
 endmacro()
@@ -65,7 +64,6 @@ target_link_libraries(
     KF6::CalendarCore
     Qt::Test
     KPim6::IncidenceEditor
-    KF6::Completion
 )
 
 add_executable(testindividualmaildialog testindividualmaildialog.cpp)
@@ -89,9 +87,7 @@ add_akonadi_isolated_test(
   LINK_LIBRARIES Qt::Test
   Qt::Widgets
   KPim6::AkonadiWidgets
-  KF6::Completion
   KPim6::IncidenceEditor
   KPim6::PimTextEdit
-  KPim6::Libkdepim
   KF6::WidgetsAddons
 )
