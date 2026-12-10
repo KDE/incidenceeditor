@@ -215,7 +215,7 @@ void ItemEditorPrivate::setupMonitor()
 {
     Q_Q(EditorItemManager); // NOLINT(misc-const-correctness)
     delete mItemMonitor;
-    mItemMonitor = new Akonadi::Monitor;
+    mItemMonitor = new Akonadi::Monitor(q);
     mItemMonitor->setObjectName("EditorItemManagerMonitor"_L1);
     mItemMonitor->ignoreSession(Akonadi::Session::defaultSession());
     mItemMonitor->itemFetchScope().fetchFullPayload();

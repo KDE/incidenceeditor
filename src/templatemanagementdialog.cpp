@@ -181,7 +181,7 @@ void TemplateManagementDialog::slotRemoveTemplate()
     int const current = m_base.m_listBox->row(item);
 
     m_templates.removeAll(item->text());
-    m_base.m_listBox->takeItem(current);
+    delete m_base.m_listBox->takeItem(current);
     QListWidgetItem *newItem = m_base.m_listBox->item(qMax(current - 1, 0));
     if (newItem) {
         newItem->setSelected(true);
