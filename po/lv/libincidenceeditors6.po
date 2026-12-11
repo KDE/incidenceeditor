@@ -1,0 +1,2961 @@
+# Latvian translation for incidenceeditor.
+# This file is distributed under the same license as the incidenceeditor package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: incidenceeditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-11 01:06+0000\n"
+"PO-Revision-Date: 2026-12-09 11:27+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: alarmdialog.cpp:27
+#, kde-format
+msgctxt "@title:window"
+msgid "Create a new reminder"
+msgstr "Izveidot jaunu atgādinājumu"
+
+#: alarmdialog.cpp:67
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit existing reminder"
+msgstr "Rediģēt esošu atgādinājumu"
+
+#: alarmdialog.cpp:192
+#, kde-format
+msgid "Before the to-do starts"
+msgstr "Pirms uzdevuma sākuma"
+
+#: alarmdialog.cpp:192
+#, kde-format
+msgid "After the to-do starts"
+msgstr "Pēc uzdevuma sākuma"
+
+#: alarmdialog.cpp:196
+#, kde-format
+msgid "Before the to-do is due"
+msgstr "Pirms uzdevuma termiņa"
+
+#: alarmdialog.cpp:196
+#, kde-format
+msgid "After the to-do is due"
+msgstr "Pēc uzdevuma termiņa"
+
+#: alarmdialog.cpp:200
+#, kde-format
+msgid "Before the event starts"
+msgstr "Pirms notikuma sākuma"
+
+#: alarmdialog.cpp:200
+#, kde-format
+msgid "After the event starts"
+msgstr "Pēc notikuma sākuma"
+
+#: alarmdialog.cpp:203
+#, kde-format
+msgid "Before the event ends"
+msgstr "Pirms notikuma beigām"
+
+#: alarmdialog.cpp:203
+#, kde-format
+msgid "After the event ends"
+msgstr "Pēc notikuma beigām"
+
+#: alarmpresets.cpp:83
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "At start"
+msgstr "Sākuma brīdī"
+
+#: alarmpresets.cpp:85
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 minute before start"
+msgid_plural "%1 minutes before start"
+msgstr[0] "%1 minūti pirms sākuma"
+msgstr[1] "%1 minūtes pirms sākuma"
+msgstr[2] "%1 minūtes pirms sākuma"
+
+#: alarmpresets.cpp:87
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 hour before start"
+msgid_plural "%1 hours before start"
+msgstr[0] "%1 stundu pirms sākuma"
+msgstr[1] "%1 stundas pirms sākuma"
+msgstr[2] "%1 stundas pirms sākuma"
+
+#: alarmpresets.cpp:89
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 day before start"
+msgid_plural "%1 days before start"
+msgstr[0] "%1 dienu pirms sākuma"
+msgstr[1] "%1 dienas pirms sākuma"
+msgstr[2] "%1 dienas pirms sākuma"
+
+#: alarmpresets.cpp:103
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "When due"
+msgstr "Termiņa brīdī"
+
+#: alarmpresets.cpp:105
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 minute before due"
+msgid_plural "%1 minutes before due"
+msgstr[0] "%1 minūti pirms termiņa"
+msgstr[1] "%1 minūtes pirms termiņa"
+msgstr[2] "%1 minūtes pirms termiņa"
+
+#: alarmpresets.cpp:107
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 hour before due"
+msgid_plural "%1 hours before due"
+msgstr[0] "%1 stundu pirms termiņa"
+msgstr[1] "%1 stundas pirms termiņa"
+msgstr[2] "%1 stundas pirms termiņa"
+
+#: alarmpresets.cpp:109
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 day before due"
+msgid_plural "%1 days before due"
+msgstr[0] "%1 dienu pirms termiņa"
+msgstr[1] "%1 dienas pirms termiņa"
+msgstr[2] "%1 dienas pirms termiņa"
+
+#: attachmenteditdialog.cpp:36
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Attachment"
+msgstr "Rediģēt pielikumu"
+
+#: attachmenteditdialog.cpp:55
+#, kde-format
+msgctxt "@label unknown mimetype"
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: attachmenteditdialog.cpp:109
+#, kde-format
+msgctxt "@label"
+msgid "New attachment"
+msgstr "Jauns pielikums"
+
+#: attendeeline.cpp:142 incidenceattendee.cpp:68
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Request Response"
+msgstr "Pieprasīt atbildi"
+
+#: attendeeline.cpp:143 incidenceattendee.cpp:69
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Request No Response"
+msgstr "Nepieprasīt atbildi"
+
+#: attendeeline.cpp:145 attendeelineeditdelegate.cpp:22
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enter the name or email address of the attendee."
+msgstr "Ievadiet dalībnieka vārdu vai e-pasta adresi."
+
+#: attendeeline.cpp:148 incidenceattendee.cpp:71
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Edits the current attendance status of the attendee."
+msgstr "Rediģē dalībnieka pašreizējo dalības statusu."
+
+#: attendeeline.cpp:150 incidenceattendee.cpp:73 schedulingdialog.cpp:100
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Edits the role of the attendee."
+msgstr "Rediģē dalībnieka lomu."
+
+#: attendeeline.cpp:153 attendeelineeditdelegate.cpp:24
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"The email address or name of the attendee. An invitation can be sent to the "
+"user if an email address is provided."
+msgstr ""
+"Dalībnieka e-pasta adrese vai vārds. Ja ir norādīta e-pasta adrese, "
+"dalībniekam var nosūtīt uzaicinājumu."
+
+#: attendeeline.cpp:158 incidenceattendee.cpp:75
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Request a response from the attendee"
+msgstr "Pieprasīt dalībniekam atbildi"
+
+#: attendeeline.cpp:160 incidenceattendee.cpp:77
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Edits whether to send an email to the attendee to request a response "
+"concerning attendance."
+msgstr ""
+"Norāda, vai dalībniekam nosūtīt e-pasta vēstuli ar lūgumu atbildēt, vai viņš "
+"piedalīsies."
+
+#: attendeetablemodel.cpp:64
+#, kde-format
+msgid "Free"
+msgstr "Brīvs"
+
+#: attendeetablemodel.cpp:66
+#, kde-format
+msgid "Busy"
+msgstr "Aizņemts"
+
+#: attendeetablemodel.cpp:68
+#, kde-format
+msgid "Accepted"
+msgstr "Pieņemts"
+
+#: attendeetablemodel.cpp:71
+#, kde-format
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: attendeetablemodel.cpp:152
+#, kde-format
+msgctxt "vCard attendee role"
+msgid "Role"
+msgstr "Loma"
+
+#: attendeetablemodel.cpp:154
+#, kde-format
+msgctxt "Attendees  (name+emailaddress)"
+msgid "Name"
+msgstr "Vārds"
+
+#: attendeetablemodel.cpp:156
+#, kde-format
+msgctxt "Is attendee available for incidence"
+msgid "Available"
+msgstr "Pieejams"
+
+#: attendeetablemodel.cpp:158
+#, kde-format
+msgctxt "Status of attendee in an incidence (accepted, declined, delegated, …)"
+msgid "Status"
+msgstr "Statuss"
+
+#: attendeetablemodel.cpp:160
+#, kde-format
+msgctxt "Type of calendar user (vCard attribute)"
+msgid "User Type"
+msgstr "Lietotāja tips"
+
+#: attendeetablemodel.cpp:162
+#, kde-format
+msgctxt "Has attendee to respond to the invitation"
+msgid "Response"
+msgstr "Atbilde"
+
+#: attendeetablemodel.cpp:164
+#, kde-format
+msgctxt "Attendee name"
+msgid "Name"
+msgstr "Vārds"
+
+#: attendeetablemodel.cpp:166
+#, kde-format
+msgctxt "Attendee email"
+msgid "Email"
+msgstr "E-pasts"
+
+#: freebusyganttproxymodel.cpp:75
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Free/Busy Period"
+msgstr "Brīvā/aizņemtā laika posms"
+
+#: freebusyganttproxymodel.cpp:78
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Summary:"
+msgstr "Kopsavilkums:"
+
+#: freebusyganttproxymodel.cpp:83
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Location:"
+msgstr "Vieta:"
+
+#: freebusyganttproxymodel.cpp:87
+#, kde-format
+msgctxt "@info:tooltip period start time"
+msgid "Start:"
+msgstr "Sākums:"
+
+#: freebusyganttproxymodel.cpp:95
+#, kde-format
+msgctxt "@info:tooltip period end time"
+msgid "End:"
+msgstr "Beigas:"
+
+#: incidencealarm.cpp:173
+#, kde-format
+msgctxt "@info"
+msgid "Google allows at most 5 reminders"
+msgstr "Google atļauj ne vairāk kā 5 atgādinājumus"
+
+#: incidencealarm.cpp:280
+#, kde-format
+msgctxt "Disable currently selected reminder"
+msgid "Disable"
+msgstr "Izslēgt"
+
+#: incidencealarm.cpp:282
+#, kde-format
+msgctxt "Enable currently selected reminder"
+msgid "Enable"
+msgstr "Ieslēgt"
+
+#: incidencealarm.cpp:300
+#, kde-format
+msgctxt "Alarm action"
+msgid "Display a dialog"
+msgstr "Parādīt dialoglodziņu"
+
+#: incidencealarm.cpp:303
+#, kde-format
+msgctxt "Alarm action"
+msgid "Play an audio file"
+msgstr "Atskaņot audio datni"
+
+#: incidencealarm.cpp:306
+#, kde-format
+msgctxt "Alarm action"
+msgid "Invalid Reminder."
+msgstr "Nederīgs atgādinājums."
+
+#: incidencealarm.cpp:312
+#, kde-format
+msgctxt "The reminder is set to X minutes before/after the event"
+msgid "1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 minūti"
+msgstr[1] "%1 minūtes"
+msgstr[2] "%1 minūtes"
+
+#: incidencealarm.cpp:317
+#, kde-format
+msgctxt "The reminder is set to X days before/after the event"
+msgid "1 day"
+msgid_plural "%1 days"
+msgstr[0] "%1 dienu"
+msgstr[1] "%1 dienas"
+msgstr[2] "%1 dienas"
+
+#: incidencealarm.cpp:320
+#, kde-format
+msgctxt "The reminder is set to X hours before/after the event"
+msgid "1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 stundu"
+msgstr[1] "%1 stundas"
+msgstr[2] "%1 stundas"
+
+#: incidencealarm.cpp:325
+#, kde-format
+msgctxt "The reminder is configured to repeat after snooze"
+msgid "(Repeats)"
+msgstr "(atkārtojas)"
+
+#. i18n: These series of strings are used to show the user a description of
+#. the alarm. %1 is replaced by one of the actions above, %2 is replaced by
+#. one of the time units above, %3 is the (Repeats) part that will be used
+#. in case of repetition of the alarm.
+#: incidencealarm.cpp:335
+#, kde-format
+msgid "%1 %2 after the to-do started %3"
+msgstr "%1 %2 pēc uzdevuma sākuma %3"
+
+#: incidencealarm.cpp:337
+#, kde-format
+msgid "%1 %2 after the event started %3"
+msgstr "%1 %2 pēc notikuma sākuma %3"
+
+#: incidencealarm.cpp:341
+#, kde-format
+msgid "%1 %2 before the to-do starts %3"
+msgstr "%1 %2 pirms uzdevuma sākuma %3"
+
+#: incidencealarm.cpp:343
+#, kde-format
+msgid "%1 %2 before the event starts %3"
+msgstr "%1 %2 pirms notikuma sākuma %3"
+
+#: incidencealarm.cpp:347
+#, kde-format
+msgid "%1 %2 after the to-do is due %3"
+msgstr "%1 %2 pēc uzdevuma termiņa %3"
+
+#: incidencealarm.cpp:349
+#, kde-format
+msgid "%1 %2 after the event ends %3"
+msgstr "%1 %2 pēc notikuma beigām %3"
+
+#: incidencealarm.cpp:353
+#, kde-format
+msgid "%1 %2 before the to-do is due %3"
+msgstr "%1 %2 pirms uzdevuma termiņa %3"
+
+#: incidencealarm.cpp:355
+#, kde-format
+msgid "%1 %2 before the event ends %3"
+msgstr "%1 %2 pirms notikuma beigām %3"
+
+#: incidencealarm.cpp:361
+#, kde-format
+msgid "%1 %2 after the to-do started %3 (Disabled)"
+msgstr "%1 %2 pēc uzdevuma sākuma %3 (izslēgts)"
+
+#: incidencealarm.cpp:363
+#, kde-format
+msgid "%1 %2 after the event started %3 (Disabled)"
+msgstr "%1 %2 pēc notikuma sākuma %3 (izslēgts)"
+
+#: incidencealarm.cpp:367
+#, kde-format
+msgid "%1 %2 before the to-do starts %3 (Disabled)"
+msgstr "%1 %2 pirms uzdevuma sākuma %3 (izslēgts)"
+
+#: incidencealarm.cpp:369
+#, kde-format
+msgid "%1 %2 before the event starts %3 (Disabled)"
+msgstr "%1 %2 pirms notikuma sākuma %3 (izslēgts)"
+
+#: incidencealarm.cpp:373
+#, kde-format
+msgid "%1 %2 after the to-do is due %3 (Disabled)"
+msgstr "%1 %2 pēc uzdevuma termiņa %3 (izslēgts)"
+
+#: incidencealarm.cpp:375
+#, kde-format
+msgid "%1 %2 after the event ends %3 (Disabled)"
+msgstr "%1 %2 pēc notikuma beigām %3 (izslēgts)"
+
+#: incidencealarm.cpp:379
+#, kde-format
+msgid "%1 %2 before the to-do is due %3 (Disabled)"
+msgstr "%1 %2 pirms uzdevuma termiņa %3 (izslēgts)"
+
+#: incidencealarm.cpp:381
+#, kde-format
+msgid "%1 %2 before the event ends %3 (Disabled)"
+msgstr "%1 %2 pirms notikuma beigām %3 (izslēgts)"
+
+#: incidencealarm.cpp:389
+#, kde-format
+msgid "%1 when the to-do starts"
+msgstr "%1 uzdevuma sākuma brīdī"
+
+#: incidencealarm.cpp:391
+#, kde-format
+msgid "%1 when the event starts"
+msgstr "%1 notikuma sākuma brīdī"
+
+#: incidencealarm.cpp:393
+#, kde-format
+msgid "%1 when the to-do is due"
+msgstr "%1 uzdevuma termiņa brīdī"
+
+#: incidencealarm.cpp:395
+#, kde-format
+msgid "%1 when the event ends"
+msgstr "%1 notikuma beigu brīdī"
+
+#: incidencealarm.cpp:399
+#, kde-format
+msgid "%1 when the to-do starts (Disabled)"
+msgstr "%1 uzdevuma sākuma brīdī (izslēgts)"
+
+#: incidencealarm.cpp:401
+#, kde-format
+msgid "%1 when the event starts (Disabled)"
+msgstr "%1 notikuma sākuma brīdī (izslēgts)"
+
+#: incidencealarm.cpp:403
+#, kde-format
+msgid "%1 when the to-do is due (Disabled)"
+msgstr "%1 uzdevuma termiņa brīdī (izslēgts)"
+
+#: incidencealarm.cpp:405
+#, kde-format
+msgid "%1 when the event ends (Disabled)"
+msgstr "%1 notikuma beigu brīdī (izslēgts)"
+
+#: incidencealarm.cpp:413
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Google allows at most 5 reminders. Please remove some reminders before "
+"continuing."
+msgstr ""
+"Google atļauj ne vairāk kā 5 atgādinājumus. Pirms turpināt, noņemiet dažus "
+"atgādinājumus."
+
+#: incidenceattachment.cpp:136
+#, kde-format
+msgctxt "@title"
+msgid "Add Attachment"
+msgstr "Pievienot pielikumu"
+
+#: incidenceattachment.cpp:199
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Do you really want to remove these attachments?\n"
+"%1"
+msgstr ""
+"Vai tiešām vēlaties noņemt šos pielikumus?\n"
+"%1"
+
+#: incidenceattachment.cpp:200
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Attachments?"
+msgstr "Noņemt pielikumus?"
+
+#: incidenceattachment.cpp:238
+#, kde-format
+msgctxt "@title"
+msgid "Save Attachment"
+msgstr "Saglabāt pielikumu"
+
+#: incidenceattachment.cpp:409
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Link here"
+msgstr "&Saistīt šeit"
+
+#: incidenceattachment.cpp:420 incidenceattachment.cpp:423
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Copy here"
+msgstr "&Kopēt šeit"
+
+#: incidenceattachment.cpp:427
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "C&ancel"
+msgstr "&Atcelt"
+
+#: incidenceattachment.cpp:481
+#, kde-format
+msgctxt "@action:inmenu open the attachment in a viewer"
+msgid "&Open"
+msgstr "&Atvērt"
+
+#: incidenceattachment.cpp:486
+#, kde-format
+msgctxt "@action:inmenu save the attachment to a file"
+msgid "Save As…"
+msgstr "Saglabāt kā…"
+
+#: incidenceattachment.cpp:503
+#, kde-format
+msgctxt "@action:inmenu remove the attachment"
+msgid "&Remove"
+msgstr "&Noņemt"
+
+#: incidenceattachment.cpp:511
+#, kde-format
+msgctxt "@action:inmenu show a dialog used to edit the attachment"
+msgid "&Properties…"
+msgstr "Īpašī&bas…"
+
+#: incidenceattachment.cpp:521
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Displays items (files, mail, etc.) that have been associated with this event "
+"or to-do."
+msgstr ""
+"Parāda vienumus (datnes, e-pasta vēstules u. c.), kas ir piesaistīti šim "
+"notikumam vai uzdevumam."
+
+#: incidenceattendee.cpp:216
+#, kde-format
+msgctxt "@info"
+msgid ""
+"%1 does not look like a valid email address. Are you sure you want to invite "
+"this participant?"
+msgstr ""
+"%1 neizskatās pēc derīgas e-pasta adreses. Vai tiešām vēlaties uzaicināt šo "
+"dalībnieku?"
+
+#: incidenceattendee.cpp:219
+#, kde-format
+msgctxt "@title:window"
+msgid "Invalid Email Address"
+msgstr "Nederīga e-pasta adrese"
+
+#: incidenceattendee.cpp:220
+#, kde-format
+msgctxt "@action:button"
+msgid "Invite"
+msgstr "Uzaicināt"
+
+#: incidenceattendee.cpp:221
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Invite"
+msgstr "Neuzaicināt"
+
+#: incidenceattendee.cpp:448
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Attendees"
+msgstr "Izvēlēties dalībniekus"
+
+#: incidenceattendee.cpp:632
+#, kde-format
+msgctxt "@label Shows the number of scheduling conflicts"
+msgid "%1 conflict"
+msgid_plural "%1 conflicts"
+msgstr[0] "%1 konflikts"
+msgstr[1] "%1 konflikti"
+msgstr[2] "%1 konfliktu"
+
+#: incidenceattendee.cpp:801
+#, kde-format
+msgctxt "@option"
+msgid ""
+"You are changing the organizer of this event. Since the organizer is also "
+"attending this event, would you like to change the corresponding attendee as "
+"well?"
+msgstr ""
+"Jūs maināt šī notikuma organizatoru. Tā kā organizators arī piedalās šajā "
+"notikumā, vai vēlaties mainīt arī atbilstošo dalībnieku?"
+
+#: incidenceattendee.cpp:805
+#, kde-format
+msgctxt "@action:button"
+msgid "Change Attendee"
+msgstr "Mainīt dalībnieku"
+
+#: incidenceattendee.cpp:806
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Change"
+msgstr "Nemainīt"
+
+#: incidencecompletionpriority.cpp:42
+#, kde-format
+msgctxt "Completion percentage label"
+msgid "%1%"
+msgstr "%1 %"
+
+#: incidencedatetime.cpp:230
+#, kde-format
+msgctxt "@action show or hide the time zone widgets"
+msgid "Time zones"
+msgstr "Laika joslas"
+
+#: incidencedatetime.cpp:580
+#, kde-format
+msgctxt "@info"
+msgid "The event you are creating ends in the past."
+msgstr "Notikums, ko veidojat, beidzas pagātnē."
+
+#: incidencedatetime.cpp:582
+#, kde-format
+msgctxt "@info"
+msgid "The event you are creating starts in the past."
+msgstr "Notikums, ko veidojat, sākas pagātnē."
+
+#: incidencedatetime.cpp:642
+#, kde-format
+msgctxt "@label The due date/time of a to-do"
+msgid "Due:"
+msgstr "Termiņš:"
+
+#: incidencedatetime.cpp:691
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The to-do you are creating is due in the past. Once saved, it will be "
+"adjusted for today's date"
+msgstr ""
+"Uzdevuma, ko veidojat, termiņš ir pagātnē. Pēc saglabāšanas tas tiks "
+"pārcelts uz šodienas datumu"
+
+#: incidencedatetime.cpp:694
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The to-do you are creating starts in the past. Once saved, it will be "
+"adjusted for today's date"
+msgstr ""
+"Uzdevums, ko veidojat, sākas pagātnē. Pēc saglabāšanas tas tiks pārcelts uz "
+"šodienas datumu"
+
+#: incidencedatetime.cpp:789 incidencedatetime.cpp:790
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Starts: %1"
+msgstr "Sākas: %1"
+
+#: incidencedatetime.cpp:792
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Starting Date"
+msgstr "Sākuma datums"
+
+#: incidencedatetime.cpp:793
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Starting Time"
+msgstr "Sākuma laiks"
+
+#: incidencedatetime.cpp:812 incidencedatetime.cpp:813
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Due on: %1"
+msgstr "Termiņš: %1"
+
+#: incidencedatetime.cpp:815 incidencedatetime.cpp:816
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Ends: %1"
+msgstr "Beidzas: %1"
+
+#: incidencedatetime.cpp:820
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Due Date"
+msgstr "Termiņa datums"
+
+#: incidencedatetime.cpp:821
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Due Time"
+msgstr "Termiņa laiks"
+
+#: incidencedatetime.cpp:823
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Ending Date"
+msgstr "Beigu datums"
+
+#: incidencedatetime.cpp:824
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Ending Time"
+msgstr "Beigu laiks"
+
+#: incidencedatetime.cpp:902
+#, kde-format
+msgctxt "@info"
+msgid "Invalid start date."
+msgstr "Nederīgs sākuma datums."
+
+#: incidencedatetime.cpp:907
+#, kde-format
+msgctxt "@info"
+msgid "Invalid start time."
+msgstr "Nederīgs sākuma laiks."
+
+#: incidencedatetime.cpp:915
+#, kde-format
+msgctxt "@info"
+msgid "Invalid end date."
+msgstr "Nederīgs beigu datums."
+
+#: incidencedatetime.cpp:920
+#, kde-format
+msgctxt "@info"
+msgid "Invalid end time."
+msgstr "Nederīgs beigu laiks."
+
+#: incidencedatetime.cpp:931
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The event ends before it starts.\n"
+"Please correct dates and times."
+msgstr ""
+"Notikums beidzas, pirms tas sākas.\n"
+"Lūdzu, izlabojiet datumus un laikus."
+
+#: incidencedatetime.cpp:935
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The to-do is due before it starts.\n"
+"Please correct dates and times."
+msgstr ""
+"Uzdevuma termiņš ir pirms tā sākuma.\n"
+"Lūdzu, izlabojiet datumus un laikus."
+
+#: incidencedefaults.cpp:68
+#, kde-format
+msgctxt "@label"
+msgid "no (valid) identities found"
+msgstr "nav atrasta neviena (derīga) identitāte"
+
+#: incidencedefaults.cpp:345
+#, kde-format
+msgctxt "@label attachment contains binary data"
+msgid "[Binary data]"
+msgstr "[Binārie dati]"
+
+#: incidencedefaults.cpp:475
+#, kde-format
+msgctxt "@label invalid email address marker"
+msgid "invalid@email.address"
+msgstr "nederiga@epasta.adrese"
+
+#: incidencedescription.cpp:103
+#, kde-format
+msgctxt "@action Enable or disable rich text editing"
+msgid "Enable rich text"
+msgstr "Ieslēgt formatētu tekstu"
+
+#: incidencedescription.cpp:107
+#, kde-format
+msgctxt "@action Enable or disable rich text editing"
+msgid "Disable rich text"
+msgstr "Izslēgt formatētu tekstu"
+
+#: incidencedialog.cpp:247
+#, kde-format
+msgctxt "@info"
+msgid "Select a valid collection first."
+msgstr "Vispirms izvēlieties derīgu kolekciju."
+
+#: incidencedialog.cpp:270
+#, kde-format
+msgctxt "@title:tab Tab to configure the reminders of an event or todo"
+msgid "Reminder (%1)"
+msgstr "Atgādinājums (%1)"
+
+#: incidencedialog.cpp:272
+#, kde-format
+msgctxt "@title:tab Tab to configure the reminders of an event or todo"
+msgid "Reminder"
+msgstr "Atgādinājums"
+
+#: incidencedialog.cpp:280
+#, kde-format
+msgctxt "@title:tab Tab to configure the recurrence of an event or todo"
+msgid "Rec&urrence"
+msgstr "At&kārtošanās"
+
+#: incidencedialog.cpp:290
+#, kde-format
+msgctxt "@title:tab Daily recurring event, capital first letter only"
+msgid " (D)"
+msgstr " (D)"
+
+#: incidencedialog.cpp:293
+#, kde-format
+msgctxt "@title:tab Weekly recurring event, capital first letter only"
+msgid " (W)"
+msgstr " (N)"
+
+#: incidencedialog.cpp:296
+#, kde-format
+msgctxt "@title:tab Monthly recurring event, capital first letter only"
+msgid " (M)"
+msgstr " (M)"
+
+#: incidencedialog.cpp:299
+#, kde-format
+msgctxt "@title:tab Yearly recurring event, capital first letter only"
+msgid " (Y)"
+msgstr " (G)"
+
+#: incidencedialog.cpp:302
+#, kde-format
+msgctxt "@title:tab Exception to a recurring event, capital first letter only"
+msgid " (E)"
+msgstr " (I)"
+
+#: incidencedialog.cpp:336
+#, kde-format
+msgctxt "@info"
+msgid "Unable to find template '%1'."
+msgstr "Veidne „%1“ nav atrasta."
+
+#: incidencedialog.cpp:342
+#, kde-format
+msgctxt "@info"
+msgid "Error loading template file '%1'."
+msgstr "Kļūda, ielādējot veidnes datni „%1“."
+
+#: incidencedialog.cpp:348
+#, kde-format
+msgctxt "@info"
+msgid "Template does not contain a valid incidence."
+msgstr "Veidnē nav derīga ieraksta."
+
+#: incidencedialog.cpp:356
+#, kde-format
+msgctxt "@info/plain"
+msgid "New from template: %1"
+msgstr "Jauns no veidnes: %1"
+
+#: incidencedialog.cpp:448
+#, kde-format
+msgctxt "@title:tab Tab to modify attachments of an event or todo"
+msgid "Attac&hments (%1)"
+msgstr "Pie&likumi (%1)"
+
+#: incidencedialog.cpp:450
+#, kde-format
+msgctxt "@title:tab Tab to modify attachments of an event or todo"
+msgid "Attac&hments"
+msgstr "Pie&likumi"
+
+#: incidencedialog.cpp:457
+#, kde-format
+msgctxt "@title:tab Tab to modify attendees of an event or todo"
+msgid "&Attendees (%1)"
+msgstr "&Dalībnieki (%1)"
+
+#: incidencedialog.cpp:459
+#, kde-format
+msgctxt "@title:tab Tab to modify attendees of an event or todo"
+msgid "&Attendees"
+msgstr "&Dalībnieki"
+
+#: incidencedialog.cpp:466
+#, kde-format
+msgctxt "@title:tab Tab to modify attendees of an event or todo"
+msgid "&Resources (%1)"
+msgstr "&Resursi (%1)"
+
+#: incidencedialog.cpp:468
+#, kde-format
+msgctxt "@title:tab Tab to modify attendees of an event or todo"
+msgid "&Resources"
+msgstr "&Resursi"
+
+#: incidencedialog.cpp:490
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Unable to store the incidence in the calendar. Try again?\n"
+"\n"
+" Reason: %1"
+msgstr ""
+"Neizdevās saglabāt ierakstu kalendārā. Mēģināt vēlreiz?\n"
+"\n"
+" Iemesls: %1"
+
+#: incidencedialog.cpp:494
+#, kde-format
+msgctxt "@action:button"
+msgid "Retry"
+msgstr "Mēģināt vēlreiz"
+
+#: incidencedialog.cpp:514
+#, kde-format
+msgctxt "@info/plain the calendar contains todos"
+msgid "Todo"
+msgstr "uzdevumi"
+
+#: incidencedialog.cpp:516
+#, kde-format
+msgctxt "@info/plain the calendar contains events"
+msgid "Event"
+msgstr "notikumi"
+
+#: incidencedialog.cpp:522
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>You have not set a default %1 calendar yet.</para><para>Setting a "
+"default calendar will make creating new incidences faster and easier with "
+"less chance of filing them into the wrong folder.</para><para>Would you like "
+"to set your default %2 calendar to <resource>%3</resource>?</para>"
+msgstr ""
+"<para>Noklusējuma kalendārs (%1) vēl nav iestatīts.</para><para>Ja "
+"iestatīsiet noklusējuma kalendāru, jaunus ierakstus varēsiet izveidot ātrāk "
+"un vieglāk, un būs mazāka iespēja tos ielikt nepareizā mapē.</para><para>Vai "
+"vēlaties iestatīt <resource>%3</resource> kā noklusējuma kalendāru (%2)?</"
+"para>"
+
+#: incidencedialog.cpp:532
+#, kde-format
+msgctxt "@title:window"
+msgid "Set Default %1 Calendar?"
+msgstr "Iestatīt noklusējuma kalendāru (%1)?"
+
+#: incidencedialog.cpp:533
+#, kde-format
+msgctxt "@action:button"
+msgid "Set As Default"
+msgstr "Iestatīt kā noklusējumu"
+
+#: incidencedialog.cpp:534
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Set"
+msgstr "Neiestatīt"
+
+#: incidencedialog.cpp:730
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Save current changes"
+msgstr "Saglabāt pašreizējās izmaiņas"
+
+#: incidencedialog.cpp:731
+#, kde-format
+msgctxt "@action:button"
+msgid "Save changes and close dialog"
+msgstr "Saglabāt izmaiņas un aizvērt dialoglodziņu"
+
+#: incidencedialog.cpp:732
+#, kde-format
+msgctxt "@action:button"
+msgid "Discard changes and close dialog"
+msgstr "Atmest izmaiņas un aizvērt dialoglodziņu"
+
+#: incidencedialog.cpp:736
+#, kde-format
+msgctxt "@action:button"
+msgid "&Templates…"
+msgstr "&Veidnes…"
+
+#: incidencedialog.cpp:738
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Manage templates for this item"
+msgstr "Pārvaldīt šī vienuma veidnes"
+
+#: incidencedialog.cpp:740
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Push this button to show a dialog that helps you manage a set of templates. "
+"Templates can make creating new items easier and faster by putting your "
+"favorite default values into the editor automatically."
+msgstr ""
+"Nospiediet šo pogu, lai atvērtu dialoglodziņu veidņu kopas pārvaldīšanai. Ar "
+"veidnēm jaunus vienumus var izveidot vieglāk un ātrāk, jo redaktorā "
+"automātiski tiek ievietotas Jūsu iecienītās noklusējuma vērtības."
+
+#: incidencedialog.cpp:838 incidencedialog.cpp:863 incidencedialog.cpp:883
+#, kde-format
+msgctxt "@info"
+msgid "Do you really want to cancel?"
+msgstr "Vai tiešām vēlaties atcelt?"
+
+#: incidencedialog.cpp:839 incidencedialog.cpp:864 incidencedialog.cpp:884
+#, kde-format
+msgctxt "@title:window"
+msgid "KOrganizer Confirmation"
+msgstr "„KOrganizer“ apstiprinājums"
+
+#: incidencedialog.cpp:840 incidencedialog.cpp:865 incidencedialog.cpp:885
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel Editing"
+msgstr "Atcelt rediģēšanu"
+
+#: incidencedialog.cpp:841 incidencedialog.cpp:866 incidencedialog.cpp:886
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Cancel"
+msgstr "Neatcelt"
+
+#. i18n: ectx: label, entry (DefaultEmailAttachMethod), group (AttachmentHandling)
+#: incidenceeditor.kcfg:7
+#, kde-format
+msgid "Default Email Attachment Method"
+msgstr "Noklusējuma veids, kā pievienot e-pasta vēstules"
+
+#. i18n: ectx: tooltip, entry (DefaultEmailAttachMethod), group (AttachmentHandling)
+#: incidenceeditor.kcfg:8
+#, kde-format
+msgid "Choose the default way of attaching dropped emails to an event"
+msgstr ""
+"Izvēlieties noklusējuma veidu, kā notikumam pievienot tajā ievilktas e-pasta "
+"vēstules"
+
+#. i18n: ectx: whatsthis, entry (DefaultEmailAttachMethod), group (AttachmentHandling)
+#: incidenceeditor.kcfg:9
+#, kde-format
+msgid "The default way of attaching dropped emails to an event"
+msgstr ""
+"Noklusējuma veids, kā notikumam pievienot tajā ievilktas e-pasta vēstules"
+
+#. i18n: ectx: label, entry (DefaultEmailAttachMethod), group (AttachmentHandling)
+#: incidenceeditor.kcfg:12
+#, kde-format
+msgid "Always ask"
+msgstr "Vienmēr jautāt"
+
+#. i18n: ectx: label, entry (DefaultEmailAttachMethod), group (AttachmentHandling)
+#: incidenceeditor.kcfg:15
+#, kde-format
+msgid "Only attach link to message"
+msgstr "Pievienot tikai saiti uz vēstuli"
+
+#. i18n: ectx: label, entry (DefaultEmailAttachMethod), group (AttachmentHandling)
+#: incidenceeditor.kcfg:18
+#, kde-format
+msgid "Attach complete message"
+msgstr "Pievienot visu vēstuli"
+
+#. i18n: ectx: label, entry (DefaultEmailAttachMethod), group (AttachmentHandling)
+#: incidenceeditor.kcfg:21
+#, kde-format
+msgid "Attach message without attachments"
+msgstr "Pievienot vēstuli bez tās pielikumiem"
+
+#: incidencerecurrence.cpp:135
+#, kde-format
+msgctxt ""
+"In several of the messages below, an ordinal number is substituted into the "
+"message. Translate this as \"0\" if English ordinal suffixes should be added "
+"(1st, 22nd, 123rd); translate this as \"1\" if just the number itself should "
+"be substituted (1, 22, 123)."
+msgid "0"
+msgstr "1"
+
+#: incidencerecurrence.cpp:448
+#, kde-format
+msgid ""
+"A recurring event or to-do must occur at least once. Adjust the recurring "
+"parameters."
+msgstr ""
+"Atkārtotam notikumam vai uzdevumam jānotiek vismaz vienreiz. Pielāgojiet "
+"atkārtošanās iestatījumus."
+
+#: incidencerecurrence.cpp:454
+#, kde-format
+msgid "The incidence's start date is invalid."
+msgstr "Ieraksta sākuma datums nav derīgs."
+
+#: incidencerecurrence.cpp:460
+#, kde-format
+msgctxt "@info"
+msgid "The recurrence end date is invalid."
+msgstr "Atkārtošanās beigu datums nav derīgs."
+
+#: incidencerecurrence.cpp:503
+#, kde-format
+msgctxt "example: the 30th"
+msgid "the %1"
+msgstr "%1. datums"
+
+#: incidencerecurrence.cpp:506
+#, kde-format
+msgctxt "example: the 4th to last day"
+msgid "the %1 to last day"
+msgstr "%1. diena no beigām"
+
+#: incidencerecurrence.cpp:509
+#, kde-format
+msgctxt "example: the 5th Wednesday"
+msgid "the %1 %2"
+msgstr "%1. %2"
+
+#: incidencerecurrence.cpp:515
+#, kde-format
+msgctxt "example: the last Wednesday"
+msgid "the last %1"
+msgstr "pēdējā %1"
+
+#: incidencerecurrence.cpp:517
+#, kde-format
+msgctxt "example: the 5th to last Wednesday"
+msgid "the %1 to last %2"
+msgstr "%1. %2 no beigām"
+
+#: incidencerecurrence.cpp:533
+#, kde-format
+msgctxt "example: the 5th of June"
+msgid "the %1 of %2"
+msgstr "%2, %1. datums"
+
+#: incidencerecurrence.cpp:536
+#, kde-format
+msgctxt "example: the 3rd to last day of June"
+msgid "the %1 to last day of %2"
+msgstr "%2, %1. diena no beigām"
+
+#: incidencerecurrence.cpp:539
+#, kde-format
+msgctxt "example: the 4th Wednesday of June"
+msgid "the %1 %2 of %3"
+msgstr "%3, %1. %2"
+
+#: incidencerecurrence.cpp:546
+#, kde-format
+msgctxt "example: the last Wednesday of June"
+msgid "the last %1 of %2"
+msgstr "%2, pēdējā %1"
+
+#: incidencerecurrence.cpp:551
+#, kde-format
+msgctxt "example: the 4th to last Wednesday of June"
+msgid "the %1 to last %2 of %3 "
+msgstr "%3, %1. %2 no beigām "
+
+#: incidencerecurrence.cpp:558
+#, kde-format
+msgctxt "example: the 15th day of the year"
+msgid "the %1 day of the year"
+msgstr "gada %1. diena"
+
+#: incidencerecurrence.cpp:573
+#, kde-format
+msgctxt "Recurrence ends after n occurrences"
+msgid "occurrence"
+msgid_plural "occurrences"
+msgstr[0] "reizes"
+msgstr[1] "reizēm"
+msgstr[2] "reizēm"
+
+#: incidencerecurrence.cpp:597
+#, kde-format
+msgctxt "repeat every N >weeks<"
+msgid "week"
+msgid_plural "weeks"
+msgstr[0] "nedēļas"
+msgstr[1] "nedēļām"
+msgstr[2] "nedēļām"
+
+#: incidencerecurrence.cpp:601
+#, kde-format
+msgctxt "repeat every N >months<"
+msgid "month"
+msgid_plural "months"
+msgstr[0] "mēneša"
+msgstr[1] "mēnešiem"
+msgstr[2] "mēnešiem"
+
+#: incidencerecurrence.cpp:605
+#, kde-format
+msgctxt "repeat every N >years<"
+msgid "year"
+msgid_plural "years"
+msgstr[0] "gada"
+msgstr[1] "gadiem"
+msgstr[2] "gadiem"
+
+#: incidencerecurrence.cpp:609
+#, kde-format
+msgctxt "repeat every N >days<"
+msgid "day"
+msgid_plural "days"
+msgstr[0] "dienas"
+msgstr[1] "dienām"
+msgstr[2] "dienām"
+
+#: incidencerecurrence.cpp:617
+#, kde-format
+msgctxt ""
+"repeat >every< N years/months/...; dynamic context 'type': 'd' days, 'w' "
+"weeks, 'm' months, 'y' years"
+msgid "every"
+msgid_plural "every"
+msgstr[0] "ik pēc"
+msgstr[1] "ik pēc"
+msgstr[2] "ik pēc"
+
+#: incidencewhatwhere.cpp:72
+#, kde-format
+msgctxt "@info"
+msgid "Please enter a summary."
+msgstr "Lūdzu, ievadiet kopsavilkumu."
+
+#: individualmailcomponentfactory.h:73 individualmailcomponentfactory.h:82
+#: individualmailcomponentfactory.h:90
+#, kde-format
+msgctxt "@action:button dialog positive answer"
+msgid "Send Email"
+msgstr "Nosūtīt e-pasta vēstuli"
+
+#: individualmailcomponentfactory.h:74 individualmailcomponentfactory.h:83
+#: individualmailcomponentfactory.h:91
+#, kde-format
+msgctxt "@action:button dialog negative answer"
+msgid "Do Not Send"
+msgstr "Nesūtīt"
+
+#: individualmaildialog.cpp:32
+#, kde-format
+msgctxt "@title:window"
+msgid "Group Scheduling Email"
+msgstr "Grupas plānošanas e-pasta vēstule"
+
+#: individualmaildialog.cpp:39
+#, kde-format
+msgctxt "@item:inlistbox ITIP Messages for one attendee"
+msgid "Send update"
+msgstr "Sūtīt atjauninājumu"
+
+#: individualmaildialog.cpp:40
+#, kde-format
+msgctxt "@item:inlistbox ITIP Messages for one attendee"
+msgid "Send no update"
+msgstr "Nesūtīt atjauninājumu"
+
+#: individualmaildialog.cpp:41
+#, kde-format
+msgctxt "@item:inlistbox ITIP Messages for one attendee"
+msgid "Edit mail"
+msgstr "Rediģēt vēstuli"
+
+#: individualmaildialog.cpp:42
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Options for this particular attendee."
+msgstr "Iespējas tieši šim dalībniekam."
+
+#: individualmaildialog.cpp:43
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Choose an option for this attendee."
+msgstr "Izvēlieties šī dalībnieka iespēju."
+
+#: individualmaildialog.cpp:115
+#, kde-format
+msgctxt "@action:button show list of attendees"
+msgid "Individual mailsettings <<"
+msgstr "Atsevišķu vēstuļu iestatījumi <<"
+
+#: individualmaildialog.cpp:117
+#, kde-format
+msgctxt "@action:button show list of attendees"
+msgid "Individual mailsettings >>"
+msgstr "Atsevišķu vēstuļu iestatījumi >>"
+
+#: ldaputils.cpp:18
+#, kde-format
+msgctxt "ldap attribute cn"
+msgid "Common name"
+msgstr "Pilnais vārds"
+
+#: ldaputils.cpp:20
+#, kde-format
+msgctxt "ldap attribute mail"
+msgid "Email"
+msgstr "E-pasts"
+
+#: ldaputils.cpp:22
+#, kde-format
+msgctxt "ldap attribute givenname"
+msgid "Given name"
+msgstr "Vārds"
+
+#: ldaputils.cpp:24
+#, kde-format
+msgctxt "ldap attribute sn"
+msgid "Surname"
+msgstr "Uzvārds"
+
+#: ldaputils.cpp:26
+#, kde-format
+msgctxt "ldap attribute ou"
+msgid "Organization"
+msgstr "Organizācija"
+
+#: ldaputils.cpp:28
+#, kde-format
+msgctxt "ldap attribute objectClass"
+msgid "Object class"
+msgstr "Objekta klase"
+
+#: ldaputils.cpp:30
+#, kde-format
+msgctxt "ldap attribute description"
+msgid "Description"
+msgstr "Apraksts"
+
+#: ldaputils.cpp:32
+#, kde-format
+msgctxt "ldap attribute telephoneNumber"
+msgid "Telephone"
+msgstr "Tālrunis"
+
+#: ldaputils.cpp:34
+#, kde-format
+msgctxt "ldap attribute mobile"
+msgid "Mobile"
+msgstr "Mobilais"
+
+#: opencomposerjob.cpp:81
+#, kde-format
+msgctxt "errormessage: dbus is running but still no connection kmail"
+msgid "Cannot connect to email service"
+msgstr "Neizdevās savienoties ar e-pasta servisu"
+
+#: resourcemanagement.cpp:97
+#, kde-format
+msgctxt "@title:window"
+msgid "Resource Management"
+msgstr "Resursu pārvaldība"
+
+#: resourcemanagement.cpp:102
+#, kde-format
+msgctxt "@action:button add resource to attendeelist"
+msgid "Book resource"
+msgstr "Rezervēt resursu"
+
+#: schedulingdialog.cpp:33
+#, kde-format
+msgctxt "@title:window"
+msgid "Scheduling"
+msgstr "Plānošana"
+
+#: schedulingdialog.cpp:168
+#, kde-format
+msgctxt ""
+"@label Day of week followed by day of the month, then the month. Example: "
+"Monday, 12 June"
+msgid "%1, %2 %3"
+msgstr "%1, %2. %3"
+
+#: schedulingdialog.cpp:189
+#, kde-format
+msgctxt ""
+"@label This is a suffix following a time selecting widget. Example: "
+"[timeedit] to 10:00am"
+msgid "to %1"
+msgstr "līdz %1"
+
+#: templatemanagementdialog.cpp:39
+#, kde-format
+msgctxt "@title:window"
+msgid "Manage Event Templates"
+msgstr "Pārvaldīt notikumu veidnes"
+
+#: templatemanagementdialog.cpp:42
+#, kde-format
+msgctxt "@title:window"
+msgid "Manage To-do Templates"
+msgstr "Pārvaldīt uzdevumu veidnes"
+
+#: templatemanagementdialog.cpp:45
+#, kde-format
+msgctxt "@title:window"
+msgid "Manage Journal Templates"
+msgstr "Pārvaldīt dienasgrāmatas veidnes"
+
+#: templatemanagementdialog.cpp:116
+#, kde-format
+msgid "New Event Template"
+msgstr "Jauna notikuma veidne"
+
+#: templatemanagementdialog.cpp:119
+#, kde-format
+msgid "New To-do Template"
+msgstr "Jauna uzdevuma veidne"
+
+#: templatemanagementdialog.cpp:122
+#, kde-format
+msgid "New Journal Template"
+msgstr "Jauna dienasgrāmatas veidne"
+
+#: templatemanagementdialog.cpp:130
+#, kde-format
+msgid "Template Name"
+msgstr "Veidnes nosaukums"
+
+#: templatemanagementdialog.cpp:130
+#, kde-format
+msgid "Please enter a name for the new template:"
+msgstr "Lūdzu, ievadiet jaunās veidnes nosaukumu:"
+
+#: templatemanagementdialog.cpp:137
+#, kde-format
+msgid "A template with that name already exists, do you want to overwrite it?"
+msgstr "Veidne ar šādu nosaukumu jau pastāv. Vai vēlaties to pārrakstīt?"
+
+#: templatemanagementdialog.cpp:138
+#, kde-format
+msgctxt "@title:window"
+msgid "Duplicate Template Name"
+msgstr "Veidnes nosaukums atkārtojas"
+
+#: templatemanagementdialog.cpp:173
+#, kde-format
+msgid "Are you sure that you want to remove the template <b>%1</b>?"
+msgstr "Vai tiešām vēlaties noņemt veidni <b>%1</b>?"
+
+#: templatemanagementdialog.cpp:174
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Template"
+msgstr "Noņemt veidni"
+
+#: templatemanagementdialog.cpp:207
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Applying the template will overwrite changes you made to this incidence. Are "
+"you sure that you want to apply the template?"
+msgstr ""
+"Lietojot veidni, tiks pārrakstītas izmaiņas, ko veicāt šajā ierakstā. Vai "
+"tiešām vēlaties lietot veidni?"
+
+#: templatemanagementdialog.cpp:208
+#, kde-format
+msgctxt "@title:window"
+msgid "Apply Template"
+msgstr "Lietot veidni"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, AlarmDialog)
+#: ui/alarmdialog.ui:14
+#, kde-format
+msgid "Alarms"
+msgstr "Atgādinājumi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/alarmdialog.ui:32
+#, kde-format
+msgid "When:"
+msgstr "Kad:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, mAlarmOffset)
+#: ui/alarmdialog.ui:47
+#, kde-format
+msgid "Set the reminder trigger time"
+msgstr "Iestatīt atgādinājuma iedarbošanās laiku"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, mAlarmOffset)
+#: ui/alarmdialog.ui:50
+#, kde-format
+msgid ""
+"This spinbox allows you to set the reminder trigger time. The time unit is "
+"set in the combobox immediately adjacent."
+msgstr ""
+"Šajā laukā var iestatīt atgādinājuma iedarbošanās laiku. Laika vienību "
+"iestata blakus esošajā sarakstā."
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, mOffsetUnit)
+#: ui/alarmdialog.ui:72
+#, kde-format
+msgid "Select the reminder trigger time unit"
+msgstr "Izvēlieties atgādinājuma iedarbošanās laika vienību"
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, mOffsetUnit)
+#: ui/alarmdialog.ui:75
+#, kde-format
+msgid ""
+"This combobox allows you to set the units for the reminder trigger time. The "
+"trigger time value is set in the spinbox immediately adjacent."
+msgstr ""
+"Šajā sarakstā var iestatīt atgādinājuma iedarbošanās laika vienības. Laika "
+"vērtību iestata blakus esošajā laukā."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mOffsetUnit)
+#: ui/alarmdialog.ui:79
+#, kde-format
+msgctxt "@item:inlistbox alarm offset expressed in minutes"
+msgid "minute(s)"
+msgstr "minūte(s)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mOffsetUnit)
+#: ui/alarmdialog.ui:84
+#, kde-format
+msgctxt "@item:inlistbox alarm offset expressed in hours"
+msgid "hour(s)"
+msgstr "stunda(s)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mOffsetUnit)
+#: ui/alarmdialog.ui:89
+#, kde-format
+msgctxt "@item:inlistbox alarm offset expressed in days"
+msgid "day(s)"
+msgstr "diena(s)"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, mBeforeAfter)
+#: ui/alarmdialog.ui:97
+#, kde-format
+msgid "Select the reminder trigger relative to the start or end time"
+msgstr ""
+"Izvēlieties, vai atgādinājums iedarbojas attiecībā pret sākuma vai beigu "
+"laiku"
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, mBeforeAfter)
+#: ui/alarmdialog.ui:100
+#, kde-format
+msgid ""
+"Use this combobox to specify if you want the reminder to trigger before or "
+"after the start or end time."
+msgstr ""
+"Šajā sarakstā norādiet, vai atgādinājumam jāiedarbojas pirms vai pēc sākuma "
+"vai beigu laika."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mBeforeAfter)
+#: ui/alarmdialog.ui:104
+#, kde-format
+msgid "before the event starts"
+msgstr "pirms notikuma sākuma"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mBeforeAfter)
+#: ui/alarmdialog.ui:109
+#, kde-format
+msgid "after the event starts"
+msgstr "pēc notikuma sākuma"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mBeforeAfter)
+#: ui/alarmdialog.ui:114
+#, kde-format
+msgid "before the event ends"
+msgstr "pirms notikuma beigām"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mBeforeAfter)
+#: ui/alarmdialog.ui:119
+#, kde-format
+msgid "after the event ends"
+msgstr "pēc notikuma beigām"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/alarmdialog.ui:129
+#, kde-format
+msgid "Repeat:"
+msgstr "Atkārtot:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, mRepeats)
+#: ui/alarmdialog.ui:144
+#, kde-format
+msgid "Set the reminder to repeat"
+msgstr "Iestatīt atgādinājuma atkārtošanu"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, mRepeats)
+#: ui/alarmdialog.ui:147
+#, kde-format
+msgid "Check this if you want to the reminder to recur on a periodic interval."
+msgstr ""
+"Atzīmējiet šo, ja vēlaties, lai atgādinājums atkārtojas ar noteiktu "
+"intervālu."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, mRepeatCount)
+#: ui/alarmdialog.ui:160
+#, kde-format
+msgid "Select how often the reminder should repeat"
+msgstr "Izvēlieties, cik reižu atgādinājums jāatkārto"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, mRepeatCount)
+#: ui/alarmdialog.ui:163
+#, kde-format
+msgid ""
+"Use this selector to choose how many times you want the recurring reminder "
+"to repeat."
+msgstr "Ar šo izvēli norādiet, cik reižu jāatkārto atkārtotais atgādinājums."
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, mRepeatCount)
+#: ui/alarmdialog.ui:166
+#, kde-format
+msgid " time(s)"
+msgstr " reizi(-es)"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, mRepeatInterval)
+#: ui/alarmdialog.ui:182
+#, kde-format
+msgid "Select the time between reminder repeats"
+msgstr "Izvēlieties laiku starp atgādinājuma atkārtojumiem"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, mRepeatInterval)
+#: ui/alarmdialog.ui:185
+#, kde-format
+msgid "Use this selector to choose the time between repeating reminders."
+msgstr "Ar šo izvēli norādiet laiku starp atgādinājuma atkārtojumiem."
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, mRepeatInterval)
+#: ui/alarmdialog.ui:188
+#, kde-format
+msgctxt "@label:spinbox repeat interval expressed in minutes"
+msgid " Minute(s)"
+msgstr " minūte(s)"
+
+#. i18n: ectx: property (prefix), widget (QSpinBox, mRepeatInterval)
+#: ui/alarmdialog.ui:191
+#, kde-format
+msgctxt "repeat every X minutes"
+msgid "every "
+msgstr "ik pēc "
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/alarmdialog.ui:212
+#, kde-format
+msgid "What:"
+msgstr "Ko:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, mTypeCombo)
+#: ui/alarmdialog.ui:222
+#, kde-format
+msgid "Select the alarm type"
+msgstr "Izvēlieties signāla tipu"
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, mTypeCombo)
+#: ui/alarmdialog.ui:225
+#, kde-format
+msgid "Use this selector to choose the alarm type for the reminders."
+msgstr "Ar šo izvēli norādiet atgādinājumu signāla tipu."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mTypeCombo)
+#: ui/alarmdialog.ui:235
+#, kde-format
+msgid "Display text"
+msgstr "Parādīt tekstu"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mTypeCombo)
+#: ui/alarmdialog.ui:240
+#, kde-format
+msgid "Play sound file"
+msgstr "Atskaņot skaņas datni"
+
+#. i18n: ectx: property (whatsThis), widget (KTextEdit, mDisplayText)
+#: ui/alarmdialog.ui:273
+#, kde-format
+msgid ""
+"Specify any text you desire to display in the popup notice when the reminder "
+"triggers."
+msgstr ""
+"Norādiet tekstu, ko parādīt uznirstošajā paziņojumā, kad atgādinājums "
+"iedarbojas."
+
+#. i18n: ectx: property (text), widget (QLabel, mSoundFileLabel)
+#: ui/alarmdialog.ui:296
+#, kde-format
+msgid "Audio File:"
+msgstr "Audio datne:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, mSoundFile)
+#: ui/alarmdialog.ui:309
+#, kde-format
+msgid "Specify a file containing a sound to play when the reminder triggers"
+msgstr "Norādiet datni ar skaņu, ko atskaņot, kad atgādinājums iedarbojas"
+
+#. i18n: ectx: property (whatsThis), widget (KUrlRequester, mSoundFile)
+#: ui/alarmdialog.ui:312
+#, kde-format
+msgid ""
+"Use the adjacent file browser to help you find the file you want to use when "
+"playing a sound when the reminder triggers."
+msgstr ""
+"Ar blakus esošo datņu pārlūku atrodiet datni, ko atskaņot, kad atgādinājums "
+"iedarbojas."
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, mLabelEdit)
+#: ui/attachmenteditdialog.ui:38
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Give the attachment a name"
+msgstr "Piešķirt pielikumam nosaukumu"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, mLabelEdit)
+#: ui/attachmenteditdialog.ui:41
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Type any string you desire here for the name of the attachment"
+msgstr "Ievadiet šeit jebkādu pielikuma nosaukumu"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, mLabelEdit)
+#: ui/attachmenteditdialog.ui:44
+#, kde-format
+msgctxt "@label"
+msgid "Attachment name"
+msgstr "Pielikuma nosaukums"
+
+#. i18n: ectx: property (text), widget (QLabel, mTypeLabel)
+#: ui/attachmenteditdialog.ui:65
+#, kde-format
+msgctxt "@label File type of attachment is unknown"
+msgid "Unknown"
+msgstr "Nezināms"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, mInlineCheck)
+#: ui/attachmenteditdialog.ui:72
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<html><head/><body><p>Store a copy of the attachment file inside the "
+"calendar</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Saglabāt pielikuma datnes kopiju kalendārā</p></body></"
+"html>"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, mInlineCheck)
+#: ui/attachmenteditdialog.ui:75
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Checking this option will cause the attachment to be stored inside your "
+"calendar, which can take a lot of space depending on the size of the "
+"attachment. If this option is not checked, then only a link pointing to the "
+"attachment will be stored.  Do not use a link for attachments that change "
+"often or may be moved (or removed) from their current location."
+msgstr ""
+"Ja šī iespēja ir atzīmēta, pielikums tiks saglabāts Jūsu kalendārā, un "
+"atkarībā no pielikuma izmēra tas var aizņemt daudz vietas. Ja šī iespēja nav "
+"atzīmēta, tiks saglabāta tikai saite uz pielikumu.  Neizmantojiet saiti "
+"pielikumiem, kas bieži mainās vai var tikt pārvietoti (vai noņemti) no "
+"pašreizējās atrašanās vietas."
+
+#. i18n: ectx: property (text), widget (QCheckBox, mInlineCheck)
+#: ui/attachmenteditdialog.ui:78
+#, kde-format
+msgctxt "@option:check"
+msgid "Store a copy of the attachment in the calendar "
+msgstr "Saglabāt pielikuma kopiju kalendārā "
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/attachmenteditdialog.ui:123
+#, kde-format
+msgid "Location:"
+msgstr "Atrašanās vieta:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, mURLRequester)
+#: ui/attachmenteditdialog.ui:133
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Provide a location for the attachment file"
+msgstr "Norādiet pielikuma datnes atrašanās vietu"
+
+#. i18n: ectx: property (whatsThis), widget (KUrlRequester, mURLRequester)
+#: ui/attachmenteditdialog.ui:136
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Enter the path to the attachment file or use the file browser by pressing "
+"the adjacent button"
+msgstr ""
+"Ievadiet ceļu uz pielikuma datni vai izmantojiet datņu pārlūku, nospiežot "
+"blakus esošo pogu"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/attachmenteditdialog.ui:159
+#, kde-format
+msgctxt "@label"
+msgid "Size:"
+msgstr "Izmērs:"
+
+#. i18n: ectx: property (text), widget (QLabel, mSizeLabel)
+#: ui/attachmenteditdialog.ui:166
+#, kde-format
+msgid "0 KB"
+msgstr "0 KB"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/attachmenteditdialog.ui:183
+#, kde-format
+msgid "Type:"
+msgstr "Tips:"
+
+#. i18n: ectx: property (toolTip), widget (CalendarSupport::MessageWidget, mMessageWidget)
+#: ui/dialogdesktop.ui:20
+#, kde-format
+msgid "A message on this incidence item"
+msgstr "Ziņojums par šo ierakstu"
+
+#. i18n: ectx: property (whatsThis), widget (CalendarSupport::MessageWidget, mMessageWidget)
+#: ui/dialogdesktop.ui:23
+#, kde-format
+msgid "Use this message to correct the item parameters."
+msgstr "Izmantojiet šo ziņojumu, lai izlabotu ieraksta parametrus."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/dialogdesktop.ui:53
+#, kde-format
+msgctxt "@label:listbox The calendar to which the todo or event must be added"
+msgid "Calen&dar:"
+msgstr "Kalen&dārs:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: ui/dialogdesktop.ui:81
+#, kde-format
+msgctxt "@info"
+msgid "You are Invited, what do you want to do?"
+msgstr "Jums ir uzaicinājums. Ko vēlaties darīt?"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, mAcceptInvitationButton)
+#: ui/dialogdesktop.ui:88
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Accept the invitation"
+msgstr "Pieņemt uzaicinājumu"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, mAcceptInvitationButton)
+#: ui/dialogdesktop.ui:91
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Click this button to accept the invitation."
+msgstr "Noklikšķiniet uz šīs pogas, lai pieņemtu uzaicinājumu."
+
+#. i18n: ectx: property (text), widget (QPushButton, mAcceptInvitationButton)
+#: ui/dialogdesktop.ui:94
+#, kde-format
+msgctxt "@action:button Accept an invitation"
+msgid "Accept"
+msgstr "Pieņemt"
+
+#. i18n: ectx: property (text), widget (QPushButton, mDeclineInvitationButton)
+#: ui/dialogdesktop.ui:104
+#, kde-format
+msgctxt "@action:button decline an invitation"
+msgid "Decline"
+msgstr "Noraidīt"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_2)
+#. i18n: ectx: property (toolTip), widget (QLineEdit, mSummaryEdit)
+#: ui/dialogdesktop.ui:136 ui/dialogdesktop.ui:164
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the summary"
+msgstr "Iestatīt kopsavilkumu"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, label_2)
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, mSummaryEdit)
+#: ui/dialogdesktop.ui:139 ui/dialogdesktop.ui:167
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Sets brief information that will be displayed in many places in the user "
+"interface."
+msgstr ""
+"Iestata īsu informāciju, kas tiks rādīta daudzās lietotāja saskarnes vietās."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/dialogdesktop.ui:145
+#, kde-format
+msgctxt "@label"
+msgid "Summar&y:"
+msgstr "Kopsavilk&ums:"
+
+#. i18n: ectx: property (text), widget (QLabel, mLocationLabel)
+#: ui/dialogdesktop.ui:186
+#, kde-format
+msgctxt "@label"
+msgid "&Location:"
+msgstr "&Atrašanās vieta:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, mLocationEdit)
+#: ui/dialogdesktop.ui:205
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the location"
+msgstr "Iestatīt atrašanās vietu"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, mLocationEdit)
+#: ui/dialogdesktop.ui:208
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Sets where the event or to-do will take place."
+msgstr "Iestata, kur notiks notikums vai uzdevums."
+
+#. i18n: ectx: property (text), widget (QLabel, mTaskLabel)
+#: ui/dialogdesktop.ui:225
+#, kde-format
+msgctxt "@label line containing to-do specific ui controls"
+msgid "Completion:"
+msgstr "Izpilde:"
+
+#. i18n: ectx: property (text), widget (QLabel, mCompletedLabel)
+#: ui/dialogdesktop.ui:278
+#, kde-format
+msgctxt "@label:slider Showed after the to-do percentage completed slider"
+msgid "completed"
+msgstr "izpildīts"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: ui/dialogdesktop.ui:285
+#, kde-format
+msgctxt "@label:listbox priority of a to-do"
+msgid "Priority:"
+msgstr "Prioritāte:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:296
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "unspecified"
+msgstr "nav norādīta"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:301
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "1 (highest)"
+msgstr "1 (augstākā)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:306
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "2"
+msgstr "2"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:311
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "3"
+msgstr "3"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:316
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "4"
+msgstr "4"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:321
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "5 (medium)"
+msgstr "5 (vidējā)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:326
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "6"
+msgstr "6"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:331
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "7"
+msgstr "7"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:336
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "8"
+msgstr "8"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mPriorityCombo)
+#: ui/dialogdesktop.ui:341
+#, kde-format
+msgctxt "@item:inlistbox Priority of a to-do"
+msgid "9 (lowest)"
+msgstr "9 (zemākā)"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, mWholeDayCheck)
+#: ui/dialogdesktop.ui:360
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Set if this to-do's start and due dates have times associated with them."
+msgstr ""
+"Iestata, vai šī uzdevuma sākuma datumam un termiņam ir piesaistīts laiks."
+
+#. i18n: ectx: property (text), widget (QCheckBox, mWholeDayCheck)
+#: ui/dialogdesktop.ui:363
+#, kde-format
+msgctxt "@option:check"
+msgid "All Day"
+msgstr "Visu dienu"
+
+#. i18n: ectx: property (text), widget (QCheckBox, mFreeBusyCheck)
+#: ui/dialogdesktop.ui:389
+#, kde-format
+msgctxt "@option:check"
+msgid "Blocks me for other events"
+msgstr "Aizņem mani citiem notikumiem"
+
+#. i18n: ectx: property (text), widget (QLabel, mStartLabel)
+#: ui/dialogdesktop.ui:420
+#, kde-format
+msgctxt "@label Start date/time of the event or todo"
+msgid "S&tart:"
+msgstr "Sā&kums:"
+
+#. i18n: ectx: property (toolTip), widget (KDateComboBox, mStartDateEdit)
+#: ui/dialogdesktop.ui:448
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the start date"
+msgstr "Iestatīt sākuma datumu"
+
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mStartDateEdit)
+#: ui/dialogdesktop.ui:451
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Sets the start date for this to-do"
+msgstr "Iestata šī uzdevuma sākuma datumu"
+
+#. i18n: ectx: property (whatsThis), widget (KTimeComboBox, mStartTimeEdit)
+#: ui/dialogdesktop.ui:467
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Sets the start time for this to-do."
+msgstr "Iestata šī uzdevuma sākuma laiku."
+
+#. i18n: ectx: property (whatsThis), widget (IncidenceEditorNG::KTimeZoneComboBox, mTimeZoneComboStart)
+#. i18n: ectx: property (whatsThis), widget (IncidenceEditorNG::KTimeZoneComboBox, mTimeZoneComboEnd)
+#: ui/dialogdesktop.ui:483 ui/dialogdesktop.ui:598
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Select the timezone for this event. It will also affect recurrences"
+msgstr "Izvēlieties šī notikuma laika joslu. Tā ietekmēs arī atkārtojumus"
+
+#. i18n: ectx: property (text), widget (QLabel, mTimeZoneLabel)
+#: ui/dialogdesktop.ui:501
+#, kde-format
+msgctxt "@action"
+msgid "<a href=\"hide\">&lt;&lt; Time zones</a>"
+msgstr "<a href=\"hide\">&lt;&lt; Laika joslas</a>"
+
+#. i18n: ectx: property (text), widget (QLabel, mEndLabel)
+#: ui/dialogdesktop.ui:538
+#, kde-format
+msgctxt "@label end date/time for an event or to-do"
+msgid "E&nd:"
+msgstr "Bei&gas:"
+
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mEndDateEdit)
+#: ui/dialogdesktop.ui:566
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Sets the due date for this to-do."
+msgstr "Iestata šī uzdevuma termiņa datumu."
+
+#. i18n: ectx: property (whatsThis), widget (KTimeComboBox, mEndTimeEdit)
+#: ui/dialogdesktop.ui:582
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Sets the due time for this to-do."
+msgstr "Iestata šī uzdevuma termiņa laiku."
+
+#. i18n: ectx: attribute (title), widget (QWidget, mGeneralTab)
+#: ui/dialogdesktop.ui:634
+#, kde-format
+msgctxt "@title:tab General settings for an event or to-do"
+msgid "General"
+msgstr "Vispārīgi"
+
+#. i18n: ectx: property (toolTip), widget (Akonadi::TagWidget, mTagWidget)
+#: ui/dialogdesktop.ui:640
+#, kde-format
+msgid "Click here to add, select and manage tags"
+msgstr "Noklikšķiniet šeit, lai pievienotu, izvēlētos un pārvaldītu birkas"
+
+#. i18n: ectx: property (whatsThis), widget (Akonadi::TagWidget, mTagWidget)
+#: ui/dialogdesktop.ui:643
+#, kde-format
+msgid "Open a dialog that allows selecting as well as adding and removing tags"
+msgstr "Atver dialoglodziņu, kurā var izvēlēties, pievienot un noņemt birkas"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, mSecrecyLabel)
+#. i18n: ectx: property (toolTip), widget (QComboBox, mSecrecyCombo)
+#: ui/dialogdesktop.ui:656 ui/dialogdesktop.ui:721
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the secrecy level"
+msgstr "Iestatīt slepenības līmeni"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, mSecrecyLabel)
+#. i18n: ectx: property (whatsThis), widget (QComboBox, mSecrecyCombo)
+#: ui/dialogdesktop.ui:659 ui/dialogdesktop.ui:724
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Sets whether the access to this event or to-do is restricted. Please note "
+"that KOrganizer currently does not use this setting, so the implementation "
+"of the restrictions will depend on the groupware server. This means that "
+"events or to-dos marked as private or confidential may be visible to others."
+msgstr ""
+"Iestata, vai piekļuve šim notikumam vai uzdevumam ir ierobežota. Ņemiet "
+"vērā, ka „KOrganizer“ pašlaik šo iestatījumu neizmanto, tāpēc ierobežojumu "
+"īstenošana ir atkarīga no grupdarba servera. Tas nozīmē, ka notikumi vai "
+"uzdevumi, kas atzīmēti kā privāti vai konfidenciāli, var būt redzami citiem."
+
+#. i18n: ectx: property (text), widget (QLabel, mSecrecyLabel)
+#: ui/dialogdesktop.ui:662
+#, kde-format
+msgctxt "@label:listbox sets the privacy option of the event or to-do"
+msgid "Access:"
+msgstr "Piekļuve:"
+
+#. i18n: ectx: property (text), widget (QLabel, mRichTextLabel)
+#: ui/dialogdesktop.ui:683
+#, kde-format
+msgctxt "@label"
+msgid "<a href=\\\"hide\\\">Rich text &gt;&gt;</a>"
+msgstr "<a href=\\\"hide\\\">Formatēts teksts &gt;&gt;</a>"
+
+#. i18n: ectx: property (text), widget (QLabel, mCategoryLabel)
+#: ui/dialogdesktop.ui:714
+#, kde-format
+msgctxt "@label"
+msgid "Tags:"
+msgstr "Birkas:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, mAttendeesTab)
+#: ui/dialogdesktop.ui:735
+#, kde-format
+msgctxt "@title:tab attendees of this event or to-do"
+msgid "Attendees"
+msgstr "Dalībnieki"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/dialogdesktop.ui:741
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Meeting organizer:"
+msgstr "Sanāksmes organizators:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, mOrganizerCombo)
+#: ui/dialogdesktop.ui:782
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the organizer identity"
+msgstr "Iestatīt organizatora identitāti"
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, mOrganizerCombo)
+#: ui/dialogdesktop.ui:785
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Sets the identity corresponding to the organizer of this to-do or event. "
+"Identities can be set in the 'Personal' section of the KOrganizer "
+"configuration. In addition, identities are gathered from your KMail settings "
+"and from your address book."
+msgstr ""
+"Iestata identitāti, kas atbilst šī uzdevuma vai notikuma organizatoram. "
+"Identitātes var iestatīt „KOrganizer“ konfigurācijas sadaļā „Personiskie“. "
+"Turklāt identitātes tiek ņemtas no Jūsu „KMail“ iestatījumiem un adrešu "
+"grāmatas."
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/dialogdesktop.ui:817
+#, kde-format
+msgctxt "@label participants of this event or to-do"
+msgid "Participants:"
+msgstr "Dalībnieki:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, mSolveButton)
+#: ui/dialogdesktop.ui:836
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Schedule the meeting with your attendees."
+msgstr "Ieplānot sanāksmi ar dalībniekiem."
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, mSolveButton)
+#: ui/dialogdesktop.ui:839
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Opens the scheduling dialog, which will assist in picking a time slot that "
+"works for all attendees."
+msgstr ""
+"Atver plānošanas dialoglodziņu, kas palīdz izvēlēties laiku, kas der visiem "
+"dalībniekiem."
+
+#. i18n: ectx: property (text), widget (QPushButton, mSolveButton)
+#: ui/dialogdesktop.ui:842
+#, kde-format
+msgctxt "@action:button"
+msgid "Schedule…"
+msgstr "Ieplānot…"
+
+#. i18n: ectx: property (text), widget (QPushButton, mGroupSubstitution)
+#: ui/dialogdesktop.ui:865
+#, kde-format
+msgid "Substitute with group members"
+msgstr "Aizstāt ar grupas dalībniekiem"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, mSelectButton)
+#: ui/dialogdesktop.ui:872
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select attendees from your address book."
+msgstr "Izvēlēties dalībniekus no adrešu grāmatas."
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, mSelectButton)
+#: ui/dialogdesktop.ui:875
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Opens your address book, allowing you to select new attendees from it."
+msgstr "Atver adrešu grāmatu, kurā var izvēlēties jaunus dalībniekus."
+
+#. i18n: ectx: property (text), widget (QPushButton, mSelectButton)
+#: ui/dialogdesktop.ui:878
+#, kde-format
+msgctxt "@action:button"
+msgid "Select Attendees…"
+msgstr "Izvēlēties dalībniekus…"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/dialogdesktop.ui:890
+#, kde-format
+msgid "Privacy:"
+msgstr "Privātums:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, mSignItip)
+#: ui/dialogdesktop.ui:902
+#, kde-format
+msgid "Sign Invitation Email"
+msgstr "Parakstīt uzaicinājuma e-pasta vēstuli"
+
+#. i18n: ectx: property (text), widget (QCheckBox, mEncryptItip)
+#: ui/dialogdesktop.ui:912
+#, kde-format
+msgid "Encrypt Invitation Email"
+msgstr "Šifrēt uzaicinājuma e-pasta vēstuli"
+
+#. i18n: ectx: attribute (title), widget (QWidget, mResourceTab)
+#: ui/dialogdesktop.ui:935
+#, kde-format
+msgid "Resources"
+msgstr "Resursi"
+
+#. i18n: ectx: property (text), widget (QPushButton, mBookResourceButton)
+#: ui/dialogdesktop.ui:975
+#, kde-format
+msgid "Book Resource"
+msgstr "Rezervēt resursu"
+
+#. i18n: ectx: property (text), widget (QPushButton, mFindResourcesButton)
+#: ui/dialogdesktop.ui:1004
+#, kde-format
+msgid "Find Resources…"
+msgstr "Meklēt resursus…"
+
+#. i18n: ectx: attribute (title), widget (QWidget, mReminderTab)
+#: ui/dialogdesktop.ui:1017
+#, kde-format
+msgctxt "@title:tab Tab to configure reminders for events or to-do"
+msgid "Reminder"
+msgstr "Atgādinājums"
+
+#. i18n: ectx: property (text), widget (QLabel, mQuickAddReminderLabel)
+#: ui/dialogdesktop.ui:1029
+#, kde-format
+msgctxt "@label"
+msgid "Add default reminder:"
+msgstr "Pievienot noklusējuma atgādinājumu:"
+
+#. i18n: ectx: property (text), widget (QPushButton, mAlarmAddPresetButton)
+#: ui/dialogdesktop.ui:1052
+#, kde-format
+msgctxt "@action:button Adds an reminder"
+msgid "Add"
+msgstr "Pievienot"
+
+#. i18n: ectx: property (text), widget (QPushButton, mAlarmNewButton)
+#: ui/dialogdesktop.ui:1082
+#, kde-format
+msgctxt "@action:button create a new reminder"
+msgid "New"
+msgstr "Jauns"
+
+#. i18n: ectx: property (text), widget (QPushButton, mAlarmConfigureButton)
+#: ui/dialogdesktop.ui:1092
+#, kde-format
+msgctxt "@action:button modify the selected reminder"
+msgid "Modify"
+msgstr "Mainīt"
+
+#. i18n: ectx: property (text), widget (QPushButton, mAlarmToggleButton)
+#: ui/dialogdesktop.ui:1102
+#, kde-format
+msgctxt "@action:button disables selected reminder"
+msgid "Disable"
+msgstr "Izslēgt"
+
+#. i18n: ectx: property (text), widget (QPushButton, mAlarmRemoveButton)
+#: ui/dialogdesktop.ui:1109
+#, kde-format
+msgctxt "@action:button removes selected reminders"
+msgid "Remove"
+msgstr "Noņemt"
+
+#. i18n: ectx: attribute (title), widget (QWidget, mRecurrenceTab)
+#: ui/dialogdesktop.ui:1133
+#, kde-format
+msgctxt "@title:tab"
+msgid "Recurrence"
+msgstr "Atkārtošanās"
+
+#. i18n: ectx: property (text), widget (QLabel, mRepeatLabel)
+#: ui/dialogdesktop.ui:1145
+#, kde-format
+msgctxt "@label whether or not this event or to-do repeats"
+msgid "Repeats:"
+msgstr "Atkārtojas:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceTypeCombo)
+#: ui/dialogdesktop.ui:1164
+#, kde-format
+msgctxt "@item:inlistbox Lets the user chose how often an event recurs"
+msgid "Never"
+msgstr "Nekad"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceTypeCombo)
+#: ui/dialogdesktop.ui:1169
+#, kde-format
+msgctxt "@item:inlistbox Lets the user chose how often an event recurs"
+msgid "Daily"
+msgstr "Katru dienu"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceTypeCombo)
+#: ui/dialogdesktop.ui:1174
+#, kde-format
+msgctxt "@item:inlistbox Lets the user chose how often an event recurs"
+msgid "Weekly"
+msgstr "Katru nedēļu"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceTypeCombo)
+#: ui/dialogdesktop.ui:1179
+#, kde-format
+msgctxt "@item:inlistbox Lets the user chose how often an event recurs"
+msgid "Monthly"
+msgstr "Katru mēnesi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceTypeCombo)
+#: ui/dialogdesktop.ui:1184
+#, kde-format
+msgctxt "@item:inlistbox Lets the user chose how often an event recurs"
+msgid "Yearly"
+msgstr "Katru gadu"
+
+#. i18n: ectx: property (text), widget (QLabel, mFrequencyLabel)
+#: ui/dialogdesktop.ui:1198
+#, kde-format
+msgctxt "@label repeats every [various options]"
+msgid "every"
+msgstr "ik pēc"
+
+#. i18n: ectx: property (text), widget (QLabel, mRecurrenceRuleLabel)
+#: ui/dialogdesktop.ui:1230
+#, kde-format
+msgctxt "@label Event or todo recurs every n day(s)"
+msgid "day(s)"
+msgstr "dienas(-ām)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, mThisAndFutureCheck)
+#: ui/dialogdesktop.ui:1237
+#, kde-format
+msgid "This and future occurrences."
+msgstr "Šis un turpmākie atkārtojumi."
+
+#. i18n: ectx: property (text), widget (QLabel, mRecurrenceEndLabel)
+#: ui/dialogdesktop.ui:1408
+#, kde-format
+msgctxt "@label recurrence ends on|after"
+msgid "Ends:"
+msgstr "Beidzas:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceEndCombo)
+#: ui/dialogdesktop.ui:1430
+#, kde-format
+msgctxt "@item:inlistbox Specifies when a recurring events end"
+msgid "never"
+msgstr "nekad"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceEndCombo)
+#: ui/dialogdesktop.ui:1435
+#, kde-format
+msgctxt "@item:inlistbox Specifies when a recurring events end"
+msgid "on"
+msgstr "šajā datumā"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, mRecurrenceEndCombo)
+#: ui/dialogdesktop.ui:1440
+#, kde-format
+msgctxt "@item:inlistbox Specifies when a recurring events end"
+msgid "after"
+msgstr "pēc"
+
+#. i18n: ectx: property (whatsThis), widget (KDateComboBox, mRecurrenceEndDate)
+#: ui/dialogdesktop.ui:1495
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Date after which the event or to-do should stop recurring"
+msgstr "Datums, pēc kura notikums vai uzdevums vairs neatkārtojas"
+
+#. i18n: ectx: property (text), widget (QLabel, mRecurrenceOccurrencesLabel)
+#: ui/dialogdesktop.ui:1550
+#, kde-format
+msgctxt "@label"
+msgid "occurrence(s)"
+msgstr "reizes(-ēm)"
+
+#. i18n: ectx: property (text), widget (QLabel, mExceptionsLabel)
+#: ui/dialogdesktop.ui:1569
+#, kde-format
+msgctxt "@label exceptions for the recurrence"
+msgid "Exceptions:"
+msgstr "Izņēmumi:"
+
+#. i18n: ectx: property (text), widget (QPushButton, mExceptionAddButton)
+#: ui/dialogdesktop.ui:1594
+#, kde-format
+msgctxt "@action:button adds an exception on the recurrence"
+msgid "Add"
+msgstr "Pievienot"
+
+#. i18n: ectx: property (text), widget (QLabel, mOnLabel)
+#: ui/dialogdesktop.ui:1632
+#, kde-format
+msgctxt "@label The event ends on [different options]"
+msgid "on:"
+msgstr "Diena:"
+
+#. i18n: ectx: property (text), widget (QPushButton, mExceptionRemoveButton)
+#: ui/dialogdesktop.ui:1647
+#, kde-format
+msgctxt "@action:button removes an exception"
+msgid "Remove"
+msgstr "Noņemt"
+
+#. i18n: ectx: attribute (title), widget (QWidget, mAttachmentsTab)
+#: ui/dialogdesktop.ui:1673
+#, kde-format
+msgctxt "@title:tab configure attachments of an event or todo"
+msgid "Attachments"
+msgstr "Pielikumi"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, mAddButton)
+#: ui/dialogdesktop.ui:1695
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add an attachment"
+msgstr "Pievienot pielikumu"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, mAddButton)
+#: ui/dialogdesktop.ui:1698
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Shows a dialog used to select an attachment to add to this event or to-do as "
+"link or as inline data."
+msgstr ""
+"Parāda dialoglodziņu, kurā var izvēlēties pielikumu, ko pievienot šim "
+"notikumam vai uzdevumam kā saiti vai iekļautus datus."
+
+#. i18n: ectx: property (text), widget (QPushButton, mAddButton)
+#: ui/dialogdesktop.ui:1701
+#, kde-format
+msgctxt "@action:button adds an attachment"
+msgid "Add"
+msgstr "Pievienot"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, mRemoveButton)
+#: ui/dialogdesktop.ui:1720
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove the selected attachment"
+msgstr "Noņemt izvēlēto pielikumu"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, mRemoveButton)
+#: ui/dialogdesktop.ui:1723
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Removes the attachment selected in the list above from this event or to-do."
+msgstr "Noņem augstāk sarakstā izvēlēto pielikumu no šī notikuma vai uzdevuma."
+
+#. i18n: ectx: property (text), widget (QPushButton, mRemoveButton)
+#: ui/dialogdesktop.ui:1726
+#, kde-format
+msgctxt "@action:button remove an attachment"
+msgid "Remove"
+msgstr "Noņemt"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, resourceSearch)
+#: ui/resourcemanagement.ui:39
+#, kde-format
+msgid "Enter the search term"
+msgstr "Ievadiet meklējamo vārdu"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, resourceSearch)
+#: ui/resourcemanagement.ui:42
+#, kde-format
+msgid ""
+"Use this text box to enter some keyword for the resource you want to find."
+msgstr "Šajā teksta laukā ievadiet atslēgvārdu resursam, ko meklējat."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupDetails)
+#: ui/resourcemanagement.ui:76
+#, kde-format
+msgid "Details"
+msgstr "Sīkāka informācija"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupOwner)
+#: ui/resourcemanagement.ui:94
+#, kde-format
+msgid "Owner"
+msgstr "Īpašnieks"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, Dialog)
+#: ui/schedulingdialog.ui:14
+#, kde-format
+msgid "Schedule a time"
+msgstr "Ieplānot laiku"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/schedulingdialog.ui:39
+#, kde-format
+msgid "Earliest time to start:"
+msgstr "Agrākais sākuma laiks:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/schedulingdialog.ui:59
+#, kde-format
+msgid "Latest time to end:"
+msgstr "Vēlākais beigu laiks:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_3)
+#. i18n: ectx: property (toolTip), widget (IncidenceEditorNG::KWeekdayCheckCombo, mWeekdayCombo)
+#: ui/schedulingdialog.ui:83 ui/schedulingdialog.ui:108
+#, kde-format
+msgid "Check the weekdays to include in the search."
+msgstr "Atzīmējiet nedēļas dienas, ko iekļaut meklēšanā."
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, label_3)
+#. i18n: ectx: property (whatsThis), widget (IncidenceEditorNG::KWeekdayCheckCombo, mWeekdayCombo)
+#: ui/schedulingdialog.ui:89 ui/schedulingdialog.ui:111
+#, kde-format
+msgid ""
+"Only the checked weekdays will be included in the free time slot search."
+msgstr "Brīva laika meklēšanā tiks iekļautas tikai atzīmētās nedēļas dienas."
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/schedulingdialog.ui:92
+#, kde-format
+msgid "Allowed weekdays:"
+msgstr "Atļautās nedēļas dienas:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_5)
+#. i18n: ectx: property (toolTip), widget (KPIM::KCheckComboBox, mRolesCombo)
+#: ui/schedulingdialog.ui:118 ui/schedulingdialog.ui:140
+#, kde-format
+msgid "Check the roles to include in the search."
+msgstr "Atzīmējiet lomas, ko iekļaut meklēšanā."
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, label_5)
+#. i18n: ectx: property (whatsThis), widget (KPIM::KCheckComboBox, mRolesCombo)
+#: ui/schedulingdialog.ui:121 ui/schedulingdialog.ui:143
+#, kde-format
+msgid ""
+"Only the participants with the checked roles will be considered in the free "
+"time slot search."
+msgstr ""
+"Brīva laika meklēšanā tiks ņemti vērā tikai dalībnieki ar atzīmētajām lomām."
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/schedulingdialog.ui:124
+#, kde-format
+msgid "Mandatory roles:"
+msgstr "Obligātās lomas:"
+
+#. i18n: ectx: property (toolTip), widget (QTabWidget, mTabWidget)
+#: ui/schedulingdialog.ui:154
+#, kde-format
+msgid "Select the search option"
+msgstr "Izvēlieties meklēšanas veidu"
+
+#. i18n: ectx: property (whatsThis), widget (QTabWidget, mTabWidget)
+#: ui/schedulingdialog.ui:157
+#, kde-format
+msgid "Use these tabs to choose the search option."
+msgstr "Ar šīm cilnēm izvēlieties meklēšanas veidu."
+
+#. i18n: ectx: attribute (title), widget (QWidget, mTextTab)
+#: ui/schedulingdialog.ui:164
+#, kde-format
+msgid "Automatic Search"
+msgstr "Automātiska meklēšana"
+
+#. i18n: ectx: attribute (title), widget (QWidget, mGanttTab)
+#: ui/schedulingdialog.ui:199
+#, kde-format
+msgid "Visual Search"
+msgstr "Vizuāla meklēšana"
+
+#. i18n: ectx: property (title), widget (QGroupBox, mMoveApptGroupBox)
+#: ui/schedulingdialog.ui:207
+#, kde-format
+msgid "Move your appointment to:"
+msgstr "Pārcelt tikšanos uz:"
+
+#. i18n: ectx: property (text), widget (QLabel, mMoveDayLabel)
+#: ui/schedulingdialog.ui:228
+#, kde-format
+msgid "Monday, 12th June"
+msgstr "Pirmdiena, 12. jūnijs"
+
+#. i18n: ectx: property (text), widget (QLabel, mMoveEndTimeLabel)
+#: ui/schedulingdialog.ui:241
+#, kde-format
+msgid "to 10:00am"
+msgstr "līdz 10:00"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, TemplateManagementDialog_base)
+#: ui/template_management_dialog_base.ui:14
+#, kde-format
+msgid "Template Management"
+msgstr "Veidņu pārvaldība"
+
+#. i18n: ectx: property (text), widget (QLabel, m_introLabel)
+#: ui/template_management_dialog_base.ui:26
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Select a template and click <i>Apply</i> to apply it to this item. Click "
+"<i>New</i> to create a new template based on the current item settings."
+msgstr ""
+"Izvēlieties veidni un noklikšķiniet uz <i>Lietot</i>, lai to lietotu šim "
+"vienumam. Noklikšķiniet uz <i>Jauns</i>, lai izveidotu jaunu veidni no "
+"pašreizējā vienuma iestatījumiem."
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, m_listBox)
+#: ui/template_management_dialog_base.ui:42
+#, kde-format
+msgid "The list of managed templates"
+msgstr "Pārvaldīto veidņu saraksts"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, m_listBox)
+#: ui/template_management_dialog_base.ui:45
+#, kde-format
+msgid ""
+"This is a list of all the templates you have currently accessible for "
+"creating new calendar items."
+msgstr ""
+"Šis ir saraksts ar visām veidnēm, kas Jums pašlaik ir pieejamas jaunu "
+"kalendāra vienumu izveidošanai."
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonAdd)
+#: ui/template_management_dialog_base.ui:56
+#, kde-format
+msgid "Create a new template from the current settings"
+msgstr "Izveidot jaunu veidni no pašreizējiem iestatījumiem"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, m_buttonAdd)
+#: ui/template_management_dialog_base.ui:59
+#, kde-format
+msgid ""
+"Click on this button to create a new template based on the current settings "
+"in the editor. You can use this template to quickly add new items in the "
+"future."
+msgstr ""
+"Noklikšķiniet uz šīs pogas, lai izveidotu jaunu veidni no pašreizējiem "
+"redaktora iestatījumiem. Ar šo veidni nākotnē varēsiet ātri pievienot jaunus "
+"vienumus."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_buttonAdd)
+#: ui/template_management_dialog_base.ui:62
+#, kde-format
+msgid "&New…"
+msgstr "&Jauns…"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonRemove)
+#: ui/template_management_dialog_base.ui:72
+#, kde-format
+msgid "Remove the currently selected template"
+msgstr "Noņemt pašlaik izvēlēto veidni"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, m_buttonRemove)
+#: ui/template_management_dialog_base.ui:75
+#, kde-format
+msgid ""
+"Clicking this button will permanently remove the selected template from your "
+"list of managed templates."
+msgstr ""
+"Noklikšķinot uz šīs pogas, izvēlētā veidne tiks neatgriezeniski noņemta no "
+"pārvaldīto veidņu saraksta."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_buttonRemove)
+#: ui/template_management_dialog_base.ui:78
+#, kde-format
+msgid "&Remove"
+msgstr "&Noņemt"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonApply)
+#: ui/template_management_dialog_base.ui:85
+#, kde-format
+msgid "Apply the selected template settings"
+msgstr "Lietot izvēlētās veidnes iestatījumus"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, m_buttonApply)
+#: ui/template_management_dialog_base.ui:88
+#, kde-format
+msgid ""
+"Clicking this button will apply the settings from the selected template to "
+"the item you are currently editing."
+msgstr ""
+"Noklikšķinot uz šīs pogas, izvēlētās veidnes iestatījumi tiks lietoti "
+"vienumam, ko pašlaik rediģējat."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_buttonApply)
+#: ui/template_management_dialog_base.ui:91
+#, kde-format
+msgid "Apply"
+msgstr "Lietot"
+
+#: visualfreebusywidget.cpp:143
+#, kde-format
+msgctxt "@label"
+msgid "Scale: "
+msgstr "Mērogs: "
+
+#: visualfreebusywidget.cpp:147
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the Gantt chart zoom level"
+msgstr "Iestatīt Ganta diagrammas tālummaiņas līmeni"
+
+#: visualfreebusywidget.cpp:149
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Select the Gantt chart zoom level from one of the following:<nl/>'Hour' "
+"shows a range of several hours,<nl/>'Day' shows a range of a few days,<nl/"
+">'Week' shows a range of a few weeks,<nl/>and 'Month' shows a range of a few "
+"months,<nl/>while 'Automatic' selects the range most appropriate for the "
+"current event or to-do."
+msgstr ""
+"Izvēlieties Ganta diagrammas tālummaiņas līmeni:<nl/>„Stunda“ rāda vairāku "
+"stundu diapazonu,<nl/>„Diena“ rāda dažu dienu diapazonu,<nl/>„Nedēļa“ rāda "
+"dažu nedēļu diapazonu,<nl/>„Mēnesis“ rāda dažu mēnešu diapazonu,<nl/>bet "
+"„Automātiski“ izvēlas pašreizējam notikumam vai uzdevumam piemērotāko "
+"diapazonu."
+
+#: visualfreebusywidget.cpp:156
+#, kde-format
+msgctxt "@item:inlistbox range in hours"
+msgid "Hour"
+msgstr "Stunda"
+
+#: visualfreebusywidget.cpp:157
+#, kde-format
+msgctxt "@item:inlistbox range in days"
+msgid "Day"
+msgstr "Diena"
+
+#: visualfreebusywidget.cpp:158
+#, kde-format
+msgctxt "@item:inlistbox range in weeks"
+msgid "Week"
+msgstr "Nedēļa"
+
+#: visualfreebusywidget.cpp:159
+#, kde-format
+msgctxt "@item:inlistbox range in months"
+msgid "Month"
+msgstr "Mēnesis"
+
+#: visualfreebusywidget.cpp:160
+#, kde-format
+msgctxt "@item:inlistbox range is computed automatically"
+msgid "Automatic"
+msgstr "Automātiski"
+
+#: visualfreebusywidget.cpp:165
+#, kde-format
+msgctxt "@action:button"
+msgid "Center on Start"
+msgstr "Centrēt uz sākumu"
+
+#: visualfreebusywidget.cpp:166
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Center the Gantt chart on the event start date and time"
+msgstr "Centrēt Ganta diagrammu uz notikuma sākuma datumu un laiku"
+
+#: visualfreebusywidget.cpp:168
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Click this button to center the Gantt chart on the start time and day of "
+"this event."
+msgstr ""
+"Noklikšķiniet uz šīs pogas, lai centrētu Ganta diagrammu uz šī notikuma "
+"sākuma laiku un dienu."
+
+#: visualfreebusywidget.cpp:175
+#, kde-format
+msgctxt "@action:button"
+msgid "Pick Date"
+msgstr "Izvēlēties datumu"
+
+#: visualfreebusywidget.cpp:177
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Move the event to a date and time when all attendees are available"
+msgstr "Pārcelt notikumu uz datumu un laiku, kad visi dalībnieki ir pieejami"
+
+#: visualfreebusywidget.cpp:180
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Click this button to move the event to a date and time when all the "
+"attendees have time available in their Free/Busy lists."
+msgstr ""
+"Noklikšķiniet uz šīs pogas, lai pārceltu notikumu uz datumu un laiku, kad "
+"visiem dalībniekiem viņu brīvā/aizņemtā laika sarakstos ir brīvs laiks."
+
+#: visualfreebusywidget.cpp:189
+#, kde-format
+msgctxt "@action:button reload freebusy data"
+msgid "Reload"
+msgstr "Pārlādēt"
+
+#: visualfreebusywidget.cpp:190
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reload Free/Busy data for all attendees"
+msgstr "Pārlādēt visu dalībnieku brīvā/aizņemtā laika datus"
+
+#: visualfreebusywidget.cpp:192
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Pressing this button will cause the Free/Busy data for all attendees to be "
+"reloaded from their corresponding servers."
+msgstr ""
+"Nospiežot šo pogu, visu dalībnieku brīvā/aizņemtā laika dati tiks pārlādēti "
+"no attiecīgajiem serveriem."
+
+#: visualfreebusywidget.cpp:203
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Shows the tree list of all data"
+msgstr "Parāda visu datu koka sarakstu"
+
+#: visualfreebusywidget.cpp:204
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Shows the tree list of all data"
+msgstr "Parāda visu datu koka sarakstu"
+
+#: visualfreebusywidget.cpp:210
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Shows the Free/Busy status of all attendees"
+msgstr "Parāda visu dalībnieku brīvā/aizņemtā laika statusu"
+
+#: visualfreebusywidget.cpp:212
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Shows the Free/Busy status of all attendees. Double-clicking on an "
+"attendee's entry in the list will allow you to enter the location of their "
+"Free/Busy Information."
+msgstr ""
+"Parāda visu dalībnieku brīvā/aizņemtā laika statusu. Veicot dubultklikšķi uz "
+"dalībnieka ieraksta sarakstā, varēsiet ievadīt viņa brīvā/aizņemtā laika "
+"informācijas atrašanās vietu."

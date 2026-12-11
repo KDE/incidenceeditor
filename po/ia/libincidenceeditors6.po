@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-11 01:06+0000\n"
 "PO-Revision-Date: 2026-09-01 12:14+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -24,59 +24,59 @@ msgctxt "@title:window"
 msgid "Create a new reminder"
 msgstr "Crea un nove memento"
 
-#: alarmdialog.cpp:70
+#: alarmdialog.cpp:67
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit existing reminder"
 msgstr "Modifica memento existente"
 
-#: alarmdialog.cpp:195
+#: alarmdialog.cpp:192
 #, kde-format
 msgid "Before the to-do starts"
 msgstr "Ante que le activitate initia"
 
-#: alarmdialog.cpp:195
+#: alarmdialog.cpp:192
 #, kde-format
 msgid "After the to-do starts"
 msgstr "Postea que le activitate initia"
 
-#: alarmdialog.cpp:199
+#: alarmdialog.cpp:196
 #, kde-format
 msgid "Before the to-do is due"
 msgstr "Ante que le activitate ha expirate"
 
-#: alarmdialog.cpp:199
+#: alarmdialog.cpp:196
 #, kde-format
 msgid "After the to-do is due"
 msgstr "Postea que le activitate ha expirate"
 
-#: alarmdialog.cpp:203
+#: alarmdialog.cpp:200
 #, kde-format
 msgid "Before the event starts"
 msgstr "Ante que le evento initia"
 
-#: alarmdialog.cpp:203
+#: alarmdialog.cpp:200
 #, kde-format
 msgid "After the event starts"
 msgstr "Postea que le evento initia"
 
-#: alarmdialog.cpp:206
+#: alarmdialog.cpp:203
 #, kde-format
 msgid "Before the event ends"
 msgstr "Ante que le evento termina"
 
-#: alarmdialog.cpp:206
+#: alarmdialog.cpp:203
 #, kde-format
 msgid "After the event ends"
 msgstr "Postea que le evento termina"
 
-#: alarmpresets.cpp:84
+#: alarmpresets.cpp:83
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "At start"
 msgstr "Al initio"
 
-#: alarmpresets.cpp:86
+#: alarmpresets.cpp:85
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 minute before start"
@@ -84,7 +84,7 @@ msgid_plural "%1 minutes before start"
 msgstr[0] "%1 minutas ante initio"
 msgstr[1] "%1 minutas ante initio"
 
-#: alarmpresets.cpp:88
+#: alarmpresets.cpp:87
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 hour before start"
@@ -92,7 +92,7 @@ msgid_plural "%1 hours before start"
 msgstr[0] "%1 horas ante initio"
 msgstr[1] "%1 horas ante initio"
 
-#: alarmpresets.cpp:90
+#: alarmpresets.cpp:89
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 day before start"
@@ -100,13 +100,13 @@ msgid_plural "%1 days before start"
 msgstr[0] "%1 dies ante initio"
 msgstr[1] "%1 dies ante initio"
 
-#: alarmpresets.cpp:104
+#: alarmpresets.cpp:103
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "When due"
 msgstr "Quando:"
 
-#: alarmpresets.cpp:106
+#: alarmpresets.cpp:105
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 minute before due"
@@ -114,7 +114,7 @@ msgid_plural "%1 minutes before due"
 msgstr[0] "%1 minutas ante expiration"
 msgstr[1] "%1 minutas ante expiration"
 
-#: alarmpresets.cpp:108
+#: alarmpresets.cpp:107
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 hour before due"
@@ -122,7 +122,7 @@ msgid_plural "%1 hours before due"
 msgstr[0] "%1 horas ante expiration"
 msgstr[1] "%1 horas ante expiration"
 
-#: alarmpresets.cpp:110
+#: alarmpresets.cpp:109
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 day before due"
@@ -172,7 +172,7 @@ msgctxt "@info:whatsthis"
 msgid "Edits the current attendance status of the attendee."
 msgstr "Modifica le stato currente de participation del participante."
 
-#: attendeeline.cpp:150 incidenceattendee.cpp:73 schedulingdialog.cpp:101
+#: attendeeline.cpp:150 incidenceattendee.cpp:73 schedulingdialog.cpp:100
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Edits the role of the attendee."
@@ -548,31 +548,31 @@ msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "C&ancella "
 
-#: incidenceattachment.cpp:478
+#: incidenceattachment.cpp:481
 #, kde-format
 msgctxt "@action:inmenu open the attachment in a viewer"
 msgid "&Open"
 msgstr "&Aperi"
 
-#: incidenceattachment.cpp:483
+#: incidenceattachment.cpp:486
 #, kde-format
 msgctxt "@action:inmenu save the attachment to a file"
 msgid "Save As…"
 msgstr "Salveguarda como…"
 
-#: incidenceattachment.cpp:500
+#: incidenceattachment.cpp:503
 #, kde-format
 msgctxt "@action:inmenu remove the attachment"
 msgid "&Remove"
 msgstr "&Remove"
 
-#: incidenceattachment.cpp:508
+#: incidenceattachment.cpp:511
 #, kde-format
 msgctxt "@action:inmenu show a dialog used to edit the attachment"
 msgid "&Properties…"
 msgstr "&Proprietates..."
 
-#: incidenceattachment.cpp:518
+#: incidenceattachment.cpp:521
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1407,7 +1407,7 @@ msgctxt "@title:window"
 msgid "Scheduling"
 msgstr "Planification"
 
-#: schedulingdialog.cpp:169
+#: schedulingdialog.cpp:168
 #, kde-format
 msgctxt ""
 "@label Day of week followed by day of the month, then the month. Example: "
@@ -1415,7 +1415,7 @@ msgctxt ""
 msgid "%1, %2 %3"
 msgstr "%1, %2 %3"
 
-#: schedulingdialog.cpp:190
+#: schedulingdialog.cpp:189
 #, kde-format
 msgctxt ""
 "@label This is a suffix following a time selecting widget. Example: "
