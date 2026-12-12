@@ -33,7 +33,7 @@ using namespace IncidenceEditorNG;
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myResourceManagementConfigGroupName[] = "ResourceManagement";
+constexpr auto myResourceManagementConfigGroupName = "ResourceManagement"_L1;
 
 class FreebusyViewCalendar : public EventViews::ViewCalendar
 {
@@ -154,14 +154,14 @@ void ResourceManagement::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(600, 400));
-    KConfigGroup const group(KSharedConfig::openStateConfig(), QLatin1StringView(myResourceManagementConfigGroupName));
+    KConfigGroup const group(KSharedConfig::openStateConfig(), myResourceManagementConfigGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void ResourceManagement::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myResourceManagementConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myResourceManagementConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

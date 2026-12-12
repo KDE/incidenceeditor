@@ -60,7 +60,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace IncidenceEditorNG;
 namespace
 {
-const char myIncidenceDialogConfigGroupName[] = "IncidenceDialog";
+constexpr auto myIncidenceDialogConfigGroupName = "IncidenceDialog"_L1;
 
 IncidenceEditorNG::EditorItemManager::ItipPrivacyFlags toItemManagerFlags(bool sign, bool encrypt)
 {
@@ -764,7 +764,7 @@ IncidenceDialog::~IncidenceDialog()
 
 void IncidenceDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myIncidenceDialogConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myIncidenceDialogConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
@@ -772,7 +772,7 @@ void IncidenceDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(500, 500));
-    KConfigGroup const group(KSharedConfig::openStateConfig(), QLatin1StringView(myIncidenceDialogConfigGroupName));
+    KConfigGroup const group(KSharedConfig::openStateConfig(), myIncidenceDialogConfigGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
