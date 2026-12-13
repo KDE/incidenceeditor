@@ -32,7 +32,7 @@ public:
     void save(const KCalendarCore::Incidence::Ptr &incidence) override;
     [[nodiscard]] bool isDirty() const override;
     void setIsGoogleCollection(bool enable);
-    bool tooManyAlarms();
+    bool noNewAlarmsAllowed();
     [[nodiscard]] bool isValid() const override;
 
 Q_SIGNALS:
@@ -48,6 +48,7 @@ private:
     void toggleCurrentAlarm();
     void updateAlarmList();
     void updateButtons();
+    [[nodiscard]] int enabledAlarmCount() const;
     [[nodiscard]] QString stringForAlarm(const KCalendarCore::Alarm::Ptr &alarm);
 
     Ui::EventOrTodoDesktop *const mUi;
