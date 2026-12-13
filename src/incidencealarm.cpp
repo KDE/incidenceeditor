@@ -178,8 +178,12 @@ int IncidenceAlarm::enabledAlarmCount() const
 
 bool IncidenceAlarm::noNewAlarmsAllowed()
 {
-    if (mIsGoogleCollection && enabledAlarmCount() > 4) {
-        showMessage(i18nc("@info", "Google allows at most 5 reminders. Please remove some reminders before continuing."), KMessageWidget::Information);
+    if (mIsGoogleCollection && enabledAlarmCount() >= AlarmPresets::maxGoogleAlarms) {
+        showMessage(i18nc("@info",
+                          "Google allows at most %1 enable reminders. "
+                          "Please remove or disable some reminders before continuing.",
+                          AlarmPresets::maxGoogleAlarms),
+                    KMessageWidget::Information);
         return true;
     }
     return false;
@@ -423,8 +427,11 @@ QString IncidenceAlarm::stringForAlarm(const KCalendarCore::Alarm::Ptr &alarm)
 
 bool IncidenceAlarm::isValid() const
 {
-    if (mIsGoogleCollection && enabledAlarmCount() > 5) {
-        mLastErrorString = i18nc("@info", "Google allows at most 5 reminders. Please remove some reminders before continuing.");
+    if (mIsGoogleCollection && enabledAlarmCount() > AlarmPresets::maxGoogleAlarms) {
+        mLastErrorString = i18nc("@info",
+                                 "Google allows at most %1 enabled reminders. "
+                                 "Please remove or disable some reminders before continuing.",
+                                 AlarmPresets::maxGoogleAlarms);
         return false;
     } else {
         mLastErrorString.clear();

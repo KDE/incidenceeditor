@@ -25,6 +25,8 @@ enum When {
     BeforeEnd
 };
 
+static constexpr int maxGoogleAlarms = 5; // max number of reminders allowed by Google calendar
+
 /**
  * Returns the available presets.
  */
