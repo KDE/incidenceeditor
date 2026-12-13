@@ -167,10 +167,19 @@ void IncidenceAlarm::handleDateTimeToggle()
     mUi->mQuickAddReminderLabel->setEnabled(mDateTime->endDateTimeEnabled());
 }
 
-bool IncidenceAlarm::tooManyAlarms()
+int IncidenceAlarm::enabledAlarmCount() const
 {
-    if (mIsGoogleCollection && mUi->mAlarmList->count() > 4) {
-        showMessage(i18nc("@info", "Google allows at most 5 reminders"), KMessageWidget::Information);
+    int count = 0;
+    for (const KCalendarCore::Alarm::Ptr &alarm : std::as_const(mAlarms)) {
+        count += alarm->enabled();
+    }
+    return count;
+}
+
+bool IncidenceAlarm::noNewAlarmsAllowed()
+{
+    if (mIsGoogleCollection && enabledAlarmCount() > 4) {
+        showMessage(i18nc("@info", "Google allows at most 5 reminders. Please remove some reminders before continuing."), KMessageWidget::Information);
         return true;
     }
     return false;
@@ -178,6 +187,10 @@ bool IncidenceAlarm::tooManyAlarms()
 
 void IncidenceAlarm::newAlarm()
 {
+    if (noNewAlarmsAllowed()) {
+        return;
+    }
+
     QPointer<AlarmDialog> const dialog(new AlarmDialog(mLoadedIncidence->type(), mUi->mTabWidget));
     const int reminderOffset = KCalPrefs::instance()->reminderTime();
 
@@ -209,9 +222,10 @@ void IncidenceAlarm::newAlarm()
 
 void IncidenceAlarm::newAlarmFromPreset()
 {
-    if (tooManyAlarms()) {
+    if (noNewAlarmsAllowed()) {
         return;
     }
+
     if (mIsTodo) {
         mAlarms.append(AlarmPresets::preset(AlarmPresets::BeforeEnd, mUi->mAlarmPresetCombo->currentText()));
     } else {
@@ -409,7 +423,7 @@ QString IncidenceAlarm::stringForAlarm(const KCalendarCore::Alarm::Ptr &alarm)
 
 bool IncidenceAlarm::isValid() const
 {
-    if (mIsGoogleCollection && mUi->mAlarmList->count() > 4) {
+    if (mIsGoogleCollection && enabledAlarmCount() > 5) {
         mLastErrorString = i18nc("@info", "Google allows at most 5 reminders. Please remove some reminders before continuing.");
         return false;
     } else {
