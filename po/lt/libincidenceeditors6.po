@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libincidenceeditors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:06+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2013-08-11 10:17+0300\n"
 "Last-Translator: Liudas <liudas.alisauskas@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -342,46 +342,48 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Pabaiga:"
 
-#: incidencealarm.cpp:173
+#: incidencealarm.cpp:183
 #, kde-format
 msgctxt "@info"
-msgid "Google allows at most 5 reminders"
+msgid ""
+"Google allows at most %1 enable reminders. Please remove or disable some "
+"reminders before continuing."
 msgstr ""
 
-#: incidencealarm.cpp:280
+#: incidencealarm.cpp:298
 #, kde-format
 msgctxt "Disable currently selected reminder"
 msgid "Disable"
 msgstr "Išjungti"
 
-#: incidencealarm.cpp:282
+#: incidencealarm.cpp:300
 #, kde-format
 msgctxt "Enable currently selected reminder"
 msgid "Enable"
 msgstr "Įjungti"
 
-#: incidencealarm.cpp:300
+#: incidencealarm.cpp:318
 #, fuzzy, kde-format
 #| msgid "Display a dialog"
 msgctxt "Alarm action"
 msgid "Display a dialog"
 msgstr "Rodyti dialogą"
 
-#: incidencealarm.cpp:303
+#: incidencealarm.cpp:321
 #, fuzzy, kde-format
 #| msgid "Play an audio file"
 msgctxt "Alarm action"
 msgid "Play an audio file"
 msgstr "Groti garso failą"
 
-#: incidencealarm.cpp:306
+#: incidencealarm.cpp:324
 #, fuzzy, kde-format
 #| msgid "Invalid Reminder."
 msgctxt "Alarm action"
 msgid "Invalid Reminder."
 msgstr "Netinkamas priminimas."
 
-#: incidencealarm.cpp:312
+#: incidencealarm.cpp:330
 #, fuzzy, kde-format
 #| msgctxt "The reminder is set to X minutes before/after the event"
 #| msgid "minutes"
@@ -393,7 +395,7 @@ msgstr[1] "minutės"
 msgstr[2] "minutės"
 msgstr[3] "minutės"
 
-#: incidencealarm.cpp:317
+#: incidencealarm.cpp:335
 #, kde-format
 msgctxt "The reminder is set to X days before/after the event"
 msgid "1 day"
@@ -403,7 +405,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: incidencealarm.cpp:320
+#: incidencealarm.cpp:338
 #, fuzzy, kde-format
 #| msgctxt "The reminder is set to X hours before/after the event"
 #| msgid "hours"
@@ -415,7 +417,7 @@ msgstr[1] "valandų"
 msgstr[2] "valandų"
 msgstr[3] "valandų"
 
-#: incidencealarm.cpp:325
+#: incidencealarm.cpp:343
 #, kde-format
 msgctxt "The reminder is configured to repeat after snooze"
 msgid "(Repeats)"
@@ -425,146 +427,146 @@ msgstr "Pasikartoja:"
 #. the alarm. %1 is replaced by one of the actions above, %2 is replaced by
 #. one of the time units above, %3 is the (Repeats) part that will be used
 #. in case of repetition of the alarm.
-#: incidencealarm.cpp:335
+#: incidencealarm.cpp:353
 #, fuzzy, kde-format
 #| msgid "After the to-do starts"
 msgid "%1 %2 after the to-do started %3"
 msgstr "Po užduoties pradžios"
 
-#: incidencealarm.cpp:337
+#: incidencealarm.cpp:355
 #, fuzzy, kde-format
 #| msgid "after the event starts"
 msgid "%1 %2 after the event started %3"
 msgstr "po įvykio pradžios"
 
-#: incidencealarm.cpp:341
+#: incidencealarm.cpp:359
 #, fuzzy, kde-format
 #| msgid "Before the to-do starts"
 msgid "%1 %2 before the to-do starts %3"
 msgstr "Prieš užduoties pradžią"
 
-#: incidencealarm.cpp:343
+#: incidencealarm.cpp:361
 #, fuzzy, kde-format
 #| msgid "before the event starts"
 msgid "%1 %2 before the event starts %3"
 msgstr "prieš įvykio pradžią"
 
-#: incidencealarm.cpp:347
+#: incidencealarm.cpp:365
 #, fuzzy, kde-format
 #| msgid "After the to-do starts"
 msgid "%1 %2 after the to-do is due %3"
 msgstr "Po užduoties pradžios"
 
-#: incidencealarm.cpp:349
+#: incidencealarm.cpp:367
 #, fuzzy, kde-format
 #| msgid "after the event ends"
 msgid "%1 %2 after the event ends %3"
 msgstr "po įvykio pabaigos"
 
-#: incidencealarm.cpp:353
+#: incidencealarm.cpp:371
 #, fuzzy, kde-format
 #| msgid "Before the to-do starts"
 msgid "%1 %2 before the to-do is due %3"
 msgstr "Prieš užduoties pradžią"
 
-#: incidencealarm.cpp:355
+#: incidencealarm.cpp:373
 #, fuzzy, kde-format
 #| msgid "before the event ends"
 msgid "%1 %2 before the event ends %3"
 msgstr "prieš įvykio pabaigą"
 
-#: incidencealarm.cpp:361
+#: incidencealarm.cpp:379
 #, fuzzy, kde-format
 #| msgid "After the to-do starts"
 msgid "%1 %2 after the to-do started %3 (Disabled)"
 msgstr "Po užduoties pradžios"
 
-#: incidencealarm.cpp:363
+#: incidencealarm.cpp:381
 #, fuzzy, kde-format
 #| msgid "after the event starts"
 msgid "%1 %2 after the event started %3 (Disabled)"
 msgstr "po įvykio pradžios"
 
-#: incidencealarm.cpp:367
+#: incidencealarm.cpp:385
 #, fuzzy, kde-format
 #| msgid "Before the to-do starts"
 msgid "%1 %2 before the to-do starts %3 (Disabled)"
 msgstr "Prieš užduoties pradžią"
 
-#: incidencealarm.cpp:369
+#: incidencealarm.cpp:387
 #, fuzzy, kde-format
 #| msgid "before the event starts"
 msgid "%1 %2 before the event starts %3 (Disabled)"
 msgstr "prieš įvykio pradžią"
 
-#: incidencealarm.cpp:373
+#: incidencealarm.cpp:391
 #, kde-format
 msgid "%1 %2 after the to-do is due %3 (Disabled)"
 msgstr ""
 
-#: incidencealarm.cpp:375
+#: incidencealarm.cpp:393
 #, fuzzy, kde-format
 #| msgid "after the event ends"
 msgid "%1 %2 after the event ends %3 (Disabled)"
 msgstr "po įvykio pabaigos"
 
-#: incidencealarm.cpp:379
+#: incidencealarm.cpp:397
 #, kde-format
 msgid "%1 %2 before the to-do is due %3 (Disabled)"
 msgstr ""
 
-#: incidencealarm.cpp:381
+#: incidencealarm.cpp:399
 #, fuzzy, kde-format
 #| msgid "before the event ends"
 msgid "%1 %2 before the event ends %3 (Disabled)"
 msgstr "prieš įvykio pabaigą"
 
-#: incidencealarm.cpp:389
+#: incidencealarm.cpp:407
 #, kde-format
 msgid "%1 when the to-do starts"
 msgstr ""
 
-#: incidencealarm.cpp:391
+#: incidencealarm.cpp:409
 #, kde-format
 msgid "%1 when the event starts"
 msgstr ""
 
-#: incidencealarm.cpp:393
+#: incidencealarm.cpp:411
 #, kde-format
 msgid "%1 when the to-do is due"
 msgstr ""
 
-#: incidencealarm.cpp:395
+#: incidencealarm.cpp:413
 #, kde-format
 msgid "%1 when the event ends"
 msgstr ""
 
-#: incidencealarm.cpp:399
+#: incidencealarm.cpp:417
 #, kde-format
 msgid "%1 when the to-do starts (Disabled)"
 msgstr ""
 
-#: incidencealarm.cpp:401
+#: incidencealarm.cpp:419
 #, kde-format
 msgid "%1 when the event starts (Disabled)"
 msgstr ""
 
-#: incidencealarm.cpp:403
+#: incidencealarm.cpp:421
 #, kde-format
 msgid "%1 when the to-do is due (Disabled)"
 msgstr ""
 
-#: incidencealarm.cpp:405
+#: incidencealarm.cpp:423
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr ""
 
-#: incidencealarm.cpp:413
+#: incidencealarm.cpp:432
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Google allows at most 5 reminders. Please remove some reminders before "
-"continuing."
+"Google allows at most %1 enabled reminders. Please remove or disable some "
+"reminders before continuing."
 msgstr ""
 
 #: incidenceattachment.cpp:136

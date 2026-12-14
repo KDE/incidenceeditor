@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:06+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2026-09-15 15:42+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -294,64 +294,70 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "結束："
 
-#: incidencealarm.cpp:173
-#, kde-format
+#: incidencealarm.cpp:183
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Google allows at most 5 reminders. Please remove some reminders before "
+#| "continuing."
 msgctxt "@info"
-msgid "Google allows at most 5 reminders"
-msgstr "Google 只允許最多設定 5 個提醒"
+msgid ""
+"Google allows at most %1 enable reminders. Please remove or disable some "
+"reminders before continuing."
+msgstr "Google 只允許最多設定 5 個提醒。請先移除別的提醒再繼續。"
 
-#: incidencealarm.cpp:280
+#: incidencealarm.cpp:298
 #, kde-format
 msgctxt "Disable currently selected reminder"
 msgid "Disable"
 msgstr "關閉"
 
-#: incidencealarm.cpp:282
+#: incidencealarm.cpp:300
 #, kde-format
 msgctxt "Enable currently selected reminder"
 msgid "Enable"
 msgstr "開啟"
 
-#: incidencealarm.cpp:300
+#: incidencealarm.cpp:318
 #, kde-format
 msgctxt "Alarm action"
 msgid "Display a dialog"
 msgstr "顯示對話框"
 
-#: incidencealarm.cpp:303
+#: incidencealarm.cpp:321
 #, kde-format
 msgctxt "Alarm action"
 msgid "Play an audio file"
 msgstr "播放音效檔"
 
-#: incidencealarm.cpp:306
+#: incidencealarm.cpp:324
 #, kde-format
 msgctxt "Alarm action"
 msgid "Invalid Reminder."
 msgstr "無效的提醒。"
 
-#: incidencealarm.cpp:312
+#: incidencealarm.cpp:330
 #, kde-format
 msgctxt "The reminder is set to X minutes before/after the event"
 msgid "1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "%1 分鐘"
 
-#: incidencealarm.cpp:317
+#: incidencealarm.cpp:335
 #, kde-format
 msgctxt "The reminder is set to X days before/after the event"
 msgid "1 day"
 msgid_plural "%1 days"
 msgstr[0] "%1 天"
 
-#: incidencealarm.cpp:320
+#: incidencealarm.cpp:338
 #, kde-format
 msgctxt "The reminder is set to X hours before/after the event"
 msgid "1 hour"
 msgid_plural "%1 hours"
 msgstr[0] "%1 小時"
 
-#: incidencealarm.cpp:325
+#: incidencealarm.cpp:343
 #, kde-format
 msgctxt "The reminder is configured to repeat after snooze"
 msgid "(Repeats)"
@@ -366,132 +372,136 @@ msgstr "（重複）"
 #. the alarm. %1 is replaced by one of the actions above, %2 is replaced by
 #. one of the time units above, %3 is the (Repeats) part that will be used
 #. in case of repetition of the alarm.
-#: incidencealarm.cpp:335
+#: incidencealarm.cpp:353
 #, kde-format
 msgid "%1 %2 after the to-do started %3"
 msgstr "於待辦事項開始 %2後%1%3"
 
-#: incidencealarm.cpp:337
+#: incidencealarm.cpp:355
 #, kde-format
 msgid "%1 %2 after the event started %3"
 msgstr "於事件開始 %2後%1%3"
 
-#: incidencealarm.cpp:341
+#: incidencealarm.cpp:359
 #, kde-format
 msgid "%1 %2 before the to-do starts %3"
 msgstr "於待辦事項開始 %2前%1%3"
 
-#: incidencealarm.cpp:343
+#: incidencealarm.cpp:361
 #, kde-format
 msgid "%1 %2 before the event starts %3"
 msgstr "於事件開始 %2前%1%3"
 
-#: incidencealarm.cpp:347
+#: incidencealarm.cpp:365
 #, kde-format
 msgid "%1 %2 after the to-do is due %3"
 msgstr "於待辦事項到期 %2後%1%3"
 
-#: incidencealarm.cpp:349
+#: incidencealarm.cpp:367
 #, kde-format
 msgid "%1 %2 after the event ends %3"
 msgstr "於事件結束 %2後%1%3"
 
-#: incidencealarm.cpp:353
+#: incidencealarm.cpp:371
 #, kde-format
 msgid "%1 %2 before the to-do is due %3"
 msgstr "於待辦事項到期 %2前%1%3"
 
-#: incidencealarm.cpp:355
+#: incidencealarm.cpp:373
 #, kde-format
 msgid "%1 %2 before the event ends %3"
 msgstr "於事件結束 %2前%1%3"
 
-#: incidencealarm.cpp:361
+#: incidencealarm.cpp:379
 #, kde-format
 msgid "%1 %2 after the to-do started %3 (Disabled)"
 msgstr "於待辦事項開始 %2後%1%3（已關閉）"
 
-#: incidencealarm.cpp:363
+#: incidencealarm.cpp:381
 #, kde-format
 msgid "%1 %2 after the event started %3 (Disabled)"
 msgstr "於事件開始 %2後%1%3（已關閉）"
 
-#: incidencealarm.cpp:367
+#: incidencealarm.cpp:385
 #, kde-format
 msgid "%1 %2 before the to-do starts %3 (Disabled)"
 msgstr "於待辦事項開始 %2前%1%3（已關閉）"
 
-#: incidencealarm.cpp:369
+#: incidencealarm.cpp:387
 #, kde-format
 msgid "%1 %2 before the event starts %3 (Disabled)"
 msgstr "於事件開始 %2前%1%3（已關閉）"
 
-#: incidencealarm.cpp:373
+#: incidencealarm.cpp:391
 #, kde-format
 msgid "%1 %2 after the to-do is due %3 (Disabled)"
 msgstr "於待辦事項到期 %2後%1%3（已關閉）"
 
-#: incidencealarm.cpp:375
+#: incidencealarm.cpp:393
 #, kde-format
 msgid "%1 %2 after the event ends %3 (Disabled)"
 msgstr "於事件結束 %2後%1%3（已關閉）"
 
-#: incidencealarm.cpp:379
+#: incidencealarm.cpp:397
 #, kde-format
 msgid "%1 %2 before the to-do is due %3 (Disabled)"
 msgstr "於待辦事項到期 %2前%1%3（已關閉）"
 
-#: incidencealarm.cpp:381
+#: incidencealarm.cpp:399
 #, kde-format
 msgid "%1 %2 before the event ends %3 (Disabled)"
 msgstr "於事件結束 %2前%1%3（已關閉）"
 
-#: incidencealarm.cpp:389
+#: incidencealarm.cpp:407
 #, kde-format
 msgid "%1 when the to-do starts"
 msgstr "%1 工作開始時"
 
-#: incidencealarm.cpp:391
+#: incidencealarm.cpp:409
 #, kde-format
 msgid "%1 when the event starts"
 msgstr "%1 事件開始時"
 
-#: incidencealarm.cpp:393
+#: incidencealarm.cpp:411
 #, kde-format
 msgid "%1 when the to-do is due"
 msgstr "%1 待辦事項到期時"
 
-#: incidencealarm.cpp:395
+#: incidencealarm.cpp:413
 #, kde-format
 msgid "%1 when the event ends"
 msgstr "%1 事件結束時"
 
-#: incidencealarm.cpp:399
+#: incidencealarm.cpp:417
 #, kde-format
 msgid "%1 when the to-do starts (Disabled)"
 msgstr "%1 待辦事項開始時 （已關閉）"
 
-#: incidencealarm.cpp:401
+#: incidencealarm.cpp:419
 #, kde-format
 msgid "%1 when the event starts (Disabled)"
 msgstr "%1 事件開始時 （已關閉）"
 
-#: incidencealarm.cpp:403
+#: incidencealarm.cpp:421
 #, kde-format
 msgid "%1 when the to-do is due (Disabled)"
 msgstr "%1 待辦事項到期時 （已關閉）"
 
-#: incidencealarm.cpp:405
+#: incidencealarm.cpp:423
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 事件結束時 （已關閉）"
 
-#: incidencealarm.cpp:413
-#, kde-format
+#: incidencealarm.cpp:432
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Google allows at most 5 reminders. Please remove some reminders before "
+#| "continuing."
 msgctxt "@info"
 msgid ""
-"Google allows at most 5 reminders. Please remove some reminders before "
-"continuing."
+"Google allows at most %1 enabled reminders. Please remove or disable some "
+"reminders before continuing."
 msgstr "Google 只允許最多設定 5 個提醒。請先移除別的提醒再繼續。"
 
 #: incidenceattachment.cpp:136
@@ -2860,6 +2870,10 @@ msgid ""
 "attendee's entry in the list will allow you to enter the location of their "
 "Free/Busy Information."
 msgstr "顯示所有參加者的行程狀態。雙擊該參加者可以進入他們的行程資訊的位置。"
+
+#~ msgctxt "@info"
+#~ msgid "Google allows at most 5 reminders"
+#~ msgstr "Google 只允許最多設定 5 個提醒"
 
 #~ msgctxt "@title:window"
 #~ msgid "Edit Free/Busy Location"
