@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:58+0000\n"
+"POT-Creation-Date: 2026-12-14 03:10+0000\n"
 "PO-Revision-Date: 2013-07-07 05:47+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -321,46 +321,48 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Аяқталуы:"
 
-#: incidencealarm.cpp:173
+#: incidencealarm.cpp:182 incidencealarm.cpp:427
 #, kde-format
 msgctxt "@info"
-msgid "Google allows at most 5 reminders"
+msgid ""
+"Google allows at most 5 reminders. Please remove some reminders before "
+"continuing."
 msgstr ""
 
-#: incidencealarm.cpp:280
+#: incidencealarm.cpp:294
 #, kde-format
 msgctxt "Disable currently selected reminder"
 msgid "Disable"
 msgstr "Болмасын"
 
-#: incidencealarm.cpp:282
+#: incidencealarm.cpp:296
 #, kde-format
 msgctxt "Enable currently selected reminder"
 msgid "Enable"
 msgstr "Болсын"
 
-#: incidencealarm.cpp:300
+#: incidencealarm.cpp:314
 #, fuzzy, kde-format
 #| msgid "Display a dialog"
 msgctxt "Alarm action"
 msgid "Display a dialog"
 msgstr "Диалогты көрсету"
 
-#: incidencealarm.cpp:303
+#: incidencealarm.cpp:317
 #, fuzzy, kde-format
 #| msgid "Play an audio file"
 msgctxt "Alarm action"
 msgid "Play an audio file"
 msgstr "Дыбыс файлының орындау"
 
-#: incidencealarm.cpp:306
+#: incidencealarm.cpp:320
 #, fuzzy, kde-format
 #| msgid "Invalid Reminder."
 msgctxt "Alarm action"
 msgid "Invalid Reminder."
 msgstr "Дұрыс емес еске салу."
 
-#: incidencealarm.cpp:312
+#: incidencealarm.cpp:326
 #, fuzzy, kde-format
 #| msgctxt "The reminder is set to X minutes before/after the event"
 #| msgid "minutes"
@@ -369,14 +371,14 @@ msgid "1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "минут"
 
-#: incidencealarm.cpp:317
+#: incidencealarm.cpp:331
 #, kde-format
 msgctxt "The reminder is set to X days before/after the event"
 msgid "1 day"
 msgid_plural "%1 days"
 msgstr[0] ""
 
-#: incidencealarm.cpp:320
+#: incidencealarm.cpp:334
 #, fuzzy, kde-format
 #| msgctxt "The reminder is set to X hours before/after the event"
 #| msgid "hours"
@@ -385,7 +387,7 @@ msgid "1 hour"
 msgid_plural "%1 hours"
 msgstr[0] "сағат"
 
-#: incidencealarm.cpp:325
+#: incidencealarm.cpp:339
 #, kde-format
 msgctxt "The reminder is configured to repeat after snooze"
 msgid "(Repeats)"
@@ -395,149 +397,141 @@ msgstr "(Қайталау)"
 #. the alarm. %1 is replaced by one of the actions above, %2 is replaced by
 #. one of the time units above, %3 is the (Repeats) part that will be used
 #. in case of repetition of the alarm.
-#: incidencealarm.cpp:335
+#: incidencealarm.cpp:349
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the to-do started %4"
 msgid "%1 %2 after the to-do started %3"
 msgstr "Жосарлаған %4 ісі басталған соң %1 %2 %3"
 
-#: incidencealarm.cpp:337
+#: incidencealarm.cpp:351
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the event started %4"
 msgid "%1 %2 after the event started %3"
 msgstr "%1 %2 %3 %4 оқиғасы басталған соң"
 
-#: incidencealarm.cpp:341
+#: incidencealarm.cpp:355
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the to-do starts %4"
 msgid "%1 %2 before the to-do starts %3"
 msgstr "%1 %2 %3 %4 ісі басталу алдында"
 
-#: incidencealarm.cpp:343
+#: incidencealarm.cpp:357
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the event starts %4"
 msgid "%1 %2 before the event starts %3"
 msgstr "%1 %2 %3 %4 оқиғасы аяқталу алдында"
 
-#: incidencealarm.cpp:347
+#: incidencealarm.cpp:361
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the to-do is due %4"
 msgid "%1 %2 after the to-do is due %3"
 msgstr "%1 %2 %3 %4 ісі біткенінен кейін"
 
-#: incidencealarm.cpp:349
+#: incidencealarm.cpp:363
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the event ends %4"
 msgid "%1 %2 after the event ends %3"
 msgstr "%1 %2 %3 %4 оқиғасы аяқталғаннан кейін"
 
-#: incidencealarm.cpp:353
+#: incidencealarm.cpp:367
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the to-do is due %4"
 msgid "%1 %2 before the to-do is due %3"
 msgstr "%1 %2 %3 %4 ісі біту алдында"
 
-#: incidencealarm.cpp:355
+#: incidencealarm.cpp:369
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the event ends %4"
 msgid "%1 %2 before the event ends %3"
 msgstr "%1 %2 %3 %4 оқиғасы аяқталу алдында"
 
-#: incidencealarm.cpp:361
+#: incidencealarm.cpp:375
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the to-do started %4 (Disabled)"
 msgid "%1 %2 after the to-do started %3 (Disabled)"
 msgstr "Жосарлаған %4 ісі басталған соң %1 %2 %3 (Бұғатталған)"
 
-#: incidencealarm.cpp:363
+#: incidencealarm.cpp:377
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the event started %4 (Disabled)"
 msgid "%1 %2 after the event started %3 (Disabled)"
 msgstr "%1 %2 %3 %4 оқиғасы басталған соң (Бұғатталған)"
 
-#: incidencealarm.cpp:367
+#: incidencealarm.cpp:381
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the to-do starts %4 (Disabled)"
 msgid "%1 %2 before the to-do starts %3 (Disabled)"
 msgstr "%1 %2 %3 %4 ісі басталу алдында (Бұғатталған)"
 
-#: incidencealarm.cpp:369
+#: incidencealarm.cpp:383
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the event starts %4 (Disabled)"
 msgid "%1 %2 before the event starts %3 (Disabled)"
 msgstr "%1 %2 %3 %4 оқиғасы аяқталу алдында (Бұғатталған)"
 
-#: incidencealarm.cpp:373
+#: incidencealarm.cpp:387
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the to-do is due %4 (Disabled)"
 msgid "%1 %2 after the to-do is due %3 (Disabled)"
 msgstr "%1 %2 %3 %4 ісі біткенінен кейін (Бұғатталған)"
 
-#: incidencealarm.cpp:375
+#: incidencealarm.cpp:389
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 after the event ends %4 (Disabled)"
 msgid "%1 %2 after the event ends %3 (Disabled)"
 msgstr "%1 %2 %3 %4 оқиғасы аяқталғаннан кейін (Бұғатталған)"
 
-#: incidencealarm.cpp:379
+#: incidencealarm.cpp:393
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the to-do is due %4 (Disabled)"
 msgid "%1 %2 before the to-do is due %3 (Disabled)"
 msgstr "%1 %2 %3 %4 ісі біту алдында (Бұғатталған)"
 
-#: incidencealarm.cpp:381
+#: incidencealarm.cpp:395
 #, fuzzy, kde-format
 #| msgid "%1 %2 %3 before the event ends %4 (Disabled)"
 msgid "%1 %2 before the event ends %3 (Disabled)"
 msgstr "%1 %2 %3 %4 оқиғасы аяқталу алдында (Бұғатталған)"
 
-#: incidencealarm.cpp:389
+#: incidencealarm.cpp:403
 #, kde-format
 msgid "%1 when the to-do starts"
 msgstr "%1, іс басталғаннан кейін"
 
-#: incidencealarm.cpp:391
+#: incidencealarm.cpp:405
 #, kde-format
 msgid "%1 when the event starts"
 msgstr "%1, оқиға басталғаннан кейін"
 
-#: incidencealarm.cpp:393
+#: incidencealarm.cpp:407
 #, kde-format
 msgid "%1 when the to-do is due"
 msgstr "%1, іс біткеннен кейін"
 
-#: incidencealarm.cpp:395
+#: incidencealarm.cpp:409
 #, kde-format
 msgid "%1 when the event ends"
 msgstr "%1, оқиға аяқталғаннан кейін"
 
-#: incidencealarm.cpp:399
+#: incidencealarm.cpp:413
 #, kde-format
 msgid "%1 when the to-do starts (Disabled)"
 msgstr "%1, іс басталғаннан кейін (Бұғатталған)"
 
-#: incidencealarm.cpp:401
+#: incidencealarm.cpp:415
 #, kde-format
 msgid "%1 when the event starts (Disabled)"
 msgstr "%1, оқиға басталғаннан кейін (Бұғатталған)"
 
-#: incidencealarm.cpp:403
+#: incidencealarm.cpp:417
 #, kde-format
 msgid "%1 when the to-do is due (Disabled)"
 msgstr "%1, іс біткеннен кейін (Бұғатталған)"
 
-#: incidencealarm.cpp:405
+#: incidencealarm.cpp:419
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1, оқиға аяқталғаннан кейін (Бұғатталған)"
-
-#: incidencealarm.cpp:413
-#, kde-format
-msgctxt "@info"
-msgid ""
-"Google allows at most 5 reminders. Please remove some reminders before "
-"continuing."
-msgstr ""
 
 #: incidenceattachment.cpp:136
 #, kde-format

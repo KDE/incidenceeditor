@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:58+0000\n"
+"POT-Creation-Date: 2026-12-14 03:10+0000\n"
 "PO-Revision-Date: 2026-08-06 12:04+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -301,43 +301,47 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Einde:"
 
-#: incidencealarm.cpp:173
+#: incidencealarm.cpp:182 incidencealarm.cpp:427
 #, kde-format
 msgctxt "@info"
-msgid "Google allows at most 5 reminders"
-msgstr "Google staat maximaal 5 herinneringen toe"
+msgid ""
+"Google allows at most 5 reminders. Please remove some reminders before "
+"continuing."
+msgstr ""
+"Google staat maximaal 5 herinneringen toe. Verwijder enige herinneringen "
+"alvorens door te gaan."
 
-#: incidencealarm.cpp:280
+#: incidencealarm.cpp:294
 #, kde-format
 msgctxt "Disable currently selected reminder"
 msgid "Disable"
 msgstr "Uitschakelen"
 
-#: incidencealarm.cpp:282
+#: incidencealarm.cpp:296
 #, kde-format
 msgctxt "Enable currently selected reminder"
 msgid "Enable"
 msgstr "Inschakelen"
 
-#: incidencealarm.cpp:300
+#: incidencealarm.cpp:314
 #, kde-format
 msgctxt "Alarm action"
 msgid "Display a dialog"
 msgstr "Een dialoog weergeven"
 
-#: incidencealarm.cpp:303
+#: incidencealarm.cpp:317
 #, kde-format
 msgctxt "Alarm action"
 msgid "Play an audio file"
 msgstr "Een audiobestand afspelen"
 
-#: incidencealarm.cpp:306
+#: incidencealarm.cpp:320
 #, kde-format
 msgctxt "Alarm action"
 msgid "Invalid Reminder."
 msgstr "Ongeldige herinnering."
 
-#: incidencealarm.cpp:312
+#: incidencealarm.cpp:326
 #, kde-format
 msgctxt "The reminder is set to X minutes before/after the event"
 msgid "1 minute"
@@ -345,7 +349,7 @@ msgid_plural "%1 minutes"
 msgstr[0] "1 minuut"
 msgstr[1] "%1 minuten"
 
-#: incidencealarm.cpp:317
+#: incidencealarm.cpp:331
 #, kde-format
 msgctxt "The reminder is set to X days before/after the event"
 msgid "1 day"
@@ -353,7 +357,7 @@ msgid_plural "%1 days"
 msgstr[0] "1 dag"
 msgstr[1] "%1 dagen"
 
-#: incidencealarm.cpp:320
+#: incidencealarm.cpp:334
 #, kde-format
 msgctxt "The reminder is set to X hours before/after the event"
 msgid "1 hour"
@@ -361,7 +365,7 @@ msgid_plural "%1 hours"
 msgstr[0] "1 uur"
 msgstr[1] "%1 uren"
 
-#: incidencealarm.cpp:325
+#: incidencealarm.cpp:339
 #, kde-format
 msgctxt "The reminder is configured to repeat after snooze"
 msgid "(Repeats)"
@@ -371,135 +375,125 @@ msgstr "(Herhalingen)"
 #. the alarm. %1 is replaced by one of the actions above, %2 is replaced by
 #. one of the time units above, %3 is the (Repeats) part that will be used
 #. in case of repetition of the alarm.
-#: incidencealarm.cpp:335
+#: incidencealarm.cpp:349
 #, kde-format
 msgid "%1 %2 after the to-do started %3"
 msgstr "%1 %2 na het begin van de taak %3"
 
-#: incidencealarm.cpp:337
+#: incidencealarm.cpp:351
 #, kde-format
 msgid "%1 %2 after the event started %3"
 msgstr "%1 %2 na het begin van de afspraak %3"
 
-#: incidencealarm.cpp:341
+#: incidencealarm.cpp:355
 #, kde-format
 msgid "%1 %2 before the to-do starts %3"
 msgstr "%1 %2 voor aanvang van de taak %3"
 
-#: incidencealarm.cpp:343
+#: incidencealarm.cpp:357
 #, kde-format
 msgid "%1 %2 before the event starts %3"
 msgstr "%1 %2 voor het begin van de afspraak %3"
 
-#: incidencealarm.cpp:347
+#: incidencealarm.cpp:361
 #, kde-format
 msgid "%1 %2 after the to-do is due %3"
 msgstr "%1 %2 na het einde van de taak %3"
 
-#: incidencealarm.cpp:349
+#: incidencealarm.cpp:363
 #, kde-format
 msgid "%1 %2 after the event ends %3"
 msgstr "%1 %2 na einde van de afspraak %3"
 
-#: incidencealarm.cpp:353
+#: incidencealarm.cpp:367
 #, kde-format
 msgid "%1 %2 before the to-do is due %3"
 msgstr "%1 %2 voordat de taak afloopt %3"
 
-#: incidencealarm.cpp:355
+#: incidencealarm.cpp:369
 #, kde-format
 msgid "%1 %2 before the event ends %3"
 msgstr "%1 %2 voor het einde van de afspraak %3"
 
-#: incidencealarm.cpp:361
+#: incidencealarm.cpp:375
 #, kde-format
 msgid "%1 %2 after the to-do started %3 (Disabled)"
 msgstr "%1 %2 na het begin van de taak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:363
+#: incidencealarm.cpp:377
 #, kde-format
 msgid "%1 %2 after the event started %3 (Disabled)"
 msgstr "%1 %2 na het begin van de afspraak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:367
+#: incidencealarm.cpp:381
 #, kde-format
 msgid "%1 %2 before the to-do starts %3 (Disabled)"
 msgstr "%1 %2 voor het begin van de taak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:369
+#: incidencealarm.cpp:383
 #, kde-format
 msgid "%1 %2 before the event starts %3 (Disabled)"
 msgstr "%1 %2 voor het begin van de afspraak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:373
+#: incidencealarm.cpp:387
 #, kde-format
 msgid "%1 %2 after the to-do is due %3 (Disabled)"
 msgstr "%1 %2 na het einde van de taak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:375
+#: incidencealarm.cpp:389
 #, kde-format
 msgid "%1 %2 after the event ends %3 (Disabled)"
 msgstr "%1 %2 na het einde van de afspraak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:379
+#: incidencealarm.cpp:393
 #, kde-format
 msgid "%1 %2 before the to-do is due %3 (Disabled)"
 msgstr "%1 %2 voor het einde van de taak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:381
+#: incidencealarm.cpp:395
 #, kde-format
 msgid "%1 %2 before the event ends %3 (Disabled)"
 msgstr "%1 %2 voor het einde van de afspraak %3 (uitgeschakeld)"
 
-#: incidencealarm.cpp:389
+#: incidencealarm.cpp:403
 #, kde-format
 msgid "%1 when the to-do starts"
 msgstr "%1 bij het begin van de taak"
 
-#: incidencealarm.cpp:391
+#: incidencealarm.cpp:405
 #, kde-format
 msgid "%1 when the event starts"
 msgstr "%1 bij het begin van de afspraak"
 
-#: incidencealarm.cpp:393
+#: incidencealarm.cpp:407
 #, kde-format
 msgid "%1 when the to-do is due"
 msgstr "%1 bij het einde van de taak"
 
-#: incidencealarm.cpp:395
+#: incidencealarm.cpp:409
 #, kde-format
 msgid "%1 when the event ends"
 msgstr "%1 na het einde van de afspraak"
 
-#: incidencealarm.cpp:399
+#: incidencealarm.cpp:413
 #, kde-format
 msgid "%1 when the to-do starts (Disabled)"
 msgstr "%1 bij het begin van de taak (uitgeschakeld)"
 
-#: incidencealarm.cpp:401
+#: incidencealarm.cpp:415
 #, kde-format
 msgid "%1 when the event starts (Disabled)"
 msgstr "%1 na aanvang van de afspaak (uitgeschakeld)"
 
-#: incidencealarm.cpp:403
+#: incidencealarm.cpp:417
 #, kde-format
 msgid "%1 when the to-do is due (Disabled)"
 msgstr "%1 bij het einde van de taak (uitgeschakeld)"
 
-#: incidencealarm.cpp:405
+#: incidencealarm.cpp:419
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 bij het einde van de afspraak (uitgeschakeld)"
-
-#: incidencealarm.cpp:413
-#, kde-format
-msgctxt "@info"
-msgid ""
-"Google allows at most 5 reminders. Please remove some reminders before "
-"continuing."
-msgstr ""
-"Google staat maximaal 5 herinneringen toe. Verwijder enige herinneringen "
-"alvorens door te gaan."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2963,6 +2957,10 @@ msgstr ""
 "Toont de vrij/bezetinformatie van alle deelnemers. Wanneer u dubbelklikt op "
 "de ingang van een deelnemer in deze lijst, kunt u de locatie invoeren van "
 "zijn/haar vrij/bezetinformatie."
+
+#~ msgctxt "@info"
+#~ msgid "Google allows at most 5 reminders"
+#~ msgstr "Google staat maximaal 5 herinneringen toe"
 
 #~ msgctxt "@title:window"
 #~ msgid "Edit Free/Busy Location"
