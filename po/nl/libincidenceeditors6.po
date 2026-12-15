@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-08-06 12:04+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-14 14:17+0100\n"
+"Last-Translator: Freek de Kruijf <f.de.kruijf@gmail.com>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: alarmdialog.cpp:27
 #, kde-format
@@ -302,18 +302,14 @@ msgid "End:"
 msgstr "Einde:"
 
 #: incidencealarm.cpp:183
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enable reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google staat maximaal 5 herinneringen toe. Verwijder enige herinneringen "
-"alvorens door te gaan."
+"Google staat maximaal %1 ingestelde herinneringen toe. Verwijder enige "
+"herinneringen alvorens door te gaan."
 
 #: incidencealarm.cpp:298
 #, kde-format
@@ -500,18 +496,14 @@ msgid "%1 when the event ends (Disabled)"
 msgstr "%1 bij het einde van de afspraak (uitgeschakeld)"
 
 #: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google staat maximaal 5 herinneringen toe. Verwijder enige herinneringen "
-"alvorens door te gaan."
+"Google staat maximaal %1 ingestelde herinneringen toe. Verwijder of schakel "
+"enige herinneringen uit alvorens door te gaan."
 
 #: incidenceattachment.cpp:136
 #, kde-format

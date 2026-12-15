@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-08-06 07:08+0200\n"
+"PO-Revision-Date: 2026-12-14 07:20+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: alarmdialog.cpp:27
 #, kde-format
@@ -319,18 +319,14 @@ msgid "End:"
 msgstr "Konec:"
 
 #: incidencealarm.cpp:183
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enable reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google dovoljuje največ 5 opomnikov. Pred nadaljevanjem odstranite nekaj "
-"opomnikov."
+"Google omogoča vklop največ %1 opomnikov. Pred nadaljevanjem odstranite ali "
+"onemogočite nekatere opomnike."
 
 #: incidencealarm.cpp:298
 #, kde-format
@@ -523,18 +519,14 @@ msgid "%1 when the event ends (Disabled)"
 msgstr "%1 ob koncu dogodka (onemogočeno)"
 
 #: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google dovoljuje največ 5 opomnikov. Pred nadaljevanjem odstranite nekaj "
-"opomnikov."
+"Google dovoljuje največ %1 omogočenih opomnikov. Preden nadaljujete, "
+"odstranite ali onemogočite nekatere opomnike."
 
 #: incidenceattachment.cpp:136
 #, kde-format

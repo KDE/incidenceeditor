@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-08-06 23:18+0200\n"
+"PO-Revision-Date: 2026-12-14 13:29+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: alarmdialog.cpp:27
 #, kde-format
@@ -311,18 +311,14 @@ msgid "End:"
 msgstr "Ukončit:"
 
 #: incidencealarm.cpp:183
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enable reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google umožňuje nastavit maximálně 5 upomínek. Než budete pokračovat, "
-"odstraňte prosím některé z nich."
+"Google povoluje maximálně %1 upomínek. Před pokračováním prosím některá "
+"připomenutí odstraňte nebo deaktivujte."
 
 #: incidencealarm.cpp:298
 #, kde-format
@@ -512,18 +508,14 @@ msgid "%1 when the event ends (Disabled)"
 msgstr "%1 po uplynutí termínu události (Vypnuto)"
 
 #: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google umožňuje nastavit maximálně 5 upomínek. Než budete pokračovat, "
-"odstraňte prosím některé z nich."
+"Google povoluje maximálně %1 aktivních upomínek. Než budete pokračovat, "
+"odstraňte prosím některé připomínky nebo je deaktivujte."
 
 #: incidenceattachment.cpp:136
 #, kde-format

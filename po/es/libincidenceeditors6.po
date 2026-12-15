@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: libincidenceeditors6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-08-07 00:22+0100\n"
+"PO-Revision-Date: 2026-12-15 00:45+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: alarmdialog.cpp:27
 #, kde-format
@@ -304,18 +304,14 @@ msgid "End:"
 msgstr "Fin:"
 
 #: incidencealarm.cpp:183
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enable reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google permite 5 recordatorios como máximo. Elimine algunos recordatorios "
-"antes de continuar."
+"Google permite un máximo de %1 recordatorios activos. Elimine o desactive "
+"algunos recordatorios antes de continuar."
 
 #: incidencealarm.cpp:298
 #, kde-format
@@ -502,18 +498,14 @@ msgid "%1 when the event ends (Disabled)"
 msgstr "%1 cuando termine el evento (desactivado)"
 
 #: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google permite 5 recordatorios como máximo. Elimine algunos recordatorios "
-"antes de continuar."
+"Google permite un máximo de %1 recordatorios activos. Elimine o desactive "
+"algunos recordatorios antes de continuar."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2981,26 +2973,3 @@ msgstr ""
 "Muestra el estado de disponibilidad de todos los asistentes. Si hace doble "
 "clic sobre la entrada de un asistente en la lista, podrá introducir la "
 "situación de su información de disponibilidad."
-
-#~ msgctxt "@info"
-#~ msgid "Google allows at most 5 reminders"
-#~ msgstr "Google permite 5 recordatorios como máximo"
-
-#~ msgctxt "@title:window"
-#~ msgid "Edit Free/Busy Location"
-#~ msgstr "Editar la ubicación sobre disponibilidad"
-
-#~ msgid ""
-#~ "Location of Free/Busy information for %1 <placeholder>%2</placeholder>:"
-#~ msgstr ""
-#~ "Ubicación de la información de disponibilidad para %1 <placeholder>%2</"
-#~ "placeholder>:"
-
-#~ msgctxt "@info:whatsthis"
-#~ msgid "Enter the location of the Free/Busy information for the attendee."
-#~ msgstr ""
-#~ "Introduzca la ubicación de la información de disponibilidad del asistente."
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "Enter the location of the information."
-#~ msgstr "Introduzca la ubicación de la información."
