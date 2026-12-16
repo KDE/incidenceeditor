@@ -3,19 +3,15 @@
 @PACKAGE_INIT@
 include(CMakeFindDependencyMacro)
 find_dependency(
-    KPim6EventViews
-    "@EVENTVIEW_LIB_VERSION@"
+    KPim6AkonadiCalendar
+    "@AKONADICALENDAR_LIB_VERSION@"
 )
 find_dependency(
-    KPim6CalendarSupport
-    "@CALENDARSUPPORT_LIB_VERSION@"
+    KPim6IdentityManagementCore
+    "@IDENTITYMANAGEMENT_LIB_VERSION@"
 )
 find_dependency(
     KF6CalendarCore
-    "@KF_MIN_VERSION@"
-)
-find_dependency(
-    KF6Mime
     "@KF_MIN_VERSION@"
 )
 find_dependency(

@@ -148,9 +148,10 @@ target_link_libraries(
         KPim6::AkonadiCalendar
         KPim6::AkonadiMime
         KF6::CalendarCore
+        KPim6::IdentityManagementCore
+    PRIVATE
         KPim6::CalendarSupport # For KCalPrefs
         KPim6::EventViews
-    PRIVATE
         KGantt6 # For FreeBusy Editor
         KPim6::PimTextEdit
         KF6::Codecs
@@ -167,7 +168,6 @@ target_link_libraries(
         KF6::GuiAddons
         KPim6::Libkdepim
         KPim6::PimCommonAkonadi
-        KPim6::IdentityManagementCore
 )
 target_include_directories(
     KPim6IncidenceEditor

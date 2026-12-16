@@ -10,6 +10,8 @@ target_link_libraries(
     Qt::Widgets
     KPim6::IncidenceEditor
     KPim6::LdapCore
+    KPim6::CalendarSupport
+    KPim6::EventViews
 )
 
 add_executable(individualmaildialog_test individualmaildialog_test.cpp)

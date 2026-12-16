@@ -22,6 +22,7 @@ macro(IE_UNIT_TESTS)
             ${grant_lib}
             KF6::CalendarCore
             KPim6::IncidenceEditor
+            KPim6::CalendarSupport
         )
     endforeach()
 endmacro()
