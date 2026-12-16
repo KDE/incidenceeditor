@@ -25,6 +25,9 @@
      <property name="text">
       <string comment="@label">Select a template and click &lt;i&gt;Apply&lt;/i&gt; to apply it to this item. Click &lt;i&gt;New&lt;/i&gt; to create a new template based on the current item settings.</string>
      </property>
+     <property name="textFormat">
+      <enum>Qt::RichText</enum>
+     </property>
      <property name="wordWrap">
       <bool>true</bool>
      </property>
