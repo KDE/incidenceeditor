@@ -156,6 +156,7 @@ target_link_libraries(
         KF6::Codecs
         KPim6::LdapCore
         KPim6::AkonadiWidgets
+        KPim6::AkonadiContactWidgets
         KF6::IconThemes
         KF6::Completion
         KF6::KIOWidgets
