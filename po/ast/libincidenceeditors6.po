@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: incidenceeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:08+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2024-03-27 21:53+0100\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: Asturian <alministradores@softastur.org>\n"
@@ -2627,13 +2627,13 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QListWidget, m_listBox)
-#: ui/template_management_dialog_base.ui:42
+#: ui/template_management_dialog_base.ui:45
 #, kde-format
 msgid "The list of managed templates"
 msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QListWidget, m_listBox)
-#: ui/template_management_dialog_base.ui:45
+#: ui/template_management_dialog_base.ui:48
 #, kde-format
 msgid ""
 "This is a list of all the templates you have currently accessible for "
@@ -2641,13 +2641,13 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonAdd)
-#: ui/template_management_dialog_base.ui:56
+#: ui/template_management_dialog_base.ui:59
 #, kde-format
 msgid "Create a new template from the current settings"
 msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, m_buttonAdd)
-#: ui/template_management_dialog_base.ui:59
+#: ui/template_management_dialog_base.ui:62
 #, kde-format
 msgid ""
 "Click on this button to create a new template based on the current settings "
@@ -2656,19 +2656,19 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonAdd)
-#: ui/template_management_dialog_base.ui:62
+#: ui/template_management_dialog_base.ui:65
 #, kde-format
 msgid "&New…"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonRemove)
-#: ui/template_management_dialog_base.ui:72
+#: ui/template_management_dialog_base.ui:75
 #, kde-format
 msgid "Remove the currently selected template"
 msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, m_buttonRemove)
-#: ui/template_management_dialog_base.ui:75
+#: ui/template_management_dialog_base.ui:78
 #, kde-format
 msgid ""
 "Clicking this button will permanently remove the selected template from your "
@@ -2676,19 +2676,19 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonRemove)
-#: ui/template_management_dialog_base.ui:78
+#: ui/template_management_dialog_base.ui:81
 #, kde-format
 msgid "&Remove"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonApply)
-#: ui/template_management_dialog_base.ui:85
+#: ui/template_management_dialog_base.ui:88
 #, kde-format
 msgid "Apply the selected template settings"
 msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, m_buttonApply)
-#: ui/template_management_dialog_base.ui:88
+#: ui/template_management_dialog_base.ui:91
 #, kde-format
 msgid ""
 "Clicking this button will apply the settings from the selected template to "
@@ -2696,7 +2696,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonApply)
-#: ui/template_management_dialog_base.ui:91
+#: ui/template_management_dialog_base.ui:94
 #, kde-format
 msgid "Apply"
 msgstr ""
