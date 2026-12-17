@@ -180,7 +180,7 @@ bool IncidenceAlarm::noNewAlarmsAllowed()
 {
     if (mIsGoogleCollection && enabledAlarmCount() >= AlarmPresets::maxGoogleAlarms) {
         showMessage(i18nc("@info",
-                          "Google allows at most %1 enable reminders. "
+                          "Google allows at most %1 enabled reminders. "
                           "Please remove or disable some reminders before continuing.",
                           AlarmPresets::maxGoogleAlarms),
                     KMessageWidget::Information);
