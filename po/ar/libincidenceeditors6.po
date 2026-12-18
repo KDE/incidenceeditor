@@ -1,6 +1,6 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
-# SPDX-FileCopyrightText: 2022, 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2022, 2024-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 # Safa Alfulaij <safa1996alfulaij@gmail.com>, 2018.
 # Zayed Al-Saidi <zayed.alsaidi@gmail.com>, 2024.
 #
@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-08-10 14:50+0400\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
+"PO-Revision-Date: 2026-12-17 10:47+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: alarmdialog.cpp:27
 #, kde-format
@@ -326,17 +326,15 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "النّهاية:"
 
-#: incidencealarm.cpp:183
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
+#, kde-format
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
-msgstr "تسمح غوغل بـ 5 تذكيرات كحد أقصى. يرجى حذف بعض التذكيرات قبل المتابعة."
+msgstr ""
+"تسمح غوغل بـ %1 منبهًا مفعّلًا كحد أقصى. الرجاء إزالة بعض المنبهات أو تعطيلها "
+"قبل المتابعة."
 
 #: incidencealarm.cpp:298
 #, kde-format
@@ -533,18 +531,6 @@ msgstr "%1 عند استحقاق المهمّة (معطّل)"
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 عند انتهاء الحدث (معطّل)"
-
-#: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr "تسمح غوغل بـ 5 تذكيرات كحد أقصى. يرجى حذف بعض التذكيرات قبل المتابعة."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2982,6 +2968,14 @@ msgid ""
 msgstr ""
 "يعرض حالة متفرّغ/مشغول لكلّ الحضور. يتيح لك النّقر مزدوجًا على أحد الحضور سيتيح "
 "لك إدخال مكان معلومات متفرّغ/مشغول له."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "تسمح غوغل بـ %1 منبهًا مفعّلًا كحد أقصى. الرجاء إزالة بعض المنبهات أو "
+#~ "تعطيلها قبل المتابعة."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"

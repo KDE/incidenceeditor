@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
 "PO-Revision-Date: 2026-09-01 12:14+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -302,7 +302,7 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Termina:"
 
-#: incidencealarm.cpp:183
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -310,7 +310,7 @@ msgstr "Termina:"
 #| "continuing."
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
 "Google permitte al maximo 5 mementos. Per favor, remove alcun mementos ante "
@@ -499,20 +499,6 @@ msgstr "%1 quando le activitate de facer expira (Dishabilitate)"
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 quando le evento termina (dishabilitate)"
-
-#: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr ""
-"Google permitte al maximo 5 mementos. Per favor, remove alcun mementos ante "
-"de continuar."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2978,6 +2964,19 @@ msgstr ""
 "Monstra le stato de Libere/Occupate de omne participantes. Pulsar duple vice "
 "super un entrata de un participante in le lista permittera te insertar le "
 "location de lor information de Libere/Occupate."
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid ""
+#~| "Google allows at most 5 reminders. Please remove some reminders before "
+#~| "continuing."
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "Google permitte al maximo 5 mementos. Per favor, remove alcun mementos "
+#~ "ante de continuar."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"

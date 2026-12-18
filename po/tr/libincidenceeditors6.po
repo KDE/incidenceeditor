@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
 "PO-Revision-Date: 2026-12-15 20:27+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -305,11 +305,11 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Bitiş:"
 
-#: incidencealarm.cpp:183
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
 "Google en çok %1 etkin anımsatıcıya izin verir. Sürdürmeden önce birazını "
@@ -498,16 +498,6 @@ msgstr "Yapılacak iş bittikten sonra %1 (devre dışı)"
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "Etkinlik sonlandığında %1 (devre dışı)"
-
-#: incidencealarm.cpp:432
-#, kde-format
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr ""
-"Google en çok %1 etkin anımsatıcıya izin verir. Sürdürmeden önce birazını "
-"kaldırın veya devre dışı bırakın."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2958,6 +2948,14 @@ msgstr ""
 "Tüm katılımcıların Uygun/Meşgûl durumlarını gösterir. Listedeki bir "
 "katılımcının girdisine çift tıklamak, Uygun/Meşgûl Bilgilerindeki konumu "
 "girmenizi sağlayacaktır."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "Google en çok %1 etkin anımsatıcıya izin verir. Sürdürmeden önce birazını "
+#~ "kaldırın veya devre dışı bırakın."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"

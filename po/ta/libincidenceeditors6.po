@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: incidenceeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
 "PO-Revision-Date: 2026-05-10 17:22+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -301,7 +301,7 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "முடிவு:"
 
-#: incidencealarm.cpp:183
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -309,7 +309,7 @@ msgstr "முடிவு:"
 #| "continuing."
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
 "கூகுள், அதிகபட்சம் 5 நினைவூட்டல்களை அனுமதிக்கிறது. தொடருமுன் சில நினைவூட்டல்களை நீக்க "
@@ -498,20 +498,6 @@ msgstr "செய்யவேண்டியதற்குரிய நேர�
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "நிகழ்வு முடியும்போது %1 (முடக்கப்பட்டுள்ளது)"
-
-#: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr ""
-"கூகுள், அதிகபட்சம் 5 நினைவூட்டல்களை அனுமதிக்கிறது. தொடருமுன் சில நினைவூட்டல்களை நீக்க "
-"வேண்டும்."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2889,6 +2875,19 @@ msgid ""
 "attendee's entry in the list will allow you to enter the location of their "
 "Free/Busy Information."
 msgstr ""
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid ""
+#~| "Google allows at most 5 reminders. Please remove some reminders before "
+#~| "continuing."
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "கூகுள், அதிகபட்சம் 5 நினைவூட்டல்களை அனுமதிக்கிறது. தொடருமுன் சில நினைவூட்டல்களை "
+#~ "நீக்க வேண்டும்."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"

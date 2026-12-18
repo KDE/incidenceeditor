@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
 "PO-Revision-Date: 2026-08-07 11:21+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -308,7 +308,7 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Fin :"
 
-#: incidencealarm.cpp:183
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -316,7 +316,7 @@ msgstr "Fin :"
 #| "continuing."
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
 "Google autorise au maximum 5 rappels. Veuillez supprimer certains rappels "
@@ -505,20 +505,6 @@ msgstr "%1 quand la tâche expire (désactivé)"
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 quand l'évènement se termine (désactivé)"
-
-#: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr ""
-"Google autorise au maximum 5 rappels. Veuillez supprimer certains rappels "
-"avant de continuer."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2998,6 +2984,19 @@ msgstr ""
 "Affiche l'état de disponibilité de tous les participants. Double-cliquer sur "
 "un participant dans la liste, vous permettra de saisir l'emplacement pour "
 "l'information de disponibilité."
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid ""
+#~| "Google allows at most 5 reminders. Please remove some reminders before "
+#~| "continuing."
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "Google autorise au maximum 5 rappels. Veuillez supprimer certains rappels "
+#~ "avant de continuer."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"

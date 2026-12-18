@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: incidenceeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-09 11:27+0200\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -308,19 +308,15 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Beigas:"
 
-#: incidencealarm.cpp:183
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
+#, kde-format
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google atļauj ne vairāk kā 5 atgādinājumus. Pirms turpināt, noņemiet dažus "
-"atgādinājumus."
+"Google atļauj ne vairāk kā %1 ieslēgtus atgādinājumus. Pirms turpināt, "
+"noņemiet vai izslēdziet dažus atgādinājumus."
 
 #: incidencealarm.cpp:298
 #, kde-format
@@ -508,20 +504,6 @@ msgstr "%1 uzdevuma termiņa brīdī (izslēgts)"
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 notikuma beigu brīdī (izslēgts)"
-
-#: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr ""
-"Google atļauj ne vairāk kā 5 atgādinājumus. Pirms turpināt, noņemiet dažus "
-"atgādinājumus."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -1413,7 +1395,7 @@ msgstr "Mobilais"
 #, kde-format
 msgctxt "errormessage: dbus is running but still no connection kmail"
 msgid "Cannot connect to email service"
-msgstr "Neizdevās savienoties ar e-pasta servisu"
+msgstr "Neizdevās savienoties ar e-pasta pakalpojumu"
 
 #: resourcemanagement.cpp:97
 #, kde-format
@@ -2971,6 +2953,14 @@ msgstr ""
 "Parāda visu dalībnieku brīvā/aizņemtā laika statusu. Veicot dubultklikšķi uz "
 "dalībnieka ieraksta sarakstā, varēsiet ievadīt viņa brīvā/aizņemtā laika "
 "informācijas atrašanās vietu."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "Google atļauj ne vairāk kā %1 ieslēgtus atgādinājumus. Pirms turpināt, "
+#~ "noņemiet vai izslēdziet dažus atgādinājumus."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"

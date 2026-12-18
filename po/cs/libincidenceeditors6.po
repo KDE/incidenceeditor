@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
 "PO-Revision-Date: 2026-12-14 13:29+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -310,15 +310,15 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Ukončit:"
 
-#: incidencealarm.cpp:183
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google povoluje maximálně %1 upomínek. Před pokračováním prosím některá "
-"připomenutí odstraňte nebo deaktivujte."
+"Google povoluje maximálně %1 aktivních upomínek. Než budete pokračovat, "
+"odstraňte prosím některé připomínky nebo je deaktivujte."
 
 #: incidencealarm.cpp:298
 #, kde-format
@@ -506,16 +506,6 @@ msgstr "%1 po uplynutí termínu úkolu (Vypnuto)"
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 po uplynutí termínu události (Vypnuto)"
-
-#: incidencealarm.cpp:432
-#, kde-format
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr ""
-"Google povoluje maximálně %1 aktivních upomínek. Než budete pokračovat, "
-"odstraňte prosím některé připomínky nebo je deaktivujte."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2970,6 +2960,14 @@ msgid ""
 msgstr ""
 "Ukazuje informace o aktivitě všech účastníků. Dvojklik na jméno v seznamu "
 "účastníků vám umožní zadat umístění informací o aktivitě daného člověka."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "Google povoluje maximálně %1 upomínek. Před pokračováním prosím některá "
+#~ "připomenutí odstraňte nebo deaktivujte."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"

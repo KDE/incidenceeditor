@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libincidenceeditors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-18 01:04+0000\n"
 "PO-Revision-Date: 2019-08-05 12:35+0200\n"
 "Last-Translator: Matej Mrenica <matejm98mthw@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -305,7 +305,7 @@ msgctxt "@info:tooltip period end time"
 msgid "End:"
 msgstr "Koniec:"
 
-#: incidencealarm.cpp:183
+#: incidencealarm.cpp:183 incidencealarm.cpp:432
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -313,7 +313,7 @@ msgstr "Koniec:"
 #| "continuing."
 msgctxt "@info"
 msgid ""
-"Google allows at most %1 enable reminders. Please remove or disable some "
+"Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
 "Google povoľuje najviac 5 pripomienok. Prosím, odstráňte niektoré "
@@ -505,20 +505,6 @@ msgstr "%1 keď úloha má termín (zakázané)"
 #, kde-format
 msgid "%1 when the event ends (Disabled)"
 msgstr "%1 keď udalosť končí (zakázané)"
-
-#: incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
-msgctxt "@info"
-msgid ""
-"Google allows at most %1 enabled reminders. Please remove or disable some "
-"reminders before continuing."
-msgstr ""
-"Google povoľuje najviac 5 pripomienok. Prosím, odstráňte niektoré "
-"pripomienky pred pokračovaním."
 
 #: incidenceattachment.cpp:136
 #, kde-format
@@ -2972,6 +2958,19 @@ msgstr ""
 "Zobrazí stav voľný/zaneprázdnený pre všetkých účastníkov. Dvojklikom na "
 "položku účastníka v zozname môžete zadať umiestnenie ich informácií voľný/"
 "zaneprázdnený."
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid ""
+#~| "Google allows at most 5 reminders. Please remove some reminders before "
+#~| "continuing."
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Google allows at most %1 enable reminders. Please remove or disable some "
+#~ "reminders before continuing."
+#~ msgstr ""
+#~ "Google povoľuje najviac 5 pripomienok. Prosím, odstráňte niektoré "
+#~ "pripomienky pred pokračovaním."
 
 #~ msgctxt "@info"
 #~ msgid "Google allows at most 5 reminders"
