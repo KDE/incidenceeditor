@@ -71,7 +71,11 @@ void IncidenceDescription::load(const KCalendarCore::Incidence::Ptr &incidence)
 
 void IncidenceDescription::save(const KCalendarCore::Incidence::Ptr &incidence)
 {
-    if (d->mRichTextEnabled) {
+    // Serializing the editor contents rewrites HTML and normalizes line endings.
+    // Copy the original even when saving to a new incidence (e.g. a template).
+    if (mLoadedIncidence && !isDirty()) {
+        incidence->setDescription(mLoadedIncidence->description(), mLoadedIncidence->descriptionIsRich());
+    } else if (d->mRichTextEnabled) {
         incidence->setDescription(mUi->mDescriptionEdit->richTextComposer()->toHtml(), true);
     } else {
         incidence->setDescription(mUi->mDescriptionEdit->richTextComposer()->toPlainText(), false);

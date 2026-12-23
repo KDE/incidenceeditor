@@ -92,3 +92,13 @@ add_akonadi_isolated_test(
   KPim6::PimTextEdit
   KF6::WidgetsAddons
 )
+
+add_akonadi_isolated_test(
+  SOURCE incidencedescriptiontest.cpp
+  LINK_LIBRARIES Qt::Test
+  Qt::Widgets
+  KF6::CalendarCore
+  KPim6::AkonadiCore
+  KPim6::IncidenceEditor
+  KPim6::PimTextEdit
+)
