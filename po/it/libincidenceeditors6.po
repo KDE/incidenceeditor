@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: libincidenceeditors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:04+0000\n"
-"PO-Revision-Date: 2026-08-08 02:00+0200\n"
+"PO-Revision-Date: 2026-12-17 17:58+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: alarmdialog.cpp:27
 #, kde-format
@@ -311,18 +311,14 @@ msgid "End:"
 msgstr "Fine:"
 
 #: incidencealarm.cpp:183 incidencealarm.cpp:432
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Google allows at most 5 reminders. Please remove some reminders before "
-#| "continuing."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Google allows at most %1 enabled reminders. Please remove or disable some "
 "reminders before continuing."
 msgstr ""
-"Google permette al massimo 5 promemoria. Rimuovere alcuni promemoria prima "
-"di continuare."
+"Google permette al massimo %1 promemoria abilitati. Rimuovere o disabilitare "
+"alcuni promemoria prima di continuare."
 
 #: incidencealarm.cpp:298
 #, kde-format
