@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libincidenceeditors\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:04+0000\n"
+"POT-Creation-Date: 2026-12-24 01:00+0000\n"
 "PO-Revision-Date: 2013-08-11 10:17+0300\n"
 "Last-Translator: Liudas <liudas.alisauskas@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -883,7 +883,7 @@ msgctxt "@label invalid email address marker"
 msgid "invalid@email.address"
 msgstr "neteisingas@pašto.adresas"
 
-#: incidencedescription.cpp:103
+#: incidencedescription.cpp:107
 #, fuzzy, kde-format
 #| msgctxt "@action Enable or disable rich text editting"
 #| msgid "Enable rich text"
@@ -891,7 +891,7 @@ msgctxt "@action Enable or disable rich text editing"
 msgid "Enable rich text"
 msgstr "Įjungti raiškų tekstą"
 
-#: incidencedescription.cpp:107
+#: incidencedescription.cpp:111
 #, fuzzy, kde-format
 #| msgctxt "@action Enable or disable rich text editting"
 #| msgid "Enable rich text"

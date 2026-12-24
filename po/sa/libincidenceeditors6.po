@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: incidenceeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:04+0000\n"
+"POT-Creation-Date: 2026-12-24 01:00+0000\n"
 "PO-Revision-Date: 2024-12-20 22:01+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -800,13 +800,13 @@ msgctxt "@label invalid email address marker"
 msgid "invalid@email.address"
 msgstr "अमान्य@email.address"
 
-#: incidencedescription.cpp:103
+#: incidencedescription.cpp:107
 #, kde-format
 msgctxt "@action Enable or disable rich text editing"
 msgid "Enable rich text"
 msgstr "समृद्धं पाठं सक्षमं कुर्वन्तु"
 
-#: incidencedescription.cpp:107
+#: incidencedescription.cpp:111
 #, kde-format
 msgctxt "@action Enable or disable rich text editing"
 msgid "Disable rich text"

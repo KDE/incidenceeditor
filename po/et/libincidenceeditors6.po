@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:04+0000\n"
+"POT-Creation-Date: 2026-12-24 01:00+0000\n"
 "PO-Revision-Date: 2020-05-14 12:39+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -833,13 +833,13 @@ msgctxt "@label invalid email address marker"
 msgid "invalid@email.address"
 msgstr "vigane@e-posti.aadress"
 
-#: incidencedescription.cpp:103
+#: incidencedescription.cpp:107
 #, kde-format
 msgctxt "@action Enable or disable rich text editing"
 msgid "Enable rich text"
 msgstr "Vormindatud teksti lubamine"
 
-#: incidencedescription.cpp:107
+#: incidencedescription.cpp:111
 #, kde-format
 msgctxt "@action Enable or disable rich text editing"
 msgid "Disable rich text"
