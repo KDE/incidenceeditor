@@ -76,12 +76,12 @@ QString FreeBusyGanttProxyModel::tooltipify(const KCalendarCore::FreeBusyPeriod 
     toolTip += u"<hr>";
     if (!period.summary().isEmpty()) {
         toolTip += QLatin1StringView("<i>") + i18nc("@info:tooltip", "Summary:") + QLatin1StringView("</i>") + u"&nbsp;"_s;
-        toolTip += period.summary();
+        toolTip += period.summary().toHtmlEscaped();
         toolTip += u"<br>";
     }
     if (!period.location().isEmpty()) {
         toolTip += QLatin1StringView("<i>") + i18nc("@info:tooltip", "Location:") + QLatin1StringView("</i>") + u"&nbsp;"_s;
-        toolTip += period.location();
+        toolTip += period.location().toHtmlEscaped();
         toolTip += u"<br>";
     }
     toolTip += u"<i>"_s + i18nc("@info:tooltip period start time", "Start:") + u"</i>"_s + QStringLiteral("&nbsp;");
