@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 01:00+0000\n"
-"PO-Revision-Date: 2026-12-15 20:27+0300\n"
+"PO-Revision-Date: 2026-12-30 00:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-POOTLE-MTIME: 1413102212.000000\n"
 
 #: alarmdialog.cpp:27
@@ -928,13 +928,13 @@ msgstr "&Katılımcılar"
 #, kde-format
 msgctxt "@title:tab Tab to modify attendees of an event or todo"
 msgid "&Resources (%1)"
-msgstr "&Özkaynaklar (%1)"
+msgstr "&Kaynaklar (%1)"
 
 #: incidencedialog.cpp:468
 #, kde-format
 msgctxt "@title:tab Tab to modify attendees of an event or todo"
 msgid "&Resources"
-msgstr "&Özkaynaklar"
+msgstr "&Kaynaklar"
 
 #: incidencedialog.cpp:490
 #, kde-format
@@ -1386,13 +1386,13 @@ msgstr "E-posta hizmetine bağlanılamadı"
 #, kde-format
 msgctxt "@title:window"
 msgid "Resource Management"
-msgstr "Özkaynak Yönetimi"
+msgstr "Kaynak Yönetimi"
 
 #: resourcemanagement.cpp:102
 #, kde-format
 msgctxt "@action:button add resource to attendeelist"
 msgid "Book resource"
-msgstr "Kitap Özkaynağı"
+msgstr "Kaynak ayır"
 
 #: schedulingdialog.cpp:33
 #, kde-format
@@ -2310,13 +2310,13 @@ msgstr "Kaynaklar"
 #: ui/dialogdesktop.ui:975
 #, kde-format
 msgid "Book Resource"
-msgstr "Kitap Özkaynağı"
+msgstr "Kaynak Ayır"
 
 #. i18n: ectx: property (text), widget (QPushButton, mFindResourcesButton)
 #: ui/dialogdesktop.ui:1004
 #, kde-format
 msgid "Find Resources…"
-msgstr "Özaynaklar Bul…"
+msgstr "Kaynaklar Bul…"
 
 #. i18n: ectx: attribute (title), widget (QWidget, mReminderTab)
 #: ui/dialogdesktop.ui:1017
@@ -2573,8 +2573,8 @@ msgstr "Arama terimini gir"
 msgid ""
 "Use this text box to enter some keyword for the resource you want to find."
 msgstr ""
-"Bulmak istediğiniz özkaynak anahtar sözcüklerini girmek için bu metin "
-"kutusunu kullanın."
+"Bulmak istediğiniz kaynak anahtar sözcüklerini girmek için bu metin kutusunu "
+"kullanın."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupDetails)
 #: ui/resourcemanagement.ui:76
@@ -2611,7 +2611,7 @@ msgstr "Bitecek en geç zaman:"
 #: ui/schedulingdialog.ui:83 ui/schedulingdialog.ui:108
 #, kde-format
 msgid "Check the weekdays to include in the search."
-msgstr "Aramada dahil etmek üzere hafta günlerini işaretle."
+msgstr "Aramada dâhil etmek üzere hafta günlerini işaretleyin."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, label_3)
 #. i18n: ectx: property (whatsThis), widget (IncidenceEditorNG::KWeekdayCheckCombo, mWeekdayCombo)
@@ -2620,7 +2620,7 @@ msgstr "Aramada dahil etmek üzere hafta günlerini işaretle."
 msgid ""
 "Only the checked weekdays will be included in the free time slot search."
 msgstr ""
-"Boş zaman aralığı aramasında yalnızca seçili iş günleri dahil edilecektir."
+"Boş zaman aralığı aramasında yalnızca seçili iş günleri dâhil edilecektir."
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ui/schedulingdialog.ui:92
@@ -2633,7 +2633,7 @@ msgstr "İzin verilen iş günleri:"
 #: ui/schedulingdialog.ui:118 ui/schedulingdialog.ui:140
 #, kde-format
 msgid "Check the roles to include in the search."
-msgstr "Aramaya dahil edilecek görevleri işaretle."
+msgstr "Aramaya dâhil edilecek görevleri işaretleyin."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, label_5)
 #. i18n: ectx: property (whatsThis), widget (KPIM::KCheckComboBox, mRolesCombo)
