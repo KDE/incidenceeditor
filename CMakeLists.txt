@@ -185,6 +185,7 @@ if(WARNINGS_AS_ERRORS)
         add_compile_options(-Wno-error=deprecated-declarations)
     endif()
 endif()
+option(ENABLE_PCH "Enable Precompiled Headers support" ON)
 add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060B00)
 add_subdirectory(src)
 

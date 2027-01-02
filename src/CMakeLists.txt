@@ -169,6 +169,18 @@ target_link_libraries(
         KPim6::Libkdepim
         KPim6::PimCommonAkonadi
 )
+if(ENABLE_PCH)
+    target_precompile_headers(
+        KPim6IncidenceEditor
+        PRIVATE
+            <KCalendarCore/Incidence>
+            <KLocalizedString>
+            <QApplication>
+            <QComboBox>
+            <QObject>
+            <QWidget>
+    )
+endif()
 target_include_directories(
     KPim6IncidenceEditor
     INTERFACE
